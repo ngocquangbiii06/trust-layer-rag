@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Luật Bảo vệ dữ liệu cá nhân có hiệu lực thi hành từ ngày nào?",
+ "passages": [
+  "Điều 38. Hiệu lực thi hành\n1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+  "Điều 52. Hiệu lực thi hành\n4. Quy định tại điểm c khoản 6 Điều 25, khoản 3 Điều 28 Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.",
+  "Điều 52. Hiệu lực thi hành\n1. Thông tư này có hiệu lực thi hành từ ngày 17 tháng 7 năm 2024, trừ trường hợp quy định tại khoản 2, khoản 3, khoản 4, khoản 5 Điều này.",
+  "Điều 52. Hiệu lực thi hành\n2. Quy định tại Điều 11, Điều 12, Điều 13, Điều 14, Điều 35, khoản 4 Điều 47 Thông tư này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2024.",
+  "Điều 52. Hiệu lực thi hành\n5. Quy định tại điểm c, điểm đ khoản 1, điểm b, điểm d khoản 2 Điều 25 và điểm b, điểm d khoản 3 Điều 27 Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+    "source": 1,
+    "quote": "Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 762,
+  "completion_tokens": 245,
+  "total_tokens": 1007
+ },
+ "latency_ms": 1040
+}

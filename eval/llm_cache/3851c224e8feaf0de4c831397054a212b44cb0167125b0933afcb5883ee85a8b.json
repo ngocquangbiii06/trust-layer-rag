@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Luật quy định gì về hành vi mua, bán dữ liệu cá nhân?",
+ "passages": [
+  "Điều 7. Hành vi bị nghiêm cấm\n6. Mua, bán dữ liệu cá nhân, trừ trường hợp luật có quy định khác.",
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n3. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với hành vi mua, bán dữ liệu cá nhân là 10 lần khoản thu có được từ hành vi vi phạm; trường hợp không có khoản thu từ hành vi vi phạm hoặc mức phạt tính theo khoản thu có được từ hành vi vi phạm thấp hơn mức phạt tiền tối đa quy định tại khoản 5 Điều này thì áp dụng mức phạt tiền theo quy định tại khoản 5 Điều này.",
+  "Điều 17. Chuyển giao dữ liệu cá nhân\n2. Việc chuyển giao dữ liệu cá nhân trong các trường hợp quy định tại khoản 1 Điều này có thu phí hoặc không thu phí thì không được xác định là mua, bán dữ liệu cá nhân.",
+  "Điều 23. Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân\n2. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân phải lập biên bản xác nhận về việc xảy ra hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân, phối hợp với cơ quan chuyên trách bảo vệ dữ liệu cá nhân xử lý hành vi vi phạm.",
+  "Điều 23. Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân\n4. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân có trách nhiệm tiếp nhận thông báo, xử lý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên thứ ba và cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm ngăn chặn hành vi vi phạm, khắc phục hậu quả xảy ra và phối hợp cơ quan chuyên trách bảo vệ dữ liệu cá nhân trong xử lý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Mua, bán dữ liệu cá nhân, trừ trường hợp luật có quy định khác.",
+    "source": 1,
+    "quote": "Mua, bán dữ liệu cá nhân, trừ trường hợp luật có quy định khác."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 928,
+  "completion_tokens": 540,
+  "total_tokens": 1468
+ },
+ "latency_ms": 12599
+}

@@ -13,10 +13,43 @@ _SENTENCE_END = re.compile(r"(?<=[.!?;])\s+")
 
 
 @dataclass(frozen=True)
+class Amendment:
+    """One amendment note of a consolidated legal text, attached to the unit it marks."""
+
+    kind: str  # "sửa đổi", "bổ sung", "bãi bỏ" or "ghi chú"
+    so_hieu: str  # amending document, e.g. "41/2025/TT-NHNN"
+    hieu_luc: str  # effective date, ISO "2025-11-05"
+    where: str  # place in the amending document, e.g. "khoản 2 Điều 1"
+    text: str  # the footnote as printed
+
+
+@dataclass(frozen=True)
 class Chunk:
     doc_id: str  # e.g. "01" from the file name 01_han_muc_giao_dich.md
     heading: str  # the closest heading above the text, without the leading '#'
     text: str  # chunk body, at most `max_chars` characters
+    # Legal documents only (see app/legal_chunking.py). All have defaults so policy chunks are unchanged.
+    dieu: str = ""  # article number as text ("9", "9a"); empty for policy documents
+    khoan: str = ""  # clause number; empty when the article has no clauses
+    diem: tuple[str, ...] = ()  # point letters in this chunk; empty when the chunk is the whole clause
+    context: str = ""  # lead-in of the parent article/clause, repeated on every piece of a split clause
+    amended_by: tuple[Amendment, ...] = ()  # amendments marking this unit; empty if unamended
+    part: int = 0  # index of the piece when one unit had to be cut inside a single sentence group
+
+    @property
+    def index_text(self) -> str:
+        """What is indexed and shown to the model: heading, lead-in, then the text."""
+        return "\n".join(p for p in (self.heading, self.context, self.text) if p)
+
+    @property
+    def model_text(self) -> str:
+        """What the model reads: the indexed text, then each amendment footnote as printed.
+
+        Search still runs on `index_text`; the footnotes are only for answering, so a question about
+        who amended a clause and from when can be answered from the passage itself.
+        """
+        notes = [f"Chú thích: {n.text}" for n in self.amended_by if n.text]
+        return "\n".join([self.index_text, *notes])
 
 
 def _sections(markdown: str) -> list[tuple[str, str]]:

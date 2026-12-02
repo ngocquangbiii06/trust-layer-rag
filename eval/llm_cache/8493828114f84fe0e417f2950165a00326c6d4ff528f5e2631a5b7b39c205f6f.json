@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Lệ phí cấp Giấy phép phải nộp trong thời hạn bao lâu kể từ ngày được cấp Giấy phép?",
+ "passages": [
+  "Điều 4. Lệ phí cấp Giấy phép\n2. Tổ chức được cấp Giấy phép phải nộp lệ phí cấp Giấy phép tại Ngân hàng Nhà nước (Sở Giao dịch) trong thời hạn 15 ngày làm việc kể từ ngày được cấp Giấy phép.",
+  "Điều 4. Lệ phí cấp Giấy phép\n1. Tổ chức được cấp Giấy phép nộp lệ phí cấp Giấy phép theo quy định của pháp luật về phí và lệ phí.",
+  "Điều 45. Trách nhiệm phối hợp trong quy trình triển khai hoạt động sau khi được cấp Giấy phép\n2. Trong thời hạn 15 ngày làm việc kể từ ngày nhận được đầy đủ hồ sơ, tài liệu, Cục Công nghệ thông tin thực hiện kiểm tra thực tế tại tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép và có văn bản thông báo về việc đáp ứng hoặc không đáp ứng quy định tại điểm đ, điểm g, điểm h khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP. Trường hợp không đáp ứng, văn bản thông báo phải có thêm nội dung yêu cầu tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép thực hiện các biện pháp khắc phục trong thời hạn 03 tháng.\nSau thời hạn 03 tháng, trường hợp tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép không đáp ứng và không khắc phục được điều kiện theo quy định tại khoản 4 Điều 24 Nghị định số 52/2024/NĐ-CP, Cục Công nghệ thông tin có văn bản gửi Vụ Thanh toán xem xét thực hiện thu hồi Giấy phép theo quy định tại Điều 27 Nghị định số 52/2024/NĐ-CP.",
+  "Điều 44. Trách nhiệm phối hợp trong quy trình thu hồi Giấy phép\n3. Trường hợp thu hồi Giấy phép theo quy định tại điểm h khoản 1 Điều 27 Nghị định số 52/2024/NĐ-CP:\na) Trong thời hạn 05 ngày làm việc kể từ ngày phát sinh trường hợp quy định tại điểm h khoản 1 Điều 27 Nghị định số 52/2024/NĐ-CP, Vụ Thanh toán phối hợp với các Vụ, Cục, đơn vị có liên quan thuộc Ngân hàng Nhà nước (nếu cần thiết) ra thông báo đề nghị tổ chức giải trình.\nb) Sau 20 ngày làm việc kể từ ngày ra thông báo nhưng tổ chức được cấp Giấy phép không có văn bản giải trình hoặc nội dung giải trình không xác đáng, Vụ Thanh toán phối hợp với các Vụ, Cục, đơn vị có liên quan thuộc Ngân hàng Nhà nước (nếu cần thiết) trình Thống đốc Ngân hàng Nhà nước quyết định thu hồi Giấy phép theo quy định.",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n3. Kể từ ngày nhận được văn bản đề nghị của Vụ Thanh toán:\nc) Trong thời hạn 10 ngày làm việc, các Vụ, Cục, đơn vị liên quan thuộc Ngân hàng Nhà nước (nếu có) có ý kiến bằng văn bản gửi Vụ Thanh toán về các nội dung liên quan đến chức năng, nhiệm vụ."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "15 ngày làm việc kể từ ngày được cấp Giấy phép.",
+    "source": 1,
+    "quote": "Tổ chức được cấp Giấy phép phải nộp lệ phí cấp Giấy phép tại Ngân hàng Nhà nước (Sở Giao dịch) trong thời hạn 15 ngày làm việc kể từ ngày được cấp Giấy phép."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1187,
+  "completion_tokens": 341,
+  "total_tokens": 1528
+ },
+ "latency_ms": 15705
+}

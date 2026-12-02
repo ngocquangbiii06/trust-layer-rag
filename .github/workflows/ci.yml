@@ -18,6 +18,12 @@ jobs:
         run: python -m eval.answer_eval --llm extractive --out eval/results/ci_answers_extractive.md
       - name: Retrieval evaluation
         run: python -m eval.retrieval_eval --out eval/results/ci_retrieval.md
+      - name: Legal questions, offline end-to-end floor (frozen configuration, no API key)
+        run: python -m eval.answer_eval --corpus legal --llm extractive --out eval/results/ci_legal_answers_extractive.md
+      - name: Legal retrieval at clause level (MiniLM)
+        run: python -m eval.retrieval_eval --corpus legal --out eval/results/ci_legal_retrieval.md
+      - name: Attack cases against the offline baseline
+        run: python -m eval.attacks --llm extractive --out eval/results/ci_attacks_extractive.md
       - uses: actions/upload-artifact@v4
         with:
           name: eval-reports
@@ -38,5 +44,9 @@ jobs:
             -H "Content-Type: application/json" \
             -d '{"question": "Nhập sai mã PIN mấy lần thì bị khóa?"}' | tee answer.json
           python3 -c "import json; d=json.load(open('answer.json')); assert 'abstained' in d and 'citations' in d"
+          curl -fs -X POST http://127.0.0.1:8000/ask \
+            -H "Content-Type: application/json" \
+            -d '{"question": "Chậm nhất bao nhiêu giờ kể từ khi phát hiện vi phạm thì phải thông báo cho cơ quan chuyên trách?", "corpus": "legal"}' | tee legal.json
+          python3 -c "import json; d=json.load(open('legal.json')); assert d['citations'] and d['citations'][0]['ref'].startswith('Điều')"
       - if: always()
         run: docker logs rag || true

@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Vốn điều lệ tối thiểu để được cấp Giấy phép dịch vụ ví điện tử là bao nhiêu?",
+ "passages": [
+  "Điều 4. Lệ phí cấp Giấy phép\n2. Tổ chức được cấp Giấy phép phải nộp lệ phí cấp Giấy phép tại Ngân hàng Nhà nước (Sở Giao dịch) trong thời hạn 15 ngày làm việc kể từ ngày được cấp Giấy phép.",
+  "Điều 4. Lệ phí cấp Giấy phép\n1. Tổ chức được cấp Giấy phép nộp lệ phí cấp Giấy phép theo quy định của pháp luật về phí và lệ phí.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n8. Tổ chức cung ứng dịch vụ ví điện tử chỉ sử dụng một tên thương mại hoặc thương hiệu ví điện tử khi đã được Ngân hàng Nhà nước cấp Giấy phép.",
+  "Điều 45. Trách nhiệm phối hợp trong quy trình triển khai hoạt động sau khi được cấp Giấy phép\n1. Cục Công nghệ thông tin là đầu mối tiếp nhận 01 bộ hồ sơ của tổ chức cung ứng dịch vụ trung gian thanh toán đã được Ngân hàng Nhà nước cấp Giấy phép, phối hợp với các Vụ, Cục, đơn vị có liên quan thuộc Ngân hàng Nhà nước (nếu cần thiết) thực hiện các biện pháp kiểm tra thực tế việc triển khai hoạt động sau khi được cấp Giấy phép và trước khi cung ứng dịch vụ trung gian thanh toán ra thị trường theo quy định tại khoản 4 Điều 24 Nghị định số 52/2024/NĐ-CP.",
+  "Điều 5. Sử dụng Giấy phép\n1. Tổ chức cung ứng dịch vụ trung gian thanh toán được cấp Giấy phép phải sử dụng đúng tên của dịch vụ trung gian thanh toán và hoạt động theo đúng nội dung quy định trong Giấy phép."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 865,
+  "completion_tokens": 126,
+  "total_tokens": 991
+ },
+ "latency_ms": 19198
+}

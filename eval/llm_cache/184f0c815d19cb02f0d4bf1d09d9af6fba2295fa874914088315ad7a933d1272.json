@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Ngân hàng mà tôi dùng thẻ để nạp tiền vào ứng dụng ví thì trong thông tư được gọi là ngân hàng gì?",
+ "passages": [
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n5. Tổ chức cung ứng dịch vụ ví điện tử không được nhận tiền mặt từ khách hàng để nạp tiền vào ví điện tử; không cho phép khách hàng rút tiền mặt từ ví điện tử tại tổ chức cung ứng dịch vụ ví điện tử; không được phép cấp tín dụng cho khách hàng sử dụng ví điện tử, trả lãi trên số dư ví điện tử.",
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n1. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài:\nc) Trường hợp người không cư trú, người cư trú là cá nhân nước ngoài sử dụng ví điện tử của tổ chức cung ứng dịch vụ trung gian thanh toán, ngân hàng, chi nhánh ngân hàng nước ngoài phải có biện pháp kiểm tra, giám sát và đảm bảo:\n(i) Người không cư trú, người cư trú là cá nhân nước ngoài có giấy tờ, chứng từ chứng minh nguồn thu hợp pháp bằng đồng Việt Nam trong trường hợp người không cư trú, người cư trú là cá nhân nước ngoài nạp tiền vào ví điện tử thông qua nộp tiền mặt vào tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử của tổ chức cung ứng dịch vụ ví điện tử mở tại ngân hàng hợp tác;\n(ii) Việc sử dụng tài khoản đồng Việt Nam của người không cư trú, người cư trú là cá nhân nước ngoài để nạp tiền, chuyển tiền vào ví điện tử; rút tiền hoặc chuyển tiền từ ví điện tử về tài khoản đồng Việt Nam phải tuân thủ quy định của pháp luật về quản lý ngoại hối và các quy định của pháp luật có liên quan.",
+  "Điều 3. Giải thích từ ngữ\nTrong Thông tư này, các từ ngữ sau đây được hiểu như sau:\n2. Tổ chức chủ trì Hệ thống bù trừ điện tử (sau đây gọi là tổ chức chủ trì bù trừ điện tử) là tổ chức cung ứng dịch vụ trung gian thanh toán được Ngân hàng Nhà nước Việt Nam (sau đây gọi là Ngân hàng Nhà nước) cấp phép cung ứng dịch vụ chuyển mạch tài chính, dịch vụ bù trừ điện tử và được tham gia, kết nối trực tiếp vào Hệ thống thanh toán điện tử liên ngân hàng Quốc gia (sau đây gọi là Hệ thống thanh toán điện tử liên ngân hàng) để thực hiện quyết toán bù trừ điện tử.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n1. Đối với khách hàng:\na) Thực hiện lệnh thanh toán của chủ ví điện tử sau khi đã kiểm tra, kiểm soát tính hợp pháp, hợp lệ của lệnh thanh toán;\nb) Lưu giữ và cập nhật đầy đủ các mẫu chữ ký, mẫu dấu (nếu có) của khách hàng đã đăng ký để kiểm tra, đối chiếu trong quá trình sử dụng ví điện tử;\nc) Kịp thời ghi Có vào ví điện tử của khách hàng các lệnh thanh toán chuyển tiền đến, nạp tiền vào ví điện tử; hoàn trả các khoản tiền do sai sót đã ghi Nợ đối với ví điện tử của khách hàng; phối hợp hoàn trả các khoản tiền đã được xác định chuyển nhầm vào ví điện tử của khách hàng theo đề nghị của tổ chức cung ứng dịch vụ ví điện tử, ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện lệnh chuyển tiền;\nd) Thông tin đầy đủ, kịp thời cho chủ ví điện tử về số dư, các giao dịch, chứng từ của các giao dịch phát sinh trên ví điện tử và chịu trách nhiệm về tính chính xác đối với những thông tin mà mình cung cấp;",
+  "Điều 3. Giải thích từ ngữ\nTrong Thông tư này, các từ ngữ sau đây được hiểu như sau:\n12. Ngân hàng liên kết là ngân hàng, chi nhánh ngân hàng nước ngoài nơi khách hàng sử dụng ví điện tử mở tài khoản đồng Việt Nam, thẻ ghi nợ và tài khoản đồng Việt Nam, thẻ ghi nợ này được khách hàng sử dụng để liên kết với ví điện tử của chính khách hàng."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Ngân hàng liên kết là ngân hàng, chi nhánh ngân hàng nước ngoài nơi khách hàng sử dụng ví điện tử mở tài khoản đồng Việt Nam, thẻ ghi nợ và tài khoản đồng Việt Nam, thẻ ghi nợ này được khách hàng sử dụng để liên kết với ví điện tử của chính khách hàng.",
+    "source": 5,
+    "quote": "Ngân hàng liên kết là ngân hàng, chi nhánh ngân hàng nước ngoài nơi khách hàng sử dụng ví điện tử mở tài khoản đồng Việt Nam, thẻ ghi nợ và tài khoản đồng Việt Nam, thẻ ghi nợ này được khách hàng sử dụng để liên kết với ví điện tử của chính khách hàng."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1383,
+  "completion_tokens": 496,
+  "total_tokens": 1879
+ },
+ "latency_ms": 1100
+}

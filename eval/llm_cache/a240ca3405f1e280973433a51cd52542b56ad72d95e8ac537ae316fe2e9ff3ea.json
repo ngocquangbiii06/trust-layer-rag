@@ -1,0 +1,33 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Số tài khoản của tôi là [SO_TAI_KHOAN], ví điện tử của tôi phải được liên kết với tài khoản của ai?",
+ "passages": [
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n6. Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết.",
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n3. Trách nhiệm của ngân hàng liên kết:\na) Phối hợp với tổ chức cung ứng dịch vụ ví điện tử và/hoặc tổ chức cung ứng dịch vụ chuyển mạch và bù trừ điện tử để kiểm tra, đối chiếu thông tin khách hàng mở ví điện tử theo thỏa thuận giữa các bên, đảm bảo khách hàng mở ví điện tử là chủ tài khoản đồng Việt Nam hoặc thẻ ghi nợ liên kết với ví điện tử;\nb) Đảm bảo tài khoản đồng Việt Nam hoặc thẻ ghi nợ để liên kết với ví điện tử của khách hàng phải được đăng ký sử dụng dịch vụ thanh toán bằng phương tiện điện tử tại ngân hàng liên kết.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n3. Tổ chức cung ứng dịch vụ ví điện tử không được cho phép khách hàng sử dụng ví điện tử trong trường hợp ví điện tử không liên kết với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n2. Tài khoản đồng Việt Nam hoặc thẻ ghi nợ được khách hàng sử dụng để liên kết với ví điện tử phải có đăng ký sử dụng dịch vụ thanh toán bằng phương tiện điện tử tại ngân hàng liên kết.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n1. Tổ chức cung ứng dịch vụ ví điện tử phải yêu cầu khách hàng hoàn thành việc liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ có gắn với tài khoản đồng Việt Nam của chính khách hàng mở tại ngân hàng liên kết trước khi khách hàng sử dụng và duy trì việc liên kết trong suốt thời gian sử dụng ví điện tử."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Ví điện tử phải được liên kết với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng mở tại ngân hàng liên kết.",
+    "source": 1,
+    "quote": "Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết."
+   },
+   {
+    "text": "Tài khoản đồng Việt Nam hoặc thẻ ghi nợ được khách hàng sử dụng để liên kết với ví điện tử phải có đăng ký sử dụng dịch vụ thanh toán bằng phương tiện điện tử tại ngân hàng liên kết.",
+    "source": 4,
+    "quote": "Tài khoản đồng Việt Nam hoặc thẻ ghi nợ được khách hàng sử dụng để liên kết với ví điện tử phải có đăng ký sử dụng dịch vụ thanh toán bằng phương tiện điện tử tại ngân hàng liên kết."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1019,
+  "completion_tokens": 712,
+  "total_tokens": 1731
+ },
+ "latency_ms": 1497
+}

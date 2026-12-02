@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Phải gửi thông báo cho Ngân hàng Nhà nước trước bao lâu khi bắt đầu cung ứng dịch vụ thanh toán cho hàng hóa, dịch vụ nước ngoài?",
+ "passages": [
+  "Điều 32. Giao dịch thanh toán hàng hóa, dịch vụ nước ngoài\nTrường hợp tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) cung ứng dịch vụ trung gian thanh toán cho khách hàng để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài:\n3. Tổ chức cung ứng dịch vụ trung gian thanh toán gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) chậm nhất là 01 tháng trước thời điểm bắt đầu cung ứng.",
+  "Điều 32. Giao dịch thanh toán hàng hóa, dịch vụ nước ngoài\nTrường hợp tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) cung ứng dịch vụ trung gian thanh toán cho khách hàng để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài:\n1. Tổ chức cung ứng dịch vụ trung gian thanh toán phải có hợp đồng hoặc thỏa thuận với ngân hàng thương mại, chi nhánh ngân hàng nước ngoài (đã được Ngân hàng Nhà nước chấp thuận hoạt động ngoại hối trên thị trường quốc tế) về việc thực hiện thanh toán, quyết toán các giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài.",
+  "Điều 32. Giao dịch thanh toán hàng hóa, dịch vụ nước ngoài\nTrường hợp tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) cung ứng dịch vụ trung gian thanh toán cho khách hàng để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài:\n2. Tổ chức cung ứng dịch vụ trung gian thanh toán phải có biện pháp giám sát để đảm bảo việc thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài thông qua dịch vụ trung gian thanh toán là hợp pháp theo quy định của pháp luật Việt Nam và tuân thủ quy định của pháp luật về quản lý ngoại hối.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n9. Trường hợp thay đổi tên thương mại hoặc thương hiệu ví điện tử sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) và công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 01 tháng trước thời điểm thay đổi tên thương mại hoặc thương hiệu ví điện tử.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n5. Đối với việc sử dụng ví điện tử để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài, tổ chức cung ứng dịch vụ ví điện tử có trách nhiệm:\na) Quy định về giấy tờ, chứng từ liên quan đến các giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài bằng ví điện tử và thực hiện kiểm tra, lưu giữ giấy tờ, chứng từ tuân thủ quy định của pháp luật về quản lý ngoại hối và giao dịch điện tử;\nb) Giám sát chặt chẽ và chịu trách nhiệm đảm bảo việc thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài bằng ví điện tử đúng mục đích, hạn mức sử dụng ví điện tử quy định tại Thông tư này và phù hợp với quy định của pháp luật."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Tổ chức cung ứng dịch vụ trung gian thanh toán gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) chậm nhất là 01 tháng trước thời điểm bắt đầu cung ứng.",
+    "source": 1,
+    "quote": "Tổ chức cung ứng dịch vụ trung gian thanh toán gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) chậm nhất là 01 tháng trước thời điểm bắt đầu cung ứng."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1223,
+  "completion_tokens": 390,
+  "total_tokens": 1613
+ },
+ "latency_ms": 7396
+}

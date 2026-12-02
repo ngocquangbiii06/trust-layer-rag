@@ -2,14 +2,16 @@
 
 import math
 from collections import Counter
+from collections.abc import Callable
 
 from app.text import terms
 
 
 class BM25:
-    def __init__(self, documents: list[str], k1: float = 1.5, b: float = 0.75) -> None:
-        self.k1, self.b = k1, b
-        self._tf = [Counter(terms(doc)) for doc in documents]
+    def __init__(self, documents: list[str], k1: float = 1.5, b: float = 0.75,
+                 term_fn: Callable[[str], list[str]] = terms) -> None:
+        self.k1, self.b, self._terms = k1, b, term_fn
+        self._tf = [Counter(term_fn(doc)) for doc in documents]
         self._len = [sum(tf.values()) for tf in self._tf]
         self._avg = (sum(self._len) / len(self._len)) if self._len else 0.0
         document_frequency: Counter[str] = Counter()
@@ -21,7 +23,7 @@ class BM25:
         }
 
     def scores(self, query: str) -> list[float]:
-        query_terms = set(terms(query))
+        query_terms = set(self._terms(query))
         result = []
         for tf, length in zip(self._tf, self._len, strict=True):
             score = 0.0

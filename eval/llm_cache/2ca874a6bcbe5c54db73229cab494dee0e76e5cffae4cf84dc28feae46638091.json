@@ -1,0 +1,33 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Tiền bị chuyển nhầm vào tài khoản của một người dùng ứng dụng thì bên cung cấp ứng dụng có trách nhiệm gì?",
+ "passages": [
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n1. Đối với khách hàng:\na) Thực hiện lệnh thanh toán của chủ ví điện tử sau khi đã kiểm tra, kiểm soát tính hợp pháp, hợp lệ của lệnh thanh toán;\nb) Lưu giữ và cập nhật đầy đủ các mẫu chữ ký, mẫu dấu (nếu có) của khách hàng đã đăng ký để kiểm tra, đối chiếu trong quá trình sử dụng ví điện tử;\nc) Kịp thời ghi Có vào ví điện tử của khách hàng các lệnh thanh toán chuyển tiền đến, nạp tiền vào ví điện tử; hoàn trả các khoản tiền do sai sót đã ghi Nợ đối với ví điện tử của khách hàng; phối hợp hoàn trả các khoản tiền đã được xác định chuyển nhầm vào ví điện tử của khách hàng theo đề nghị của tổ chức cung ứng dịch vụ ví điện tử, ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện lệnh chuyển tiền;\nd) Thông tin đầy đủ, kịp thời cho chủ ví điện tử về số dư, các giao dịch, chứng từ của các giao dịch phát sinh trên ví điện tử và chịu trách nhiệm về tính chính xác đối với những thông tin mà mình cung cấp;",
+  "Điều 30. Cung cấp thông tin\n3. Khi thực hiện giao dịch chuyển tiền giữa các ví điện tử hoặc giữa ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ có gắn với tài khoản đồng Việt Nam mở tại ngân hàng, chi nhánh ngân hàng nước ngoài, tổ chức cung ứng dịch vụ phục vụ người khởi tạo có trách nhiệm cung cấp cho tổ chức cung ứng dịch vụ phục vụ người thụ hưởng khi được yêu cầu các thông tin tối thiểu liên quan đến thông tin của người khởi tạo giao dịch, gồm: tên của người khởi tạo; số ví điện tử hoặc số tài khoản của người khởi tạo; địa chỉ đăng ký thường trú hoặc số định danh của người khởi tạo hoặc số tham chiếu giao dịch (khi không có tài khoản).",
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n1. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài:\nc) Trường hợp người không cư trú, người cư trú là cá nhân nước ngoài sử dụng ví điện tử của tổ chức cung ứng dịch vụ trung gian thanh toán, ngân hàng, chi nhánh ngân hàng nước ngoài phải có biện pháp kiểm tra, giám sát và đảm bảo:\n(i) Người không cư trú, người cư trú là cá nhân nước ngoài có giấy tờ, chứng từ chứng minh nguồn thu hợp pháp bằng đồng Việt Nam trong trường hợp người không cư trú, người cư trú là cá nhân nước ngoài nạp tiền vào ví điện tử thông qua nộp tiền mặt vào tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử của tổ chức cung ứng dịch vụ ví điện tử mở tại ngân hàng hợp tác;\n(ii) Việc sử dụng tài khoản đồng Việt Nam của người không cư trú, người cư trú là cá nhân nước ngoài để nạp tiền, chuyển tiền vào ví điện tử; rút tiền hoặc chuyển tiền từ ví điện tử về tài khoản đồng Việt Nam phải tuân thủ quy định của pháp luật về quản lý ngoại hối và các quy định của pháp luật có liên quan.",
+  "Điều 29. Bảo vệ dữ liệu cá nhân đối với các nền tảng mạng xã hội, dịch vụ truyền thông trực tuyến\nTổ chức, cá nhân cung cấp dịch vụ mạng xã hội, dịch vụ truyền thông trực tuyến có trách nhiệm sau đây:\n6. Công khai chính sách bảo mật, giải thích rõ cách thức thu thập, sử dụng và chia sẻ dữ liệu cá nhân; cung cấp cho người dùng cơ chế truy cập, chỉnh sửa, xóa dữ liệu và thiết lập quyền riêng tư cho dữ liệu cá nhân, báo cáo các vi phạm về bảo mật và quyền riêng tư; bảo vệ dữ liệu cá nhân của công dân Việt Nam khi chuyển dữ liệu xuyên biên giới; xây dựng quy trình xử lý vi phạm về bảo vệ dữ liệu cá nhân nhanh chóng và hiệu quả.",
+  "Điều 29. Bảo vệ dữ liệu cá nhân đối với các nền tảng mạng xã hội, dịch vụ truyền thông trực tuyến\nTổ chức, cá nhân cung cấp dịch vụ mạng xã hội, dịch vụ truyền thông trực tuyến có trách nhiệm sau đây:\n3. Cung cấp lựa chọn cho phép người dùng từ chối thu thập và chia sẻ tệp dữ liệu (gọi là cookies);"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Bên cung cấp ứng dụng phải phối hợp hoàn trả các khoản tiền đã được xác định chuyển nhầm vào ví điện tử của khách hàng theo đề nghị của tổ chức cung ứng dịch vụ ví điện tử, ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện lệnh chuyển tiền;",
+    "source": 1,
+    "quote": "phối hợp hoàn trả các khoản tiền đã được xác định chuyển nhầm vào ví điện tử của khách hàng theo đề nghị của tổ chức cung ứng dịch vụ ví điện tử, ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện lệnh chuyển tiền;"
+   },
+   {
+    "text": "Bên cung cấp ứng dụng phải hoàn trả các khoản tiền do sai sót đã ghi Nợ đối với ví điện tử của khách hàng;",
+    "source": 1,
+    "quote": "hoàn trả các khoản tiền do sai sót đã ghi Nợ đối với ví điện tử của khách hàng;"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1450,
+  "completion_tokens": 1184,
+  "total_tokens": 2634
+ },
+ "latency_ms": 2026
+}

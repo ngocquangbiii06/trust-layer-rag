@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "To chuc vi dien tu co duoc cap tin dung cho khach hang khong?",
+ "passages": [
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n5. Tổ chức cung ứng dịch vụ ví điện tử không được nhận tiền mặt từ khách hàng để nạp tiền vào ví điện tử; không cho phép khách hàng rút tiền mặt từ ví điện tử tại tổ chức cung ứng dịch vụ ví điện tử; không được phép cấp tín dụng cho khách hàng sử dụng ví điện tử, trả lãi trên số dư ví điện tử.",
+  "Điều 26. Hạn mức giao dịch qua ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử có trách nhiệm kiểm tra, giám sát và đảm bảo việc sử dụng ví điện tử cá nhân của khách hàng là phù hợp với hạn mức đã được tổ chức cung ứng dịch vụ ví điện tử cấp cho khách hàng đó. Tổ chức cung ứng dịch vụ ví điện tử phải chịu hoàn toàn trách nhiệm trong trường hợp khách hàng sử dụng ví điện tử không đúng hạn mức đã được tổ chức cung ứng dịch vụ ví điện tử cấp cho khách hàng theo quy định tại Thông tư này.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n3. Sau khi hoàn thành việc kiểm tra, đối chiếu và xác minh thông tin nhận biết khách hàng, tổ chức cung ứng dịch vụ ví điện tử thực hiện:\na) Trường hợp các tài liệu, thông tin, dữ liệu đã đầy đủ, chính xác và hợp pháp, tổ chức cung ứng dịch vụ ví điện tử cung cấp cho khách hàng nội dung về thỏa thuận mở và sử dụng ví điện tử theo quy định tại Điều 19 Thông tư này;\nb) Trường hợp các tài liệu, thông tin, dữ liệu chưa đầy đủ, chính xác hoặc không khớp đúng, tổ chức cung ứng dịch vụ ví điện tử thông báo cho khách hàng để kiểm tra, hoàn thiện hồ sơ hoặc từ chối mở ví điện tử và nêu rõ lý do cho khách hàng biết;\nc) Trường hợp phát hiện khách hàng sử dụng tài liệu, thông tin, dữ liệu giả mạo, không hợp pháp hoặc khách hàng thuộc Danh sách đen theo quy định pháp luật phòng, chống rửa tiền, tổ chức cung ứng dịch vụ ví điện tử báo cáo cho cơ quan có thẩm quyền và xử lý theo quy định pháp luật.",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử phải xác minh lại thông tin nhận biết khách hàng và kịp thời áp dụng biện pháp theo quy định pháp luật về phòng, chống rửa tiền trong các trường hợp dưới đây:\na) Khách hàng có các dấu hiệu đáng ngờ theo quy định của Luật Phòng, chống rửa tiền;\nb) Tổ chức cung ứng dịch vụ ví điện tử có cơ sở nghi ngờ tính hợp pháp, hợp lệ của các giấy tờ trong hồ sơ mở ví điện tử của khách hàng đã thu thập trước đây;\nc) Thông tin của chủ ví điện tử cá nhân hoặc người đại diện hợp pháp của tổ chức mở ví điện tử có trong Danh sách đen theo quy định pháp luật về phòng, chống rửa tiền, danh sách nghi ngờ gian lận, lừa đảo của Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước hoặc danh sách khách hàng liên quan nghi ngờ gian lận, lừa đảo, vi phạm pháp luật đã được Bộ Công an và cơ quan chức năng khác cung cấp (nếu có);\nd) Thông tin về ví điện tử, chủ ví điện tử sai lệch, không phù hợp thông tin, dữ liệu của cơ quan có thẩm quyền.",
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n3. Khách hàng không được sử dụng ví điện tử để thực hiện các giao dịch cho các mục đích rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt, lừa đảo, gian lận và các hành vi vi phạm pháp luật khác."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Tổ chức cung ứng dịch vụ ví điện tử không được phép cấp tín dụng cho khách hàng sử dụng ví điện tử.",
+    "source": 1,
+    "quote": "không được phép cấp tín dụng cho khách hàng sử dụng ví điện tử, trả lãi trên số dư ví điện tử."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1354,
+  "completion_tokens": 369,
+  "total_tokens": 1723
+ },
+ "latency_ms": 9448
+}

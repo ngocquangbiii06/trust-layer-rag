@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Tổ chức cung ứng dịch vụ ví điện tử có được mở ví điện tử cho chính mình không?",
+ "passages": [
+  "Điều 17. Đối tượng khách hàng sử dụng ví điện tử\n3. Tổ chức cung ứng dịch vụ ví điện tử không được mở ví điện tử cho chính mình.",
+  "Điều 23. Xác thực thông tin khách hàng mở ví điện tử\n1. Chủ ví điện tử phải cung cấp, cập nhật đầy đủ, chính xác các tài liệu, thông tin, dữ liệu trong hồ sơ mở ví điện tử cho tổ chức cung ứng dịch vụ ví điện tử và chịu trách nhiệm về tính trung thực của các tài liệu, thông tin, dữ liệu mà mình cung cấp.",
+  "Điều 26. Hạn mức giao dịch qua ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử có trách nhiệm kiểm tra, giám sát và đảm bảo việc sử dụng ví điện tử cá nhân của khách hàng là phù hợp với hạn mức đã được tổ chức cung ứng dịch vụ ví điện tử cấp cho khách hàng đó. Tổ chức cung ứng dịch vụ ví điện tử phải chịu hoàn toàn trách nhiệm trong trường hợp khách hàng sử dụng ví điện tử không đúng hạn mức đã được tổ chức cung ứng dịch vụ ví điện tử cấp cho khách hàng theo quy định tại Thông tư này.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n3. Sau khi hoàn thành việc kiểm tra, đối chiếu và xác minh thông tin nhận biết khách hàng, tổ chức cung ứng dịch vụ ví điện tử thực hiện:\na) Trường hợp các tài liệu, thông tin, dữ liệu đã đầy đủ, chính xác và hợp pháp, tổ chức cung ứng dịch vụ ví điện tử cung cấp cho khách hàng nội dung về thỏa thuận mở và sử dụng ví điện tử theo quy định tại Điều 19 Thông tư này;\nb) Trường hợp các tài liệu, thông tin, dữ liệu chưa đầy đủ, chính xác hoặc không khớp đúng, tổ chức cung ứng dịch vụ ví điện tử thông báo cho khách hàng để kiểm tra, hoàn thiện hồ sơ hoặc từ chối mở ví điện tử và nêu rõ lý do cho khách hàng biết;\nc) Trường hợp phát hiện khách hàng sử dụng tài liệu, thông tin, dữ liệu giả mạo, không hợp pháp hoặc khách hàng thuộc Danh sách đen theo quy định pháp luật phòng, chống rửa tiền, tổ chức cung ứng dịch vụ ví điện tử báo cáo cho cơ quan có thẩm quyền và xử lý theo quy định pháp luật.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n1. Khi có nhu cầu mở ví điện tử, khách hàng cung cấp cho tổ chức cung ứng dịch vụ ví điện tử nơi đề nghị mở ví điện tử các tài liệu, thông tin, dữ liệu để xác minh thông tin nhận biết khách hàng theo quy định tại Điều 18 Thông tư này."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Tổ chức cung ứng dịch vụ ví điện tử không được mở ví điện tử cho chính mình.",
+    "source": 1,
+    "quote": "Tổ chức cung ứng dịch vụ ví điện tử không được mở ví điện tử cho chính mình."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1071,
+  "completion_tokens": 247,
+  "total_tokens": 1318
+ },
+ "latency_ms": 949
+}

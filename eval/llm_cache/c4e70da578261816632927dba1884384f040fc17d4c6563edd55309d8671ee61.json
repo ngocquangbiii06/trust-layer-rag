@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Chủ ví được dùng ví điện tử vào những việc gì, và khách hàng bị cấm dùng ví vào mục đích nào?",
+ "passages": [
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n1. Đối với khách hàng:\ng) Hướng dẫn khách hàng sử dụng ví điện tử an toàn, thông báo, giải thích cho khách hàng về hành vi bị cấm trong mở, sử dụng ví điện tử và giải đáp, xử lý kịp thời thắc mắc, khiếu nại của khách hàng trong mở và sử dụng ví điện tử theo quy định tại Thông tư này và thỏa thuận giữa chủ ví điện tử với tổ chức cung ứng dịch vụ ví điện tử;",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n4. Tuân thủ quy định pháp luật về phòng, chống rửa tiền và tài trợ khủng bố và không thực hiện những hành vi bị cấm về mở và sử dụng ví điện tử theo quy định tại Điều 8 Nghị định số 52/2024/NĐ-CP.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n1. Đối với khách hàng:\na) Thực hiện lệnh thanh toán của chủ ví điện tử sau khi đã kiểm tra, kiểm soát tính hợp pháp, hợp lệ của lệnh thanh toán;\nb) Lưu giữ và cập nhật đầy đủ các mẫu chữ ký, mẫu dấu (nếu có) của khách hàng đã đăng ký để kiểm tra, đối chiếu trong quá trình sử dụng ví điện tử;\nc) Kịp thời ghi Có vào ví điện tử của khách hàng các lệnh thanh toán chuyển tiền đến, nạp tiền vào ví điện tử; hoàn trả các khoản tiền do sai sót đã ghi Nợ đối với ví điện tử của khách hàng; phối hợp hoàn trả các khoản tiền đã được xác định chuyển nhầm vào ví điện tử của khách hàng theo đề nghị của tổ chức cung ứng dịch vụ ví điện tử, ngân hàng, chi nhánh ngân hàng nước ngoài thực hiện lệnh chuyển tiền;\nd) Thông tin đầy đủ, kịp thời cho chủ ví điện tử về số dư, các giao dịch, chứng từ của các giao dịch phát sinh trên ví điện tử và chịu trách nhiệm về tính chính xác đối với những thông tin mà mình cung cấp;",
+  "Điều 19. Thỏa thuận mở và sử dụng ví điện tử\n1. Thỏa thuận mở và sử dụng ví điện tử giữa tổ chức cung ứng dịch vụ ví điện tử và khách hàng phải bao gồm tối thiểu các nội dung sau đây:\nl) Việc thực hiện các biện pháp quản lý rủi ro, đảm bảo an toàn, bảo mật trong sử dụng ví điện tử, trong đó bao gồm: các trường hợp xác minh lại thông tin nhận biết khách hàng và việc từ chối thực hiện giao dịch hoặc tạm dừng thực hiện các giao dịch trên ví điện tử phù hợp với quy định tại Điều 28 Thông tư này;\nm) Việc xử lý dữ liệu cá nhân của khách hàng hoặc dữ liệu cá nhân do khách hàng cung cấp, việc cung cấp thông tin cho bên thứ ba nhằm phục vụ việc cung ứng dịch vụ thanh toán cho khách hàng, xử lý các trường hợp nghi ngờ gian lận, giả mạo, vi phạm quy định pháp luật;\nn) Các trường hợp cung cấp thông tin bao gồm:\n(i) Cung cấp thông tin theo yêu cầu của cơ quan có thẩm quyền theo quy định của pháp luật hoặc được sự chấp thuận của khách hàng;\n(ii) Cung cấp thông tin về số dư trên ví điện tử cho người đại diện, người thừa kế (hoặc người đại diện của người thừa kế) của chủ ví điện tử cá nhân khi chủ ví điện tử chết hoặc bị tuyên bố là đã chết.",
+  "Điều 19. Thỏa thuận mở và sử dụng ví điện tử\n1. Thỏa thuận mở và sử dụng ví điện tử giữa tổ chức cung ứng dịch vụ ví điện tử và khách hàng phải bao gồm tối thiểu các nội dung sau đây:\nh) Các trường hợp đóng ví điện tử và xử lý số dư còn lại khi đóng ví điện tử, bao gồm:\n(i) Trường hợp phát hiện khách hàng sử dụng giấy tờ giả, mạo danh để mở hoặc sử dụng ví điện tử cho mục đích lừa đảo, gian lận hoặc các hoạt động bất hợp pháp khác;\n(ii) Trường hợp ví điện tử không phát sinh giao dịch trong khoảng thời gian nhất định theo quy định của tổ chức cung ứng dịch vụ ví điện tử;\n(iii) Các trường hợp khác phù hợp quy định pháp luật;\ni) Việc cung cấp thông tin và hình thức thông báo cho chủ ví điện tử biết về: số dư và các giao dịch phát sinh trên ví điện tử; việc ví điện tử bị đóng; thời điểm hết hạn hiệu lực, hạn sử dụng của giấy tờ tùy thân trong hồ sơ mở ví điện tử và các thông tin cần thiết khác trong quá trình sử dụng ví điện tử;\nk) Phương thức tiếp nhận đề nghị tra soát, khiếu nại; thời hạn xử lý đề nghị tra soát, khiếu nại và việc xử lý kết quả tra soát, khiếu nại theo quy định của Ngân hàng Nhà nước về cung ứng dịch vụ thanh toán không dùng tiền mặt;"
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1593,
+  "completion_tokens": 285,
+  "total_tokens": 1878
+ },
+ "latency_ms": 11387
+}

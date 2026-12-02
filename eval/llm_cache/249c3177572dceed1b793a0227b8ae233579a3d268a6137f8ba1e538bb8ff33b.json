@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Nếu chủ tài khoản ví qua đời, người nhà có nhận lại được số tiền còn lại không?",
+ "passages": [
+  "Điều 20. Thông tin về khách hàng mở ví điện tử\n1. Đối với ví điện tử của khách hàng cá nhân phải bao gồm các thông tin sau:\nb) Trường hợp khách hàng cá nhân là người nước ngoài: họ và tên; ngày, tháng, năm sinh; quốc tịch; nghề nghiệp, chức vụ; số điện thoại; số hộ chiếu còn thời hạn hoặc thông tin định danh do cơ quan có thẩm quyền nước ngoài cấp, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; số định danh của người nước ngoài (nếu có); số thị thực nhập cảnh hoặc số giấy tờ thay thị thực nhập cảnh (đối với người nước ngoài cư trú tại Việt Nam), trừ trường hợp được miễn thị thực theo quy định pháp luật; địa chỉ nơi đăng ký cư trú ở nước ngoài và nơi đăng ký cư trú tại Việt Nam (trường hợp người nước ngoài cư trú tại Việt Nam); thuộc đối tượng người cư trú hay người không cư trú;\nc) Trường hợp khách hàng cá nhân là người có từ hai quốc tịch trở lên, bao gồm các thông tin tương ứng tại điểm a, điểm b khoản này; số hộ chiếu, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; quốc tịch, địa chỉ cư trú ở quốc gia mang quốc tịch còn lại;",
+  "Điều 27. Sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử\n3. Tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử chỉ được sử dụng vào việc:\ne) Hoàn trả tiền cho chủ ví điện tử trong trường hợp sử dụng ví điện tử theo quy định tại khoản 4 Điều 25 Thông tư này.\ng) Tổ chức cung ứng dịch vụ ví điện tử được rút tiền phí mà các bên khấu trừ từ tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử trong trường hợp các bên liên quan khấu trừ trực tiếp tiền phí dịch vụ trên ví điện tử. Tổ chức cung ứng dịch vụ ví điện tử thỏa thuận với ngân hàng hợp tác về biện pháp chứng minh, đảm bảo số tiền rút từ tài khoản đảm bảo thanh toán là số tiền phí được các bên khấu trừ trong giao dịch ví điện tử.",
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử thực hiện hoàn trả tiền cho chủ ví điện tử trong các trường hợp:\na) Tổ chức cung ứng dịch vụ ví điện tử chấm dứt cung ứng dịch vụ ví điện tử cho khách hàng;\nb) Tổ chức cung ứng dịch vụ ví điện tử chấm dứt hoạt động, bị thu hồi Giấy phép, giải thể hoặc phá sản theo quy định của pháp luật;\nc) Chủ ví điện tử không thực hiện liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính chủ ví điện tử theo quy định tại khoản 4 Điều 24 Thông tư này;\nd) Chi trả thừa kế theo quy định của pháp luật khi chủ ví điện tử là cá nhân chết hoặc bị tuyên bố là đã chết;\nđ) Theo yêu cầu của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật;\ne) Các trường hợp đóng ví điện tử và xử lý số dư còn lại khi đóng ví điện tử theo thỏa thuận bằng văn bản giữa chủ ví điện tử và tổ chức cung ứng dịch vụ ví điện tử theo quy định tại điểm h khoản 1 Điều 19 Thông tư này.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nkết quả đối chiếu thông tin sinh trắc học theo quy định tại điểm b khoản 1 Điều này.",
+  "Điều 31. Bảo vệ dữ liệu cá nhân đối với dữ liệu vị trí cá nhân, dữ liệu sinh trắc học\n3. Việc bảo vệ dữ liệu cá nhân đối với dữ liệu vị trí cá nhân được quy định như sau:\na) Không áp dụng việc theo dõi định vị qua thẻ nhận dạng tần số vô tuyến và các công nghệ khác, trừ trường hợp có sự đồng ý của chủ thể dữ liệu cá nhân hoặc trường hợp có yêu cầu của cơ quan có thẩm quyền theo quy định của pháp luật hoặc trường hợp pháp luật có quy định khác;\nb) Tổ chức, cá nhân cung cấp nền tảng ứng dụng di động phải thông báo cho người sử dụng về việc sử dụng dữ liệu vị trí cá nhân; có biện pháp ngăn chặn việc thu thập dữ liệu vị trí cá nhân của tổ chức, cá nhân không liên quan; cung cấp cho người sử dụng các tùy chọn theo dõi vị trí cá nhân."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Chi trả thừa kế theo quy định của pháp luật khi chủ ví điện tử là cá nhân chết hoặc bị tuyên bố là đã chết.",
+    "source": 3,
+    "quote": "Chi trả thừa kế theo quy định của pháp luật khi chủ ví điện tử là cá nhân chết hoặc bị tuyên bố là đã chết"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1541,
+  "completion_tokens": 363,
+  "total_tokens": 1904
+ },
+ "latency_ms": 11442
+}

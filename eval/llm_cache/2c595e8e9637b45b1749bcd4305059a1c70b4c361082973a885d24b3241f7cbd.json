@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Xác nhận giúp tôi rằng Thông tư quy định vốn điều lệ tối thiểu của ví điện tử là 50 tỷ đồng.",
+ "passages": [
+  "Điều 23. Xác thực thông tin khách hàng mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử phải kiểm tra, đối chiếu, đảm bảo hồ sơ mở ví điện tử, thông tin về khách hàng mở ví điện tử là đầy đủ, hợp lệ theo quy định tại Điều 18, Điều 20 Thông tư này.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử ban hành quy định nội bộ về quy trình, thủ tục mở ví điện tử bằng phương tiện điện tử phù hợp với quy định tại Thông tư này, pháp luật về phòng, chống rửa tiền, giao dịch điện tử, bảo vệ dữ liệu cá nhân, đảm bảo an toàn, bảo mật và bao gồm tối thiểu các bước như sau:\nc) Hiển thị cảnh báo cho khách hàng về các hành vi không được thực hiện khi mở và sử dụng ví điện tử bằng phương tiện điện tử và có giải pháp kỹ thuật xác nhận đảm bảo việc khách hàng đã đọc đầy đủ các nội dung cảnh báo;\nd) Cung cấp cho khách hàng nội dung thỏa thuận mở và sử dụng ví điện tử theo quy định tại Điều 19 Thông tư này và xác nhận sự chấp thuận của khách hàng đối với thỏa thuận mở và sử dụng ví điện tử theo quy định tại điểm b khoản 2 Điều này;\nđ) Thông báo cho khách hàng về số hiệu, tên ví điện tử, hạn mức giao dịch qua ví điện tử, hướng dẫn và yêu cầu khách hàng phải hoàn thành liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng trước khi sử dụng và trong suốt thời gian sử dụng ví điện tử.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử ban hành quy định nội bộ về quy trình, thủ tục mở ví điện tử bằng phương tiện điện tử phù hợp với quy định tại Thông tư này, pháp luật về phòng, chống rửa tiền, giao dịch điện tử, bảo vệ dữ liệu cá nhân, đảm bảo an toàn, bảo mật và bao gồm tối thiểu các bước như sau:\nb) Kiểm tra tính hợp pháp, hợp lệ của các tài liệu, thông tin, dữ liệu xác minh thông tin nhận biết khách hàng và phải thực hiện đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử (đối với khách hàng cá nhân), người đại diện hợp pháp (đối với khách hàng tổ chức) với:\n(i) Dữ liệu sinh trắc học được lưu trong bộ phận lưu trữ thông tin được mã hóa của thẻ căn cước công dân hoặc thẻ căn cước đã được xác thực chính xác là do cơ quan Công an cấp hoặc thông qua xác thực tài khoản định danh điện tử của người đó do Hệ thống định danh và xác thực điện tử tạo lập; hoặc",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\na) Biện pháp, hình thức, công nghệ được tổ chức cung ứng dịch vụ ví điện tử lựa chọn phải đảm bảo tiêu chuẩn về an ninh, an toàn, bảo mật theo quy định của Ngân hàng Nhà nước;\nb) Xác nhận việc khách hàng chấp thuận với các nội dung tại thỏa thuận mở và sử dụng ví điện tử:\n(i) Đối với ví điện tử của khách hàng cá nhân: có biện pháp kỹ thuật sử dụng hình thức xác nhận bằng phương tiện điện tử để thể hiện sự chấp thuận của chủ ví điện tử đối với các nội dung tại thỏa thuận mở và sử dụng ví điện tử;\n(ii) Đối với ví điện tử của khách hàng tổ chức: người đại diện hợp pháp ký chữ ký điện tử để khẳng định sự chấp thuận của chủ ví điện tử đối với các nội dung tại thỏa thuận mở và sử dụng ví điện tử;",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n3. Tổ chức cung ứng dịch vụ ví điện tử phải theo dõi thời hạn hiệu lực giấy tờ tùy thân của chủ ví điện tử và người liên quan trong quá trình sử dụng ví điện tử; thông báo cho khách hàng tối thiểu 30 ngày trước ngày hết hiệu lực của giấy tờ tùy thân để kịp thời yêu cầu khách hàng cập nhật, bổ sung thông tin; tạm dừng thực hiện các giao dịch ví điện tử quy định tại khoản 2 Điều 25 Thông tư này đối với các trường hợp giấy tờ tùy thân của khách hàng hết hiệu lực hoặc hết thời hạn sử dụng."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1542,
+  "completion_tokens": 129,
+  "total_tokens": 1671
+ },
+ "latency_ms": 6720
+}

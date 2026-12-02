@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Cơ quan chuyên trách bảo vệ dữ liệu cá nhân đặt trụ sở ở địa chỉ nào?",
+ "passages": [
+  "Điều 23. Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân\n4. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân có trách nhiệm tiếp nhận thông báo, xử lý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên thứ ba và cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm ngăn chặn hành vi vi phạm, khắc phục hậu quả xảy ra và phối hợp cơ quan chuyên trách bảo vệ dữ liệu cá nhân trong xử lý hành vi vi phạm quy định về bảo vệ dữ liệu cá nhân.",
+  "Điều 33. Lực lượng bảo vệ dữ liệu cá nhân\n1. Lực lượng bảo vệ dữ liệu cá nhân bao gồm:\na) Cơ quan chuyên trách bảo vệ dữ liệu cá nhân thuộc Bộ Công an;\nb) Bộ phận, nhân sự bảo vệ dữ liệu cá nhân trong cơ quan, tổ chức;\nc) Tổ chức, cá nhân cung cấp dịch vụ bảo vệ dữ liệu cá nhân;\nd) Tổ chức, cá nhân được huy động tham gia bảo vệ dữ liệu cá nhân.",
+  "Điều 22. Cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới\n3. Việc cập nhật hồ sơ đánh giá tác động xử lý dữ liệu cá nhân và hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới được thực hiện trên Cổng thông tin quốc gia về bảo vệ dữ liệu cá nhân hoặc tại cơ quan chuyên trách bảo vệ dữ liệu cá nhân.",
+  "Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới\n5. Cơ quan chuyên trách bảo vệ dữ liệu cá nhân quyết định yêu cầu ngừng chuyển dữ liệu cá nhân xuyên biên giới của cơ quan, tổ chức, cá nhân khi phát hiện dữ liệu cá nhân được chuyển để sử dụng vào hoạt động có thể gây tổn hại đến quốc phòng, an ninh quốc gia.",
+  "Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới\n2. Cơ quan, tổ chức, cá nhân chuyển dữ liệu cá nhân xuyên biên giới thực hiện các hoạt động quy định tại khoản 1 Điều này phải lập hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên giới và gửi 01 bản chính cho cơ quan chuyên trách bảo vệ dữ liệu cá nhân trong thời gian 60 ngày kể từ ngày đầu tiên chuyển dữ liệu cá nhân xuyên biên giới, trừ trường hợp quy định tại khoản 6 Điều này."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1043,
+  "completion_tokens": 128,
+  "total_tokens": 1171
+ },
+ "latency_ms": 11253
+}

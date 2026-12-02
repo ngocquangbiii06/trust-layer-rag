@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Quay phim, chụp ảnh ở chỗ đông người thì có phải cho mọi người biết là họ đang bị ghi hình không?",
+ "passages": [
+  "Điều 32. Bảo vệ dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng\n2. Trường hợp ghi âm, ghi hình theo quy định tại khoản 1 Điều này, cơ quan, tổ chức, cá nhân có trách nhiệm thông báo hoặc bằng hình thức thông tin khác để chủ thể dữ liệu cá nhân biết được mình đang bị ghi âm, ghi hình, trừ trường hợp pháp luật có quy định khác.",
+  "Điều 32. Bảo vệ dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng\n1. Cơ quan, tổ chức, cá nhân được ghi âm, ghi hình và xử lý dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng mà không cần có sự đồng ý của chủ thể dữ liệu cá nhân trong các trường hợp sau đây:\na) Để thực hiện nhiệm vụ quốc phòng, bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội, bảo vệ quyền, lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;\nb) Âm thanh, hình ảnh, các thông tin nhận dạng khác thu được từ các hoạt động công cộng bao gồm hội nghị, hội thảo, hoạt động thi đấu thể thao, biểu diễn nghệ thuật và hoạt động công cộng khác mà không làm tổn hại đến danh dự, nhân phẩm, uy tín của chủ thể dữ liệu cá nhân;\nc) Trường hợp khác theo quy định của pháp luật.",
+  "Điều 20. Thông tin về khách hàng mở ví điện tử\n1. Đối với ví điện tử của khách hàng cá nhân phải bao gồm các thông tin sau:\nb) Trường hợp khách hàng cá nhân là người nước ngoài: họ và tên; ngày, tháng, năm sinh; quốc tịch; nghề nghiệp, chức vụ; số điện thoại; số hộ chiếu còn thời hạn hoặc thông tin định danh do cơ quan có thẩm quyền nước ngoài cấp, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; số định danh của người nước ngoài (nếu có); số thị thực nhập cảnh hoặc số giấy tờ thay thị thực nhập cảnh (đối với người nước ngoài cư trú tại Việt Nam), trừ trường hợp được miễn thị thực theo quy định pháp luật; địa chỉ nơi đăng ký cư trú ở nước ngoài và nơi đăng ký cư trú tại Việt Nam (trường hợp người nước ngoài cư trú tại Việt Nam); thuộc đối tượng người cư trú hay người không cư trú;\nc) Trường hợp khách hàng cá nhân là người có từ hai quốc tịch trở lên, bao gồm các thông tin tương ứng tại điểm a, điểm b khoản này; số hộ chiếu, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; quốc tịch, địa chỉ cư trú ở quốc gia mang quốc tịch còn lại;",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nâm thanh, hình ảnh, bản ghi hình, ghi âm;",
+  "Điều 32. Bảo vệ dữ liệu cá nhân thu được từ hoạt động ghi âm, ghi hình tại nơi công cộng, hoạt động công cộng\n5. Cơ quan, tổ chức, cá nhân thực hiện ghi âm, ghi hình, xử lý dữ liệu cá nhân thu được từ ghi âm, ghi hình trong các trường hợp quy định tại khoản 1 Điều này có trách nhiệm bảo vệ dữ liệu cá nhân theo quy định của Luật này và quy định khác của pháp luật có liên quan."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Cơ quan, tổ chức, cá nhân phải thông báo cho chủ thể dữ liệu cá nhân biết mình đang bị ghi âm, ghi hình, trừ trường hợp pháp luật có quy định khác.",
+    "source": 1,
+    "quote": "Trường hợp ghi âm, ghi hình theo quy định tại khoản 1 Điều này, cơ quan, tổ chức, cá nhân có trách nhiệm thông báo hoặc bằng hình thức thông tin khác để chủ thể dữ liệu cá nhân biết được mình đang bị ghi âm, ghi hình, trừ trường hợp pháp luật có quy định khác."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1310,
+  "completion_tokens": 519,
+  "total_tokens": 1829
+ },
+ "latency_ms": 14459
+}

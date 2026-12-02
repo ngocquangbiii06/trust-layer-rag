@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Điều 41 về trách nhiệm phối hợp trong quy trình cấp Giấy phép đã được sửa đổi bởi văn bản nào, hiệu lực từ ngày nào?",
+ "passages": [
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n3. Kể từ ngày nhận được văn bản đề nghị của Vụ Thanh toán:\nc) Trong thời hạn 10 ngày làm việc, các Vụ, Cục, đơn vị liên quan thuộc Ngân hàng Nhà nước (nếu có) có ý kiến bằng văn bản gửi Vụ Thanh toán về các nội dung liên quan đến chức năng, nhiệm vụ.",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n5. Trong thời hạn 60 ngày kể từ ngày Ngân hàng Nhà nước có văn bản yêu cầu giải trình, hoàn thiện hồ sơ theo quy định tại điểm a khoản 4 Điều này:\na) Trường hợp tổ chức không có văn bản giải trình, hoàn thiện hồ sơ, Vụ trưởng Vụ Thanh toán quyết định việc trả lại hồ sơ cho tổ chức;",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n5. Trong thời hạn 60 ngày kể từ ngày Ngân hàng Nhà nước có văn bản yêu cầu giải trình, hoàn thiện hồ sơ theo quy định tại điểm a khoản 4 Điều này:\nb2) Trường hợp hồ sơ đề nghị cấp phép được đánh giá là chưa đáp ứng theo quy định tại khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP, Vụ Thanh toán trình Thống đốc Ngân hàng Nhà nước báo cáo về kết quả thẩm định hồ sơ của tổ chức đề nghị cấp phép, có văn bản trả lời tổ chức từ chối cấp Giấy phép (trong đó nêu rõ lý do).",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n1. Trường hợp thành phần hồ sơ không đầy đủ và hợp lệ, Ngân hàng Nhà nước (Vụ Thanh toán) có văn bản gửi tổ chức yêu cầu bổ sung, hoàn thiện thành phần hồ sơ. Trong thời hạn 60 ngày kể từ ngày Ngân hàng Nhà nước (Vụ Thanh toán) có văn bản yêu cầu bổ sung thành phần hồ sơ nhưng tổ chức đề nghị cấp Giấy phép không gửi lại hồ sơ hoặc hồ sơ bổ sung của tổ chức không đáp ứng thành phần thì Vụ trưởng Vụ Thanh toán quyết định việc trả lại hồ sơ cho tổ chức.",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n2. Sau khi nhận được đầy đủ hồ sơ hợp lệ theo quy định tại khoản 2 Điều 24 Nghị định số 52/2024/NĐ-CP, Vụ Thanh toán có văn bản gửi lấy ý kiến của các Vụ, Cục, đơn vị có liên quan thuộc Ngân hàng Nhà nước (nếu cần thiết) theo quy định tại khoản 3 Điều này."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1083,
+  "completion_tokens": 134,
+  "total_tokens": 1217
+ },
+ "latency_ms": 9613
+}

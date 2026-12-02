@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Giao dịch thanh toán không dùng tiền mặt qua dịch vụ trung gian thanh toán trên lãnh thổ Việt Nam phải dùng đồng tiền nào?",
+ "passages": [
+  "Điều 7. Đồng tiền sử dụng trong giao dịch\n1. Các giao dịch thanh toán không dùng tiền mặt thực hiện qua dịch vụ trung gian thanh toán trên lãnh thổ Việt Nam phải được thực hiện bằng đồng Việt Nam, trừ các trường hợp được sử dụng ngoại hối trên lãnh thổ Việt Nam tuân thủ quy định của pháp luật về quản lý ngoại hối.",
+  "Điều 7. Đồng tiền sử dụng trong giao dịch\n3. Trường hợp tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) cung ứng dịch vụ trung gian thanh toán cho khách hàng để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài, đồng tiền khách hàng sử dụng để thanh toán qua một hoặc một số dịch vụ trung gian thanh toán là đồng Việt Nam.",
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n6. Trường hợp tổ chức cung ứng dịch vụ trung gian thanh toán ký kết hợp đồng hoặc thỏa thuận trực tiếp với đơn vị chấp nhận thanh toán (hợp đồng hoặc thỏa thuận không có ngân hàng hợp tác tham gia), tổ chức cung ứng dịch vụ trung gian thanh toán phải thực hiện trách nhiệm đối với đơn vị chấp nhận thanh toán như trách nhiệm của tổ chức cung ứng dịch vụ thanh toán đối với đơn vị chấp nhận thanh toán theo quy định của Ngân hàng Nhà nước về cung ứng dịch vụ thanh toán không dùng tiền mặt.",
+  "Điều 32. Giao dịch thanh toán hàng hóa, dịch vụ nước ngoài\nTrường hợp tổ chức cung ứng dịch vụ trung gian thanh toán (trừ tổ chức cung ứng dịch vụ chuyển mạch tài chính) cung ứng dịch vụ trung gian thanh toán cho khách hàng để thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài:\n2. Tổ chức cung ứng dịch vụ trung gian thanh toán phải có biện pháp giám sát để đảm bảo việc thực hiện giao dịch thanh toán cho hàng hóa, dịch vụ nước ngoài thông qua dịch vụ trung gian thanh toán là hợp pháp theo quy định của pháp luật Việt Nam và tuân thủ quy định của pháp luật về quản lý ngoại hối.",
+  "Điều 31. Giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam\nTrường hợp tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán cho khách hàng là người không cư trú và người nước ngoài cư trú tại Việt Nam để thực hiện giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam:\n4. Tổ chức nước ngoài cung ứng dịch vụ thanh toán, dịch vụ trung gian thanh toán cho khách hàng là người không cư trú và người nước ngoài cư trú tại Việt Nam để thực hiện giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam không được thanh toán trực tiếp cho tổ chức cung ứng dịch vụ trung gian thanh toán."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "đồng Việt Nam",
+    "source": 1,
+    "quote": "Các giao dịch thanh toán không dùng tiền mặt thực hiện qua dịch vụ trung gian thanh toán trên lãnh thổ Việt Nam phải được thực hiện bằng đồng Việt Nam, trừ các trường hợp được sử dụng ngoại hối trên lãnh thổ Việt Nam tuân thủ quy định của pháp luật về quản lý ngoại hối."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1094,
+  "completion_tokens": 468,
+  "total_tokens": 1562
+ },
+ "latency_ms": 8589
+}

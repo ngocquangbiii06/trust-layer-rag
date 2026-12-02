@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Ví điện tử phải hoàn tiền cho khách hàng trong vòng bao nhiêu giờ kể từ khi khách yêu cầu?",
+ "passages": [
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n4. Sau khi khách hàng đồng ý với các nội dung về thỏa thuận mở và sử dụng ví điện tử, tổ chức cung ứng dịch vụ ví điện tử thực hiện mở ví điện tử và thông báo cho khách hàng về số hiệu, tên ví điện tử, hướng dẫn và yêu cầu khách hàng phải hoàn thành liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng trước khi sử dụng và trong suốt thời gian sử dụng ví điện tử.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n1. Tổ chức cung ứng dịch vụ ví điện tử phải yêu cầu khách hàng hoàn thành việc liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ có gắn với tài khoản đồng Việt Nam của chính khách hàng mở tại ngân hàng liên kết trước khi khách hàng sử dụng và duy trì việc liên kết trong suốt thời gian sử dụng ví điện tử.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử ban hành quy định nội bộ về quy trình, thủ tục mở ví điện tử bằng phương tiện điện tử phù hợp với quy định tại Thông tư này, pháp luật về phòng, chống rửa tiền, giao dịch điện tử, bảo vệ dữ liệu cá nhân, đảm bảo an toàn, bảo mật và bao gồm tối thiểu các bước như sau:\nc) Hiển thị cảnh báo cho khách hàng về các hành vi không được thực hiện khi mở và sử dụng ví điện tử bằng phương tiện điện tử và có giải pháp kỹ thuật xác nhận đảm bảo việc khách hàng đã đọc đầy đủ các nội dung cảnh báo;\nd) Cung cấp cho khách hàng nội dung thỏa thuận mở và sử dụng ví điện tử theo quy định tại Điều 19 Thông tư này và xác nhận sự chấp thuận của khách hàng đối với thỏa thuận mở và sử dụng ví điện tử theo quy định tại điểm b khoản 2 Điều này;\nđ) Thông báo cho khách hàng về số hiệu, tên ví điện tử, hạn mức giao dịch qua ví điện tử, hướng dẫn và yêu cầu khách hàng phải hoàn thành liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng trước khi sử dụng và trong suốt thời gian sử dụng ví điện tử.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n1. Đối với khách hàng:\n(vi) Yêu cầu khách hàng phải có tài khoản đồng Việt Nam mở tại ngân hàng, chi nhánh ngân hàng nước ngoài trước khi sử dụng dịch vụ; yêu cầu khách hàng phải hoàn thành việc liên kết ví điện tử với tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ có gắn với tài khoản đồng Việt Nam của chính khách hàng theo quy định tại Điều 24 Thông tư này;",
+  "Điều 29. Các biện pháp đảm bảo an toàn khi cung ứng dịch vụ ví điện tử cho khách hàng\nTrước khi cung ứng dịch vụ cho khách hàng, tổ chức cung ứng dịch vụ phải:\n4. Ban hành quy định nội bộ về các biện pháp xử lý để ngăn chặn khách hàng sử dụng ví điện tử khi chưa liên kết hoặc không còn liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1226,
+  "completion_tokens": 89,
+  "total_tokens": 1315
+ },
+ "latency_ms": 14079
+}

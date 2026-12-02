@@ -25,13 +25,21 @@
   .tag { display:inline-block; font-size:.78rem; padding:1px 8px; border-radius:99px; border:1px solid var(--line); margin-right:6px; color:var(--muted); }
   .samples button { background:transparent; color:var(--accent); border:1px solid var(--line); margin:4px 6px 0 0; padding:4px 10px; font-size:.85rem; }
   .note { color:var(--muted); font-size:.8rem; margin-top:24px; }
+  select { padding:10px 8px; font:inherit; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
+  .disclaimer { color:var(--warn); font-size:.85rem; margin:8px 0 0; }
 </style>
 </head>
 <body>
 <main>
   <h1>Trợ lý chính sách Ví Mây</h1>
-  <p class="sub">Trả lời từ tài liệu chính sách, có trích dẫn. Không đủ căn cứ thì từ chối. Dữ liệu và công ty đều là giả lập.</p>
+  <p class="sub">Trả lời từ tài liệu, có trích dẫn tới đúng Điều/Khoản. Không đủ căn cứ thì từ chối. Tài liệu chính sách Ví Mây và công ty đều là giả lập.</p>
+  <p class="disclaimer" id="disclaimer" hidden>Công cụ tra cứu chữ trong văn bản, không phải tư vấn pháp lý. Văn bản là bản chụp tại ngày ghi ở từng trích dẫn.</p>
   <form id="form">
+    <select id="corpus" aria-label="Nguồn tài liệu">
+      <option value="all">Tất cả tài liệu</option>
+      <option value="legal">Văn bản pháp luật</option>
+      <option value="vimay">Chính sách Ví Mây (giả lập)</option>
+    </select>
     <input id="q" placeholder="Ví dụ: Nhập sai mã PIN mấy lần thì bị khóa?" autocomplete="off" required minlength="3">
     <button id="go">Hỏi</button>
   </form>
@@ -41,17 +49,31 @@
 </main>
 <script>
 const out = document.getElementById("out"), q = document.getElementById("q"), go = document.getElementById("go");
+const legalSamples = ["Chậm nhất bao nhiêu giờ kể từ khi phát hiện vi phạm thì phải thông báo?", "Quy định về hạn mức giao dịch qua ví điện tử cá nhân trong một tháng do văn bản nào sửa?", "Dữ liệu cá nhân nhạy cảm là gì?"];
 const samples = ["Nhập sai mã PIN mấy lần thì bị khóa?", "Rút tiền về ngân hàng mất phí bao nhiêu?", "Số hotline của Ví Mây là gì?", "Thời tiết Hà Nội hôm nay thế nào?"];
-const box = document.getElementById("samples");
-samples.forEach(s => { const b = document.createElement("button"); b.type = "button"; b.textContent = s; b.onclick = () => { q.value = s; ask(); }; box.appendChild(b); });
+const box = document.getElementById("samples"), corpus = document.getElementById("corpus"), disclaimer = document.getElementById("disclaimer");
+function drawSamples() {
+  const list = corpus.value === "vimay" ? samples : corpus.value === "legal" ? legalSamples : [legalSamples[0], samples[0]];
+  disclaimer.hidden = corpus.value === "vimay";
+  box.innerHTML = "";
+  list.forEach(s => { const b = document.createElement("button"); b.type = "button"; b.textContent = s; b.onclick = () => { q.value = s; ask(); }; box.appendChild(b); });
+}
+corpus.addEventListener("change", drawSamples);
+drawSamples();
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 async function ask() {
   go.disabled = true; out.innerHTML = '<div class="card">Đang tìm trong tài liệu…</div>';
   try {
-    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q.value }) });
+    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q.value, corpus: corpus.value }) });
     const d = await r.json();
     if (!r.ok) { out.innerHTML = `<div class="card abstain">Lỗi: ${esc(d.detail || r.status)}</div>`; return; }
-    const cites = d.citations.map(c => `<div class="cite"><b>[${c.id}]</b> ${esc(c.doc_title)} · ${esc(c.heading)}<br><em>“${esc(c.quote)}”</em></div>`).join("");
+    const cites = d.citations.map(c => {
+      const amended = c.amendments.length ? `<br><span class="tag">${c.amendments.map(esc).join("; ")}</span>` : "";
+      const label = c.ref && c.ref !== c.heading ? c.ref : `${c.doc_title} · ${c.heading}`;
+      const where = c.source_url ? ` · <a href="${esc(c.source_url)}" rel="noopener noreferrer">nguồn</a>` : "";
+      const captured = c.captured ? ` · văn bản chụp ngày ${esc(c.captured)}` : "";
+      return `<div class="cite"><b>[${c.id}]</b> ${esc(label)}${where}${captured}<br><em>“${esc(c.quote)}”</em>${amended}</div>`;
+    }).join("");
     const pii = d.pii_types.length ? `<span class="tag">đã che: ${d.pii_types.map(esc).join(", ")}</span>` : "";
     const dropped = d.dropped.length ? `<span class="tag">${d.dropped.length} nhận định bị loại</span>` : "";
     out.innerHTML = `<div class="card ${d.abstained ? "abstain" : "ok"}"><div>${esc(d.answer)}</div>${cites}<div class="meta">${pii}${dropped}<span class="tag">${esc(d.model)}</span><span class="tag">${d.latency_ms} ms</span></div></div>`;

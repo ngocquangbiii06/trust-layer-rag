@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Công ty tôi vừa vượt hạn mức giao dịch tháng trước, tôi có bị xử phạt không và mức phạt bao nhiêu?",
+ "passages": [
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n4. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với tổ chức có hành vi vi phạm quy định chuyển dữ liệu cá nhân xuyên biên giới là 5% doanh thu của năm trước liền kề của tổ chức đó; trường hợp không có doanh thu của năm trước liền kề hoặc mức phạt tính theo doanh thu thấp hơn mức phạt tiền tối đa theo quy định tại khoản 5 Điều này thì áp dụng mức phạt tiền theo quy định tại khoản 5 Điều này.",
+  "Điều 26. Hạn mức giao dịch qua ví điện tử\n3. Đối với các ví điện tử cá nhân của 01 khách hàng tại 01 tổ chức cung ứng dịch vụ ví điện tử, ngoài hạn mức quy định tại khoản 1 Điều này, tổ chức cung ứng dịch vụ ví điện tử được quy định thêm hạn mức đối với các giao dịch thanh toán gồm: Thanh toán trực tuyến trên Cổng Dịch vụ công quốc gia; điện; nước; viễn thông; các loại phí, giá, tiền dịch vụ liên quan đến hoạt động giao thông của phương tiện giao thông đường bộ; học phí; viện phí; đóng bảo hiểm xã hội, bảo hiểm y tế; đóng phí bảo hiểm theo quy định tại Luật Kinh doanh bảo hiểm; chi trả các khoản nợ đến hạn, quá hạn, lãi và các chi phí phát sinh cho tổ chức tín dụng, chi nhánh ngân hàng nước ngoài theo quy định pháp luật; nhưng phải đảm bảo tổng hạn mức cho các giao dịch thanh toán này không vượt quá 300 (ba trăm) triệu đồng Việt Nam trong một tháng.",
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n5. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với các hành vi vi phạm khác trong lĩnh vực bảo vệ dữ liệu cá nhân là 03 tỷ đồng.",
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n3. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với hành vi mua, bán dữ liệu cá nhân là 10 lần khoản thu có được từ hành vi vi phạm; trường hợp không có khoản thu từ hành vi vi phạm hoặc mức phạt tính theo khoản thu có được từ hành vi vi phạm thấp hơn mức phạt tiền tối đa quy định tại khoản 5 Điều này thì áp dụng mức phạt tiền theo quy định tại khoản 5 Điều này.",
+  "Điều 26. Hạn mức giao dịch qua ví điện tử\n1. Tổng hạn mức giao dịch qua các ví điện tử cá nhân của 01 khách hàng tại 01 tổ chức cung ứng dịch vụ ví điện tử (bao gồm giao dịch chuyển tiền và thanh toán theo quy định tại điểm b, điểm c, điểm d, điểm đ khoản 2 Điều 25 Thông tư này) tối đa là 100 (một trăm) triệu đồng Việt Nam trong một tháng.\nQuy định này không áp dụng đối với ví điện tử cá nhân của người có ký hợp đồng hoặc thỏa thuận làm đơn vị chấp nhận thanh toán với tổ chức cung ứng dịch vụ ví điện tử."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1180,
+  "completion_tokens": 125,
+  "total_tokens": 1305
+ },
+ "latency_ms": 5209
+}

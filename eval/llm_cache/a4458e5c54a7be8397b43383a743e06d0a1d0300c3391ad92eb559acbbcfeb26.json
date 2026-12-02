@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Sự im lặng của chủ thể dữ liệu cá nhân có được coi là đồng ý không?",
+ "passages": [
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n4. Sự đồng ý của chủ thể dữ liệu cá nhân phải bảo đảm các nguyên tắc sau đây:\na) Thể hiện sự đồng ý đối với từng mục đích;\nb) Không được kèm theo điều kiện bắt buộc phải đồng ý với các mục đích khác với nội dung thỏa thuận;\nc) Sự đồng ý có hiệu lực cho đến khi chủ thể dữ liệu cá nhân thay đổi sự đồng ý đó hoặc theo quy định của pháp luật;\nd) Sự im lặng hoặc không phản hồi không được coi là sự đồng ý.",
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n1. Sự đồng ý của chủ thể dữ liệu cá nhân là việc chủ thể dữ liệu cá nhân cho phép xử lý dữ liệu cá nhân của mình, trừ trường hợp pháp luật có quy định khác.",
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n2. Sự đồng ý của chủ thể dữ liệu cá nhân chỉ có hiệu lực khi dựa trên sự tự nguyện và biết rõ các thông tin sau đây:\na) Loại dữ liệu cá nhân được xử lý, mục đích xử lý dữ liệu cá nhân;\nb) Bên kiểm soát dữ liệu cá nhân hoặc bên kiểm soát và xử lý dữ liệu cá nhân;\nc) Các quyền, nghĩa vụ của chủ thể dữ liệu cá nhân.",
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n3. Sự đồng ý của chủ thể dữ liệu cá nhân được thể hiện bằng phương thức rõ ràng, cụ thể, có thể in, sao chép bằng văn bản, bao gồm cả dưới dạng điện tử hoặc định dạng kiểm chứng được.",
+  "Điều 19. Xử lý dữ liệu cá nhân trong trường hợp không cần sự đồng ý của chủ thể dữ liệu cá nhân\n2. Cơ quan, tổ chức, cá nhân có liên quan phải thiết lập cơ chế giám sát khi xử lý dữ liệu cá nhân trong trường hợp không cần sự đồng ý của chủ thể dữ liệu cá nhân bao gồm:\na) Thiết lập quy trình, quy định xử lý dữ liệu cá nhân và xác định trách nhiệm của cơ quan, tổ chức, cá nhân trong quá trình xử lý dữ liệu cá nhân;\nb) Triển khai các biện pháp bảo vệ dữ liệu cá nhân phù hợp; thường xuyên đánh giá rủi ro có thể xảy ra trong quá trình xử lý dữ liệu cá nhân;\nc) Thực hiện kiểm tra, đánh giá định kỳ việc tuân thủ quy định của pháp luật, quy trình, quy định xử lý dữ liệu cá nhân;\nd) Có cơ chế tiếp nhận và xử lý phản ánh, kiến nghị từ cơ quan, tổ chức, cá nhân có liên quan."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Sự im lặng hoặc không phản hồi không được coi là sự đồng ý.",
+    "source": 1,
+    "quote": "Sự im lặng hoặc không phản hồi không được coi là sự đồng ý."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1079,
+  "completion_tokens": 202,
+  "total_tokens": 1281
+ },
+ "latency_ms": 7257
+}

@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Sau khi hoan thanh muc dich xu ly thi du lieu ca nhan co phai xoa khong?",
+ "passages": [
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n1. Việc xóa, hủy dữ liệu cá nhân được thực hiện trong các trường hợp sau đây:\na) Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;\nb) Đã hoàn thành mục đích xử lý dữ liệu cá nhân;\nc) Hết thời hạn lưu trữ theo quy định của pháp luật;\nd) Thực hiện theo quyết định của cơ quan nhà nước có thẩm quyền;\nđ) Thực hiện theo thỏa thuận;\ne) Trường hợp khác theo quy định của pháp luật.",
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n5. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân có trách nhiệm tuân thủ quy định của Luật này. Trường hợp không thể xóa, hủy dữ liệu cá nhân vì lý do chính đáng sau khi nhận được yêu cầu của chủ thể dữ liệu cá nhân, bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân phải thông báo để chủ thể dữ liệu cá nhân biết.",
+  "Điều 10. Yêu cầu rút lại sự đồng ý, yêu cầu hạn chế xử lý dữ liệu cá nhân\n1. Chủ thể dữ liệu cá nhân có quyền yêu cầu rút lại sự đồng ý cho phép xử lý dữ liệu cá nhân, yêu cầu hạn chế xử lý dữ liệu cá nhân của mình khi có nghi ngờ phạm vi, mục đích xử lý dữ liệu cá nhân hoặc tính chính xác của dữ liệu cá nhân, trừ trường hợp quy định tại Điều 19 của Luật này hoặc trường hợp pháp luật có quy định khác.",
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n2. Sự đồng ý của chủ thể dữ liệu cá nhân chỉ có hiệu lực khi dựa trên sự tự nguyện và biết rõ các thông tin sau đây:\na) Loại dữ liệu cá nhân được xử lý, mục đích xử lý dữ liệu cá nhân;\nb) Bên kiểm soát dữ liệu cá nhân hoặc bên kiểm soát và xử lý dữ liệu cá nhân;\nc) Các quyền, nghĩa vụ của chủ thể dữ liệu cá nhân.",
+  "Điều 25. Bảo vệ dữ liệu cá nhân trong tuyển dụng, quản lý, sử dụng người lao động\n1. Trách nhiệm bảo vệ dữ liệu cá nhân của cơ quan, tổ chức, cá nhân trong tuyển dụng lao động được quy định như sau:\na) Chỉ được yêu cầu cung cấp các thông tin phục vụ cho mục đích tuyển dụng của cơ quan, tổ chức, cá nhân tuyển dụng phù hợp với quy định của pháp luật; thông tin được cung cấp chỉ được sử dụng vào mục đích tuyển dụng và mục đích khác theo thỏa thuận phù hợp với quy định của pháp luật;\nb) Thông tin cung cấp phải được xử lý theo quy định của pháp luật và phải được sự đồng ý của người dự tuyển;\nc) Phải xóa, hủy thông tin đã cung cấp của người dự tuyển trong trường hợp không tuyển dụng, trừ trường hợp có thỏa thuận khác với người đã dự tuyển;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Việc xóa, hủy dữ liệu cá nhân được thực hiện trong các trường hợp sau đây: b) Đã hoàn thành mục đích xử lý dữ liệu cá nhân;",
+    "source": 1,
+    "quote": "b) Đã hoàn thành mục đích xử lý dữ liệu cá nhân;"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1232,
+  "completion_tokens": 324,
+  "total_tokens": 1556
+ },
+ "latency_ms": 6449
+}

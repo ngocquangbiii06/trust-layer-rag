@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Ngân hàng hợp tác có được cho phép thấu chi trên tài khoản đảm bảo thanh toán của ví điện tử không?",
+ "passages": [
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n2. Trách nhiệm của ngân hàng hợp tác:\nc) Mở tài khoản đảm bảo thanh toán cho tổ chức cung ứng dịch vụ ví điện tử và đảm bảo tài khoản này không được sử dụng chung với tài khoản đảm bảo thanh toán cho việc cung ứng dịch vụ hỗ trợ thu hộ, chi hộ, tách bạch với các tài khoản thanh toán khác của tổ chức cung ứng dịch vụ ví điện tử; quản lý các biện pháp đảm bảo khả năng thanh toán của tổ chức cung ứng dịch vụ hỗ trợ thu hộ, chi hộ, việc sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử theo đúng hợp đồng hoặc thỏa thuận hợp tác đã ký với tổ chức cung ứng dịch vụ ví điện tử và quy định tại Thông tư này;\nd) Không cho phép tổ chức cung ứng dịch vụ trung gian thanh toán thực hiện giao dịch thấu chi trên tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử và dịch vụ hỗ trợ thu hộ, chi hộ;\nđ) Phối hợp với tổ chức cung ứng dịch vụ trung gian thanh toán xây dựng quy trình và thủ tục giải quyết khiếu nại của khách hàng liên quan tới các giao dịch thanh toán thông qua dịch vụ trung gian thanh toán;",
+  "Điều 27. Sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử\n2. Trường hợp đồng thời cung ứng dịch vụ ví điện tử và dịch vụ hỗ trợ thu hộ, chi hộ, tổ chức cung ứng dịch vụ trung gian thanh toán phải đảm bảo:\na) Tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử không được sử dụng chung với tài khoản đảm bảo thanh toán cho dịch vụ hỗ trợ thu hộ, chi hộ và phải tách bạch với các tài khoản thanh toán khác tại ngân hàng hợp tác;\nb) (được bãi bỏ)",
+  "Điều 27. Sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử phải đảm bảo duy trì tổng số dư trên tất cả các tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử mở tại các ngân hàng hợp tác không thấp hơn tổng số dư tất cả các ví điện tử đã phát hành cho khách hàng tại cùng một thời điểm.",
+  "Điều 27. Sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử\n3. Tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử chỉ được sử dụng vào việc:\ne) Hoàn trả tiền cho chủ ví điện tử trong trường hợp sử dụng ví điện tử theo quy định tại khoản 4 Điều 25 Thông tư này.\ng) Tổ chức cung ứng dịch vụ ví điện tử được rút tiền phí mà các bên khấu trừ từ tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử trong trường hợp các bên liên quan khấu trừ trực tiếp tiền phí dịch vụ trên ví điện tử. Tổ chức cung ứng dịch vụ ví điện tử thỏa thuận với ngân hàng hợp tác về biện pháp chứng minh, đảm bảo số tiền rút từ tài khoản đảm bảo thanh toán là số tiền phí được các bên khấu trừ trong giao dịch ví điện tử.",
+  "Điều 38. Quyền của ngân hàng, chi nhánh ngân hàng nước ngoài\n2. Quyền của ngân hàng hợp tác:\na) Yêu cầu các tổ chức cung ứng dịch vụ trung gian thanh toán cung cấp các thông tin cần thiết liên quan đến các giao dịch thông qua dịch vụ trung gian thanh toán với ngân hàng hợp tác phù hợp với quy định của pháp luật và thỏa thuận giữa các bên;\nb) Từ chối giao dịch nếu tổ chức cung ứng dịch vụ ví điện tử không sử dụng tài khoản đảm bảo thanh toán theo quy định tại Điều 27 Thông tư này;\nc) Trường hợp ngân hàng hợp tác đồng thời là ngân hàng liên kết, ngân hàng hợp tác có các quyền quy định tại khoản 3 Điều này."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1330,
+  "completion_tokens": 307,
+  "total_tokens": 1637
+ },
+ "latency_ms": 1071
+}

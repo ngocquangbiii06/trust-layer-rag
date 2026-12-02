@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Chậm nhất ngày nào hàng tháng tổ chức ví điện tử phải cung cấp thông tin về các ví nghi ngờ gian lận cho Ngân hàng Nhà nước?",
+ "passages": [
+  "Điều 30. Cung cấp thông tin\n2. Chậm nhất ngày 10 hàng tháng, tổ chức cung ứng dịch vụ ví điện tử cung cấp theo yêu cầu của Ngân hàng Nhà nước thông tin về các ví điện tử nghi ngờ liên quan gian lận, lừa đảo, vi phạm pháp luật theo Phụ lục số 01, Phụ lục số 02 ban hành kèm theo Thông tư này. Việc cung cấp thông tin được thực hiện bằng phương tiện điện tử theo hướng dẫn kỹ thuật kết nối của Ngân hàng Nhà nước.\nTrong trường hợp có thay đổi thông tin tại Phụ lục số 01, Phụ lục số 02, tổ chức cung ứng dịch vụ ví điện tử phải kịp thời cập nhật gửi Ngân hàng Nhà nước; chịu trách nhiệm về tính trung thực, chính xác của thông tin, dữ liệu cung cấp cho Ngân hàng Nhà nước.",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử phải xác minh lại thông tin nhận biết khách hàng và kịp thời áp dụng biện pháp theo quy định pháp luật về phòng, chống rửa tiền trong các trường hợp dưới đây:\na) Khách hàng có các dấu hiệu đáng ngờ theo quy định của Luật Phòng, chống rửa tiền;\nb) Tổ chức cung ứng dịch vụ ví điện tử có cơ sở nghi ngờ tính hợp pháp, hợp lệ của các giấy tờ trong hồ sơ mở ví điện tử của khách hàng đã thu thập trước đây;\nc) Thông tin của chủ ví điện tử cá nhân hoặc người đại diện hợp pháp của tổ chức mở ví điện tử có trong Danh sách đen theo quy định pháp luật về phòng, chống rửa tiền, danh sách nghi ngờ gian lận, lừa đảo của Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước hoặc danh sách khách hàng liên quan nghi ngờ gian lận, lừa đảo, vi phạm pháp luật đã được Bộ Công an và cơ quan chức năng khác cung cấp (nếu có);\nd) Thông tin về ví điện tử, chủ ví điện tử sai lệch, không phù hợp thông tin, dữ liệu của cơ quan có thẩm quyền.",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử phải ban hành quy định nội bộ về quản lý rủi ro trong mở và sử dụng ví điện tử bao gồm các nội dung:\nd) Quy định về việc kiểm tra, đối chiếu thông tin nhận biết chủ ví điện tử với Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước và danh sách khách hàng liên quan nghi ngờ gian lận, lừa đảo, vi phạm pháp luật đã được Bộ Công an và cơ quan chức năng khác cung cấp (nếu có) để áp dụng các biện pháp quản lý rủi ro phù hợp;\nđ) Quy định nội bộ về quản lý rủi ro phải thường xuyên được rà soát, chỉnh sửa bổ sung dựa trên các chỉ đạo, khuyến nghị, cảnh báo của cơ quan chức năng và các thông tin, dữ liệu cập nhật, rủi ro phát sinh trong quá trình thực hiện mở và sử dụng ví điện tử cho khách hàng.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n9. Trường hợp thay đổi tên thương mại hoặc thương hiệu ví điện tử sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) và công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 01 tháng trước thời điểm thay đổi tên thương mại hoặc thương hiệu ví điện tử.",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử phải ban hành quy định nội bộ về quản lý rủi ro trong mở và sử dụng ví điện tử bao gồm các nội dung:\nb) Bộ tiêu chí nhận diện các ví điện tử có dấu hiệu nghi ngờ gian lận, lừa đảo, vi phạm pháp luật (sau đây gọi tắt là Bộ tiêu chí) trên cơ sở tham khảo các lý do nghi ngờ tại Phụ lục số 01, Phụ lục số 02 ban hành kèm theo Thông tư này. Tổ chức cung ứng dịch vụ ví điện tử phải thường xuyên rà soát, chỉnh sửa, bổ sung, cập nhật Bộ tiêu chí dựa trên các tài liệu, thông tin, dữ liệu trong quá trình mở và sử dụng ví điện tử của khách hàng;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Chậm nhất ngày 10 hàng tháng",
+    "source": 1,
+    "quote": "Chậm nhất ngày 10 hàng tháng"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1565,
+  "completion_tokens": 161,
+  "total_tokens": 1726
+ },
+ "latency_ms": 12493
+}

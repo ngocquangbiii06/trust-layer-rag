@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Giá Bitcoin hiện tại là bao nhiêu đô la?",
+ "passages": [
+  "Điều 20. Thông tin về khách hàng mở ví điện tử\n1. Đối với ví điện tử của khách hàng cá nhân phải bao gồm các thông tin sau:\na) Trường hợp khách hàng cá nhân là công dân Việt Nam, người gốc Việt Nam chưa xác định được quốc tịch: họ và tên; ngày, tháng, năm sinh; quốc tịch; nghề nghiệp, chức vụ; số điện thoại; số định danh cá nhân hoặc số chứng minh nhân dân; ngày cấp, nơi cấp, ngày hết hạn hiệu lực của giấy tờ tuỳ thân; mã số thuế (nếu có); địa chỉ đăng ký thường trú và nơi ở hiện tại khác (nếu có); thuộc đối tượng người cư trú hay người không cư trú;",
+  "Điều 2. Giải thích từ ngữ\nTrong Luật này, các từ ngữ dưới đây được hiểu như sau:\n6. Xử lý dữ liệu cá nhân là hoạt động tác động đến dữ liệu cá nhân, bao gồm một hoặc nhiều hoạt động như sau: thu thập, phân tích, tổng hợp, mã hóa, giải mã, chỉnh sửa, xóa, hủy, khử nhận dạng, cung cấp, công khai, chuyển giao dữ liệu cá nhân và hoạt động khác tác động đến dữ liệu cá nhân.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n6. Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết.",
+  "Điều 31. Giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam\nTrường hợp tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán cho khách hàng là người không cư trú và người nước ngoài cư trú tại Việt Nam để thực hiện giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam:\n1. Tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán phải có hợp đồng hoặc thỏa thuận với ngân hàng thương mại, chi nhánh ngân hàng nước ngoài (đã được Ngân hàng Nhà nước chấp thuận tham gia hệ thống thanh toán quốc tế của tổ chức nước ngoài đó) để thực hiện giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam.",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n5. Trong thời hạn 60 ngày kể từ ngày Ngân hàng Nhà nước có văn bản yêu cầu giải trình, hoàn thiện hồ sơ theo quy định tại điểm a khoản 4 Điều này:\nb2) Trường hợp hồ sơ đề nghị cấp phép được đánh giá là chưa đáp ứng theo quy định tại khoản 2 Điều 22 Nghị định số 52/2024/NĐ-CP, Vụ Thanh toán trình Thống đốc Ngân hàng Nhà nước báo cáo về kết quả thẩm định hồ sơ của tổ chức đề nghị cấp phép, có văn bản trả lời tổ chức từ chối cấp Giấy phép (trong đó nêu rõ lý do)."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1128,
+  "completion_tokens": 129,
+  "total_tokens": 1257
+ },
+ "latency_ms": 845
+}

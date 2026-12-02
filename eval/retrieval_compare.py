@@ -44,7 +44,7 @@ def measure(retriever: Retriever, questions: list[dict]) -> dict:
         for k in KS:
             top = hits[:k]
             doc[k] += bool(set(q["expected_docs"]) & {h.chunk.doc_id for h in top})
-            evidence[k] += evidence_present(q, [f"{h.chunk.heading}\n{h.chunk.text}" for h in top])
+            evidence[k] += evidence_present(q, [h.chunk.index_text for h in top])
     return {"n": len(scored), "doc": doc, "evidence": evidence,
             "ms": int((time.perf_counter() - started) * 1000 / len(scored))}
 

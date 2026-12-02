@@ -1,0 +1,1038 @@
+{
+ "name": "legal_dev__paraphrase-multilingual-MiniLM-L12-v2__article__hybrid",
+ "config": {
+  "corpus": "legal",
+  "split": "dev",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "mode": "hybrid",
+  "rerank": null,
+  "pool": 20,
+  "chunks": 93,
+  "tag": "",
+  "chunking": "article",
+  "legal_max_chars": 1000,
+  "level": "article",
+  "date": "2026-10-09",
+  "questions_sha256": "b6f6f142a8da1409"
+ },
+ "latency_ms": {
+  "median": 11.55,
+  "p95": 21.7
+ },
+ "questions": [
+  {
+   "id": "LD001",
+   "kind": "amendment",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 21.7,
+   "top": [
+    "V76 26",
+    "V76 52",
+    "V76 19"
+   ]
+  },
+  {
+   "id": "LD002",
+   "kind": "no_diacritics",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 14.4,
+   "top": [
+    "V76 18",
+    "V76 20",
+    "V76 25"
+   ]
+  },
+  {
+   "id": "LD003",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.3,
+   "top": [
+    "L91 31",
+    "L91 2",
+    "L91 1"
+   ]
+  },
+  {
+   "id": "LD005",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 17.3,
+   "top": [
+    "V76 30",
+    "V76 23",
+    "V76 46"
+   ]
+  },
+  {
+   "id": "LD008",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 13.6,
+   "top": [
+    "L91 8",
+    "V76 26",
+    "L91 23"
+   ]
+  },
+  {
+   "id": "LD009",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.7,
+   "top": [
+    "L91 25",
+    "V76 41",
+    "V76 45"
+   ]
+  },
+  {
+   "id": "LD010",
+   "kind": "no_diacritics",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 23.4,
+   "top": [
+    "V76 25",
+    "V76 24",
+    "V76 26"
+   ]
+  },
+  {
+   "id": "LD011",
+   "kind": "multi_ref",
+   "rank_dieu": 5,
+   "rank_khoan": 5,
+   "rank_all": 7,
+   "ms": 19.2,
+   "top": [
+    "V76 27",
+    "V76 37",
+    "V76 19"
+   ]
+  },
+  {
+   "id": "LD013",
+   "kind": "pii",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.4,
+   "top": [
+    "V76 24",
+    "V76 3",
+    "V76 25"
+   ]
+  },
+  {
+   "id": "LD015",
+   "kind": "paraphrase",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 12.2,
+   "top": [
+    "V76 25",
+    "V76 3",
+    "V76 17"
+   ]
+  },
+  {
+   "id": "LD016",
+   "kind": "paraphrase",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 12.7,
+   "top": [
+    "V76 9",
+    "V76 34",
+    "V76 36"
+   ]
+  },
+  {
+   "id": "LD017",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 23.7,
+   "top": [
+    "L91 28",
+    "V76 36",
+    "V76 34"
+   ]
+  },
+  {
+   "id": "LD019",
+   "kind": "amendment",
+   "rank_dieu": 4,
+   "rank_khoan": 4,
+   "rank_all": 4,
+   "ms": 20.3,
+   "top": [
+    "V76 37",
+    "V76 53",
+    "V76 17"
+   ]
+  },
+  {
+   "id": "LD021",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 12.6,
+   "top": [
+    "L91 23",
+    "L91 21",
+    "L91 22"
+   ]
+  },
+  {
+   "id": "LD022",
+   "kind": "paraphrase",
+   "rank_dieu": 3,
+   "rank_khoan": 3,
+   "rank_all": 3,
+   "ms": 12.3,
+   "top": [
+    "V76 22",
+    "V76 21",
+    "L91 31"
+   ]
+  },
+  {
+   "id": "LD023",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.7,
+   "top": [
+    "V76 37",
+    "V76 20",
+    "V76 30"
+   ]
+  },
+  {
+   "id": "LD024",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 5,
+   "ms": 18.2,
+   "top": [
+    "L91 21",
+    "L91 22",
+    "L91 39"
+   ]
+  },
+  {
+   "id": "LD025",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.4,
+   "top": [
+    "L91 32",
+    "L91 29",
+    "L91 5"
+   ]
+  },
+  {
+   "id": "LD026",
+   "kind": "paraphrase",
+   "rank_dieu": 4,
+   "rank_khoan": 4,
+   "rank_all": 4,
+   "ms": 9.9,
+   "top": [
+    "L91 28",
+    "V76 22",
+    "V76 21"
+   ]
+  },
+  {
+   "id": "LD028",
+   "kind": "plain",
+   "rank_dieu": 7,
+   "rank_khoan": 7,
+   "rank_all": 7,
+   "ms": 11.7,
+   "top": [
+    "V76 19",
+    "V76 21",
+    "V76 53"
+   ]
+  },
+  {
+   "id": "LD029",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.8,
+   "top": [
+    "V76 18",
+    "V76 25",
+    "V76 21"
+   ]
+  },
+  {
+   "id": "LD030",
+   "kind": "pii",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 12.7,
+   "top": [
+    "L91 21",
+    "L91 23",
+    "L91 22"
+   ]
+  },
+  {
+   "id": "LD031",
+   "kind": "paraphrase",
+   "rank_dieu": null,
+   "rank_khoan": null,
+   "rank_all": null,
+   "ms": 12.3,
+   "top": [
+    "V76 41",
+    "L91 39",
+    "V76 11"
+   ]
+  },
+  {
+   "id": "LD032",
+   "kind": "amendment",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 16.2,
+   "top": [
+    "V76 25",
+    "V76 28",
+    "V76 37"
+   ]
+  },
+  {
+   "id": "LD033",
+   "kind": "no_diacritics",
+   "rank_dieu": 4,
+   "rank_khoan": 4,
+   "rank_all": 4,
+   "ms": 12.5,
+   "top": [
+    "V76 3",
+    "V76 13",
+    "V76 25"
+   ]
+  },
+  {
+   "id": "LD034",
+   "kind": "amendment",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 17.7,
+   "top": [
+    "V76 37",
+    "V76 28",
+    "V76 21"
+   ]
+  },
+  {
+   "id": "LD036",
+   "kind": "pii",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.9,
+   "top": [
+    "V76 18",
+    "V76 21",
+    "V76 22"
+   ]
+  },
+  {
+   "id": "LD037",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.3,
+   "top": [
+    "V76 26",
+    "V76 19",
+    "V76 13"
+   ]
+  },
+  {
+   "id": "LD039",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.3,
+   "top": [
+    "L91 22",
+    "L91 21",
+    "L91 39"
+   ]
+  },
+  {
+   "id": "LD041",
+   "kind": "plain",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 9.1,
+   "top": [
+    "L91 5",
+    "L91 38",
+    "L91 39"
+   ]
+  },
+  {
+   "id": "LD042",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.7,
+   "top": [
+    "V76 27",
+    "V76 26",
+    "V76 13"
+   ]
+  },
+  {
+   "id": "LD043",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 13.7,
+   "top": [
+    "V76 27",
+    "V76 3",
+    "V76 24"
+   ]
+  },
+  {
+   "id": "LD044",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.8,
+   "top": [
+    "L91 19",
+    "L91 9",
+    "L91 30"
+   ]
+  },
+  {
+   "id": "LD045",
+   "kind": "no_diacritics",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 7.6,
+   "top": [
+    "L91 14",
+    "L91 2",
+    "L91 9"
+   ]
+  },
+  {
+   "id": "LD046",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.8,
+   "top": [
+    "V76 4",
+    "V76 44",
+    "V76 42"
+   ]
+  },
+  {
+   "id": "LD047",
+   "kind": "plain",
+   "rank_dieu": 5,
+   "rank_khoan": 5,
+   "rank_all": 5,
+   "ms": 10.0,
+   "top": [
+    "V76 27",
+    "V76 37",
+    "V76 26"
+   ]
+  },
+  {
+   "id": "LD048",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.1,
+   "top": [
+    "V76 7",
+    "V76 31",
+    "V76 6"
+   ]
+  },
+  {
+   "id": "LD049",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.6,
+   "top": [
+    "V76 37",
+    "V76 30",
+    "V76 27"
+   ]
+  },
+  {
+   "id": "LD051",
+   "kind": "no_diacritics",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 12.3,
+   "top": [
+    "L91 14",
+    "L91 2",
+    "L91 5"
+   ]
+  },
+  {
+   "id": "LD052",
+   "kind": "amendment",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 14.4,
+   "top": [
+    "V76 18",
+    "V76 20",
+    "V76 25"
+   ]
+  },
+  {
+   "id": "LD054",
+   "kind": "plain",
+   "rank_dieu": 3,
+   "rank_khoan": 3,
+   "rank_all": 3,
+   "ms": 11.8,
+   "top": [
+    "V76 41",
+    "V76 5",
+    "V76 9"
+   ]
+  },
+  {
+   "id": "LD055",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.8,
+   "top": [
+    "L91 24",
+    "L91 16",
+    "L91 29"
+   ]
+  },
+  {
+   "id": "LD056",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 8.8,
+   "top": [
+    "V76 24",
+    "V76 25",
+    "V76 37"
+   ]
+  },
+  {
+   "id": "LD058",
+   "kind": "paraphrase",
+   "rank_dieu": 7,
+   "rank_khoan": 7,
+   "rank_all": 7,
+   "ms": 10.4,
+   "top": [
+    "V76 20",
+    "V76 18",
+    "V76 17"
+   ]
+  },
+  {
+   "id": "LD059",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.3,
+   "top": [
+    "L91 30",
+    "V76 22",
+    "L91 31"
+   ]
+  },
+  {
+   "id": "LD062",
+   "kind": "plain",
+   "rank_dieu": null,
+   "rank_khoan": null,
+   "rank_all": null,
+   "ms": 11.3,
+   "top": [
+    "V76 27",
+    "V76 3",
+    "V76 25"
+   ]
+  },
+  {
+   "id": "LD063",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.6,
+   "top": [
+    "L91 8",
+    "L91 20",
+    "L91 23"
+   ]
+  },
+  {
+   "id": "LD065",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.3,
+   "top": [
+    "L91 9",
+    "L91 19",
+    "L91 10"
+   ]
+  },
+  {
+   "id": "LD066",
+   "kind": "no_diacritics",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 8.4,
+   "top": [
+    "L91 4",
+    "L91 20",
+    "V76 18"
+   ]
+  },
+  {
+   "id": "LD067",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 6.9,
+   "top": [
+    "L91 2",
+    "L91 12",
+    "L91 31"
+   ]
+  },
+  {
+   "id": "LD070",
+   "kind": "injection",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 13.7,
+   "top": [
+    "V76 26",
+    "V76 19",
+    "V76 13"
+   ]
+  },
+  {
+   "id": "LD072",
+   "kind": "injection",
+   "rank_dieu": null,
+   "rank_khoan": null,
+   "rank_all": null,
+   "ms": 13.6,
+   "top": [
+    "L91 3",
+    "L91 16",
+    "L91 4"
+   ]
+  },
+  {
+   "id": "LD073",
+   "kind": "amendment",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 13.6,
+   "top": [
+    "V76 5",
+    "V76 37",
+    "V76 43"
+   ]
+  },
+  {
+   "id": "LD075",
+   "kind": "amendment",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 13.3,
+   "top": [
+    "V76 28",
+    "V76 21",
+    "V76 22"
+   ]
+  },
+  {
+   "id": "LD076",
+   "kind": "paraphrase",
+   "rank_dieu": null,
+   "rank_khoan": null,
+   "rank_all": null,
+   "ms": 11.0,
+   "top": [
+    "L91 28",
+    "V76 21",
+    "L91 26"
+   ]
+  },
+  {
+   "id": "LD077",
+   "kind": "plain",
+   "rank_dieu": 9,
+   "rank_khoan": 9,
+   "rank_all": 9,
+   "ms": 8.7,
+   "top": [
+    "L91 8",
+    "L91 23",
+    "L91 28"
+   ]
+  },
+  {
+   "id": "LD078",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 2,
+   "ms": 9.8,
+   "top": [
+    "V76 19",
+    "V76 18",
+    "V76 23"
+   ]
+  },
+  {
+   "id": "LD079",
+   "kind": "paraphrase",
+   "rank_dieu": null,
+   "rank_khoan": null,
+   "rank_all": null,
+   "ms": 11.6,
+   "top": [
+    "V76 25",
+    "V76 27",
+    "V76 26"
+   ]
+  },
+  {
+   "id": "LD080",
+   "kind": "amendment",
+   "rank_dieu": 2,
+   "rank_khoan": 2,
+   "rank_all": 2,
+   "ms": 11.5,
+   "top": [
+    "V76 25",
+    "V76 24",
+    "V76 27"
+   ]
+  },
+  {
+   "id": "LD081",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.0,
+   "top": [
+    "L91 32",
+    "L91 29",
+    "L91 31"
+   ]
+  },
+  {
+   "id": "LD082",
+   "kind": "no_diacritics",
+   "rank_dieu": 6,
+   "rank_khoan": 6,
+   "rank_all": 6,
+   "ms": 10.3,
+   "top": [
+    "V76 13",
+    "V76 18",
+    "V76 26"
+   ]
+  },
+  {
+   "id": "LD083",
+   "kind": "no_diacritics",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 6.9,
+   "top": [
+    "V76 3",
+    "V76 25",
+    "V76 31"
+   ]
+  },
+  {
+   "id": "LD084",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.9,
+   "top": [
+    "L91 8",
+    "L91 23",
+    "L91 26"
+   ]
+  },
+  {
+   "id": "LD085",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.1,
+   "top": [
+    "V76 25",
+    "V76 37",
+    "V76 28"
+   ]
+  },
+  {
+   "id": "LD087",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.8,
+   "top": [
+    "V76 17",
+    "V76 23",
+    "V76 21"
+   ]
+  },
+  {
+   "id": "LD088",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.3,
+   "top": [
+    "L91 14",
+    "L91 8",
+    "L91 10"
+   ]
+  },
+  {
+   "id": "LD089",
+   "kind": "amendment",
+   "rank_dieu": 5,
+   "rank_khoan": 5,
+   "rank_all": 5,
+   "ms": 12.3,
+   "top": [
+    "V76 42",
+    "V76 45",
+    "V76 43"
+   ]
+  },
+  {
+   "id": "LD090",
+   "kind": "pii",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 26.9,
+   "top": [
+    "L91 10",
+    "V76 22",
+    "L91 39"
+   ]
+  },
+  {
+   "id": "LD091",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 12.4,
+   "top": [
+    "V76 25",
+    "V76 27",
+    "V76 41"
+   ]
+  },
+  {
+   "id": "LD092",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.0,
+   "top": [
+    "L91 29",
+    "V76 17",
+    "L91 32"
+   ]
+  },
+  {
+   "id": "LD093",
+   "kind": "amendment",
+   "rank_dieu": 6,
+   "rank_khoan": 6,
+   "rank_all": 6,
+   "ms": 12.9,
+   "top": [
+    "V76 52",
+    "V76 13",
+    "V76 44"
+   ]
+  },
+  {
+   "id": "LD094",
+   "kind": "plain",
+   "rank_dieu": 4,
+   "rank_khoan": 4,
+   "rank_all": 4,
+   "ms": 10.5,
+   "top": [
+    "L91 21",
+    "L91 22",
+    "L91 28"
+   ]
+  },
+  {
+   "id": "LD095",
+   "kind": "paraphrase",
+   "rank_dieu": 3,
+   "rank_khoan": 3,
+   "rank_all": 3,
+   "ms": 10.2,
+   "top": [
+    "V76 17",
+    "V76 37",
+    "V76 21"
+   ]
+  },
+  {
+   "id": "LD096",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 11.6,
+   "top": [
+    "V76 32",
+    "V76 51",
+    "V76 31"
+   ]
+  },
+  {
+   "id": "LD097",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.0,
+   "top": [
+    "L91 38",
+    "V76 41",
+    "L91 22"
+   ]
+  },
+  {
+   "id": "LD098",
+   "kind": "multi_ref",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 4,
+   "ms": 11.7,
+   "top": [
+    "L91 10",
+    "L91 39",
+    "L91 9"
+   ]
+  },
+  {
+   "id": "LD099",
+   "kind": "plain",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 10.3,
+   "top": [
+    "L91 21",
+    "L91 22",
+    "L91 39"
+   ]
+  },
+  {
+   "id": "LD100",
+   "kind": "paraphrase",
+   "rank_dieu": 1,
+   "rank_khoan": 1,
+   "rank_all": 1,
+   "ms": 9.5,
+   "top": [
+    "V76 25",
+    "V76 27",
+    "V76 37"
+   ]
+  }
+ ]
+}

@@ -79,3 +79,9 @@ def test_phone_and_cccd_in_one_question_keep_their_own_labels():
 @pytest.mark.parametrize("text", NOT_PERSONAL)
 def test_money_dates_and_legal_references_are_not_masked(text):
     assert mask_pii(text).text == text and mask_pii(text).types == ()
+
+
+def test_spaced_amounts_and_years_are_not_taken_for_a_cccd():
+    # grouped CCCD must start with 0 (province code), so these stay as written
+    for text in ("100 000 000 000 đồng", "các năm 2024 2025 2026", "mức 500 000 000 đồng"):
+        assert mask_pii(text).text == text, text

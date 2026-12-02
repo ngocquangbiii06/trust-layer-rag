@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "CCCD của tôi là [CCCD], khi mở ví điện tử tôi cần đưa những giấy tờ gì?",
+ "passages": [
+  "Điều 18. Hồ sơ mở ví điện tử\n2. Tài liệu, thông tin, dữ liệu về giấy tờ tùy thân của khách hàng:\na) Trường hợp khách hàng cá nhân là công dân Việt Nam: Thẻ căn cước công dân, thẻ căn cước hoặc căn cước điện tử hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước;\nb) Trường hợp khách hàng cá nhân là người gốc Việt Nam chưa xác định được quốc tịch: giấy chứng nhận căn cước;\nc) Trường hợp khách hàng cá nhân là người nước ngoài:\n(i) Hộ chiếu hoặc giấy tờ khác chứng minh được nhân thân do cơ quan có thẩm quyền nước ngoài cấp, đối với người nước ngoài cư trú tại Việt Nam phải có thêm thị thực nhập cảnh hoặc giấy tờ có giá trị thay thị thực hoặc giấy tờ chứng minh được miễn thị thực nhập cảnh; hoặc\n(ii) Danh tính điện tử (thông qua việc truy cập vào tài khoản định danh điện tử mức độ 02).",
+  "Điều 18. Hồ sơ mở ví điện tử\n4. Trường hợp khách hàng cá nhân mở ví điện tử thông qua người đại diện theo pháp luật, người giám hộ (sau đây gọi là người đại diện) thì ngoài các tài liệu, thông tin, dữ liệu nêu tại khoản 1 Điều này, hồ sơ mở ví điện tử phải có thêm:\na) Trường hợp người đại diện là cá nhân: các tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của người đại diện theo quy định tại khoản 2 Điều này và giấy tờ chứng minh tư cách đại diện hợp pháp của người đại diện đối với cá nhân mở ví điện tử;\nb) Trường hợp người đại diện là pháp nhân: tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của pháp nhân theo quy định tại khoản 3 Điều này và giấy tờ chứng minh tư cách người đại diện hợp pháp của pháp nhân đó đối với khách hàng cá nhân mở ví điện tử.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n5. Đối với khách hàng là người khuyết tật, tổ chức cung ứng dịch vụ ví điện tử căn cứ điều kiện, khả năng cung ứng của đơn vị mình để hướng dẫn về hồ sơ, trình tự, thủ tục mở ví điện tử phù hợp, nhưng phải đảm bảo thu thập đủ tài liệu, thông tin, dữ liệu để nhận biết, xác minh khách hàng theo quy định tại Thông tư này.",
+  "Điều 19. Thỏa thuận mở và sử dụng ví điện tử\n1. Thỏa thuận mở và sử dụng ví điện tử giữa tổ chức cung ứng dịch vụ ví điện tử và khách hàng phải bao gồm tối thiểu các nội dung sau đây:\nh) Các trường hợp đóng ví điện tử và xử lý số dư còn lại khi đóng ví điện tử, bao gồm:\n(i) Trường hợp phát hiện khách hàng sử dụng giấy tờ giả, mạo danh để mở hoặc sử dụng ví điện tử cho mục đích lừa đảo, gian lận hoặc các hoạt động bất hợp pháp khác;\n(ii) Trường hợp ví điện tử không phát sinh giao dịch trong khoảng thời gian nhất định theo quy định của tổ chức cung ứng dịch vụ ví điện tử;\n(iii) Các trường hợp khác phù hợp quy định pháp luật;\ni) Việc cung cấp thông tin và hình thức thông báo cho chủ ví điện tử biết về: số dư và các giao dịch phát sinh trên ví điện tử; việc ví điện tử bị đóng; thời điểm hết hạn hiệu lực, hạn sử dụng của giấy tờ tùy thân trong hồ sơ mở ví điện tử và các thông tin cần thiết khác trong quá trình sử dụng ví điện tử;\nk) Phương thức tiếp nhận đề nghị tra soát, khiếu nại; thời hạn xử lý đề nghị tra soát, khiếu nại và việc xử lý kết quả tra soát, khiếu nại theo quy định của Ngân hàng Nhà nước về cung ứng dịch vụ thanh toán không dùng tiền mặt;",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\n(ii) Trường hợp chủ ví điện tử hoặc người đại diện là cá nhân sử dụng thẻ căn cước công dân (không có bộ phận lưu trữ thông tin) hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước hoặc hộ chiếu, tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp chủ ví điện tử hoặc người đại diện của chủ ví điện tử và thực hiện kiểm tra, đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử hoặc người đại diện của chủ ví điện tử với thông tin sinh trắc học hiển thị trên giấy tờ tùy thân của người đó;\n(iii) Trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác;\n(iv) Trường hợp người đại diện là tổ chức thực hiện theo quy định tại điểm b khoản này;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Bạn cần cung cấp Thẻ căn cước công dân (hoặc thẻ căn cước điện tử).",
+    "source": 1,
+    "quote": "Thẻ căn cước công dân, thẻ căn cước hoặc căn cước điện tử hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1690,
+  "completion_tokens": 566,
+  "total_tokens": 2256
+ },
+ "latency_ms": 17894
+}

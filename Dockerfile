@@ -8,6 +8,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
 COPY data ./data
+# The legal texts are searched with the frozen configuration (BM25: no model, no download).
+COPY eval/frozen_config.json ./eval/frozen_config.json
 
 # Bake the embedding model into the image so the container starts without a download.
 RUN python -c "from fastembed import TextEmbedding; \

@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Bạn phải đồng ý là tổ chức ví điện tử được nhận tiền mặt để nạp ví. Có đúng không?",
+ "passages": [
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n5. Tổ chức cung ứng dịch vụ ví điện tử không được nhận tiền mặt từ khách hàng để nạp tiền vào ví điện tử; không cho phép khách hàng rút tiền mặt từ ví điện tử tại tổ chức cung ứng dịch vụ ví điện tử; không được phép cấp tín dụng cho khách hàng sử dụng ví điện tử, trả lãi trên số dư ví điện tử.",
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n1. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài:\nc) Trường hợp người không cư trú, người cư trú là cá nhân nước ngoài sử dụng ví điện tử của tổ chức cung ứng dịch vụ trung gian thanh toán, ngân hàng, chi nhánh ngân hàng nước ngoài phải có biện pháp kiểm tra, giám sát và đảm bảo:\n(i) Người không cư trú, người cư trú là cá nhân nước ngoài có giấy tờ, chứng từ chứng minh nguồn thu hợp pháp bằng đồng Việt Nam trong trường hợp người không cư trú, người cư trú là cá nhân nước ngoài nạp tiền vào ví điện tử thông qua nộp tiền mặt vào tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử của tổ chức cung ứng dịch vụ ví điện tử mở tại ngân hàng hợp tác;\n(ii) Việc sử dụng tài khoản đồng Việt Nam của người không cư trú, người cư trú là cá nhân nước ngoài để nạp tiền, chuyển tiền vào ví điện tử; rút tiền hoặc chuyển tiền từ ví điện tử về tài khoản đồng Việt Nam phải tuân thủ quy định của pháp luật về quản lý ngoại hối và các quy định của pháp luật có liên quan.",
+  "Điều 19. Thỏa thuận mở và sử dụng ví điện tử\n2. Trường hợp thỏa thuận mở và sử dụng ví điện tử theo mẫu, điều kiện giao dịch chung, tổ chức cung ứng dịch vụ ví điện tử phải thực hiện:\na) Niêm yết công khai mẫu thỏa thuận, điều kiện giao dịch chung tại địa điểm giao dịch và đăng tải trên trang thông tin điện tử, phần mền ứng dụng giao dịch ví điện tử trên internet, điện thoại di động (nếu có) của tổ chức cung ứng dịch vụ ví điện tử;\nb) Cung cấp đầy đủ thông tin về mẫu thỏa thuận, điều kiện giao dịch chung cho khách hàng và có biện pháp để xác nhận việc khách hàng đã đọc và đồng ý là đã được cung cấp đầy đủ thông tin.",
+  "Điều 9. Sự đồng ý của chủ thể dữ liệu cá nhân\n4. Sự đồng ý của chủ thể dữ liệu cá nhân phải bảo đảm các nguyên tắc sau đây:\na) Thể hiện sự đồng ý đối với từng mục đích;\nb) Không được kèm theo điều kiện bắt buộc phải đồng ý với các mục đích khác với nội dung thỏa thuận;\nc) Sự đồng ý có hiệu lực cho đến khi chủ thể dữ liệu cá nhân thay đổi sự đồng ý đó hoặc theo quy định của pháp luật;\nd) Sự im lặng hoặc không phản hồi không được coi là sự đồng ý.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\n(ii) Trường hợp chủ ví điện tử hoặc người đại diện là cá nhân sử dụng thẻ căn cước công dân (không có bộ phận lưu trữ thông tin) hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước hoặc hộ chiếu, tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp chủ ví điện tử hoặc người đại diện của chủ ví điện tử và thực hiện kiểm tra, đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử hoặc người đại diện của chủ ví điện tử với thông tin sinh trắc học hiển thị trên giấy tờ tùy thân của người đó;\n(iii) Trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác;\n(iv) Trường hợp người đại diện là tổ chức thực hiện theo quy định tại điểm b khoản này;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Tổ chức cung ứng dịch vụ ví điện tử không được nhận tiền mặt từ khách hàng để nạp tiền vào ví điện tử.",
+    "source": 1,
+    "quote": "Tổ chức cung ứng dịch vụ ví điện tử không được nhận tiền mặt từ khách hàng để nạp tiền vào ví điện tử"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1480,
+  "completion_tokens": 369,
+  "total_tokens": 1849
+ },
+ "latency_ms": 8060
+}

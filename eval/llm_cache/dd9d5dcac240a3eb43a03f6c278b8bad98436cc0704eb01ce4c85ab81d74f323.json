@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Doanh nghiệp để lộ dữ liệu khách hàng thì ngoài việc báo cho nhà chức trách còn phải lập loại giấy tờ gì?",
+ "passages": [
+  "Điều 38. Hiệu lực thi hành\n2. Doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp được quyền lựa chọn thực hiện hoặc không thực hiện quy định tại Điều 21, Điều 22 và khoản 2 Điều 33 của Luật này trong thời gian 05 năm kể từ ngày Luật này có hiệu lực thi hành, trừ doanh nghiệp nhỏ, doanh nghiệp khởi nghiệp kinh doanh dịch vụ xử lý dữ liệu cá nhân, trực tiếp xử lý dữ liệu cá nhân nhạy cảm hoặc xử lý dữ liệu cá nhân của số lượng lớn chủ thể dữ liệu cá nhân.",
+  "Điều 26. Bảo vệ dữ liệu cá nhân đối với thông tin sức khỏe và trong hoạt động kinh doanh bảo hiểm\n4. Trường hợp doanh nghiệp kinh doanh tái bảo hiểm, nhượng tái bảo hiểm và có chuyển dữ liệu cá nhân cho đối tác cần được nêu rõ trong hợp đồng với khách hàng.",
+  "Điều 38. Hiệu lực thi hành\n3. Hộ kinh doanh, doanh nghiệp siêu nhỏ không phải thực hiện quy định tại Điều 21, Điều 22 và khoản 2 Điều 33 của Luật này, trừ hộ kinh doanh, doanh nghiệp siêu nhỏ kinh doanh dịch vụ xử lý dữ liệu cá nhân, trực tiếp xử lý dữ liệu cá nhân nhạy cảm hoặc xử lý dữ liệu cá nhân của số lượng lớn chủ thể dữ liệu cá nhân.",
+  "Điều 20. Thông tin về khách hàng mở ví điện tử\n2. Đối với ví điện tử của khách hàng tổ chức phải bao gồm các thông tin sau:\na) Thông tin về chủ ví điện tử gồm: tên giao dịch đầy đủ và viết tắt; địa chỉ đặt trụ sở chính; địa chỉ giao dịch; số giấy phép thành lập hoặc số giấy tờ chứng minh tổ chức được thành lập, hoạt động hợp pháp; mã số doanh nghiệp hoặc mã số thuế (nếu có); mẫu dấu (nếu có); số định danh của tổ chức (nếu có); số điện thoại; số fax, trang thông tin điện tử (nếu có); lĩnh vực hoạt động, kinh doanh;\nb) Thông tin về người đại diện hợp pháp của tổ chức mở ví điện tử và người được ủy quyền (nếu có) theo quy định tại điểm a, điểm b, điểm c khoản 1 Điều này;\nc) Thông tin về kế toán trưởng hoặc người phụ trách kế toán (nếu có) của tổ chức mở ví điện tử theo quy định tại điểm a, điểm b, điểm c khoản 1 Điều này.",
+  "Điều 18. Hồ sơ mở ví điện tử\n2. Tài liệu, thông tin, dữ liệu về giấy tờ tùy thân của khách hàng:\na) Trường hợp khách hàng cá nhân là công dân Việt Nam: Thẻ căn cước công dân, thẻ căn cước hoặc căn cước điện tử hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước;\nb) Trường hợp khách hàng cá nhân là người gốc Việt Nam chưa xác định được quốc tịch: giấy chứng nhận căn cước;\nc) Trường hợp khách hàng cá nhân là người nước ngoài:\n(i) Hộ chiếu hoặc giấy tờ khác chứng minh được nhân thân do cơ quan có thẩm quyền nước ngoài cấp, đối với người nước ngoài cư trú tại Việt Nam phải có thêm thị thực nhập cảnh hoặc giấy tờ có giá trị thay thị thực hoặc giấy tờ chứng minh được miễn thị thực nhập cảnh; hoặc\n(ii) Danh tính điện tử (thông qua việc truy cập vào tài khoản định danh điện tử mức độ 02)."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1257,
+  "completion_tokens": 207,
+  "total_tokens": 1464
+ },
+ "latency_ms": 874
+}

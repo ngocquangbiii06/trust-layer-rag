@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Một khách hàng được liên kết ví điện tử với mấy tài khoản ngân hàng?",
+ "passages": [
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n6. Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n1. Tổ chức cung ứng dịch vụ ví điện tử phải yêu cầu khách hàng hoàn thành việc liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ có gắn với tài khoản đồng Việt Nam của chính khách hàng mở tại ngân hàng liên kết trước khi khách hàng sử dụng và duy trì việc liên kết trong suốt thời gian sử dụng ví điện tử.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n3. Tổ chức cung ứng dịch vụ ví điện tử không được cho phép khách hàng sử dụng ví điện tử trong trường hợp ví điện tử không liên kết với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n5. Tổ chức cung ứng dịch vụ ví điện tử phải thỏa thuận với ngân hàng liên kết và/hoặc tổ chức cung ứng dịch vụ chuyển mạch tài chính và dịch vụ bù trừ điện tử về quy trình, cách thức liên kết ví điện tử với tài khoản đồng Việt Nam hoặc thẻ ghi nợ của chính khách hàng.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n2. Tài khoản đồng Việt Nam hoặc thẻ ghi nợ được khách hàng sử dụng để liên kết với ví điện tử phải có đăng ký sử dụng dịch vụ thanh toán bằng phương tiện điện tử tại ngân hàng liên kết."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết.",
+    "source": 1,
+    "quote": "Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 949,
+  "completion_tokens": 640,
+  "total_tokens": 1589
+ },
+ "latency_ms": 1750
+}

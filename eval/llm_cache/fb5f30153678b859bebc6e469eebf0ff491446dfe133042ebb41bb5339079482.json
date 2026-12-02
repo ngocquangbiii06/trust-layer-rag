@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Công ty cung cấp dịch vụ trung gian thanh toán có được tự đặt mức phí thu của khách hàng không?",
+ "passages": [
+  "Điều 34. Quyền của tổ chức cung ứng dịch vụ trung gian thanh toán\n1. Quy định điều kiện sử dụng dịch vụ; yêu cầu khách hàng cung cấp đầy đủ và chính xác thông tin có liên quan khi sử dụng dịch vụ và trong quá trình sử dụng dịch vụ; từ chối cung cấp dịch vụ khi khách hàng không đáp ứng đầy đủ các điều kiện để sử dụng dịch vụ, không tuân thủ quy định của tổ chức cung ứng dịch vụ hoặc vi phạm các thỏa thuận khác.",
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n4. Trước khi cung ứng dịch vụ cho khách hàng, tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép phải công bố công khai, cập nhật khi có thay đổi trên trang thông tin điện tử chính thức của tổ chức đó các nội dung sau: các dịch vụ trung gian thanh toán đã được Ngân hàng Nhà nước cấp Giấy phép; hình thức cung ứng dịch vụ trung gian thanh toán của tổ chức; tên thương mại hoặc thương hiệu của các dịch vụ trung gian thanh toán của tổ chức.\nTrường hợp ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải thực hiện thủ tục sửa đổi, bổ sung Giấy phép theo quy định tại khoản 1 Điều 26 Nghị định số 52/2024/NĐ-CP; công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 03 tháng trước thời điểm ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán.",
+  "Điều 48. Thanh tra Ngân hàng Nhà nước\n2. Đầu mối thực hiện thanh tra hoạt động cung ứng dịch vụ trung gian thanh toán của Công ty Cổ phần Thanh toán Quốc gia Việt Nam theo quy định của pháp luật.",
+  "Điều 34. Quyền của tổ chức cung ứng dịch vụ trung gian thanh toán\n3. Quy định loại phí và mức phí sử dụng dịch vụ phù hợp với quy định pháp luật hiện hành.",
+  "Điều 31. Giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam\nTrường hợp tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán cho khách hàng là người không cư trú và người nước ngoài cư trú tại Việt Nam để thực hiện giao dịch thanh toán hàng hóa, dịch vụ tại Việt Nam:\n2. Khi hợp tác với tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán, ngân hàng thương mại, chi nhánh ngân hàng nước ngoài phải có thông tin xác thực về việc tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán là đối tượng chịu sự quản lý, giám sát của cơ quan có thẩm quyền tại quốc gia mà tổ chức nước ngoài cung ứng dịch vụ trung gian thanh toán đặt trụ sở hoặc được cấp phép (bao gồm quản lý, giám sát về phòng, chống rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt); yêu cầu tổ chức nước ngoài cung cấp dịch vụ trung gian thanh toán cam kết tuân thủ các quy định của pháp luật về nhận biết khách hàng, lưu trữ thông tin, hồ sơ, tài liệu, báo cáo và đảm bảo bí mật thông tin, hồ sơ, tài liệu, báo cáo theo quy định của pháp luật phòng, chống rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt của Việt Nam hoặc các khuyến nghị liên quan của Lực lượng đặc nhiệm tài chính (FATF)."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Công ty phải quy định loại phí và mức phí sử dụng dịch vụ phù hợp với quy định pháp luật hiện hành.",
+    "source": 4,
+    "quote": "Quy định loại phí và mức phí sử dụng dịch vụ phù hợp với quy định pháp luật hiện hành."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1250,
+  "completion_tokens": 264,
+  "total_tokens": 1514
+ },
+ "latency_ms": 17478
+}

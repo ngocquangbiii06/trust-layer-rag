@@ -31,7 +31,7 @@ _CCCD = [(3, 3, 3, 3), (4, 4, 4), (6, 6)]
 _PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("EMAIL", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")),
     ("SO_TAI_KHOAN", re.compile(r"(?<!\d)\d{4}(?:[ -]\d{4}){2}[ -]\d{1,4}(?!\d)")),
-    ("CCCD", re.compile(rf"(?<!\d)(?:\d{{12}}|{_joined(_CCCD, _NO_DOT)})(?!\d)")),
+    ("CCCD", re.compile(rf"(?<!\d)(?:\d{{12}}|{_joined(_CCCD, _NO_DOT, zero=True)})(?!\d)")),
     (
         "SDT",
         re.compile(

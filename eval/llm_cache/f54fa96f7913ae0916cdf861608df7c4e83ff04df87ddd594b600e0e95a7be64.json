@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Công ty tôi vừa để lộ danh sách 2.000 khách hàng ra ngoài, tôi có bị truy cứu trách nhiệm hình sự không?",
+ "passages": [
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n1. Tổ chức, cá nhân có hành vi vi phạm quy định của Luật này và quy định khác của pháp luật có liên quan đến bảo vệ dữ liệu cá nhân thì tùy theo tính chất, mức độ, hậu quả của hành vi vi phạm có thể bị xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.",
+  "Điều 27. Bảo vệ dữ liệu cá nhân trong hoạt động tài chính, ngân hàng, hoạt động thông tin tín dụng\n2. Tổ chức, cá nhân thực hiện hoạt động thông tin tín dụng có trách nhiệm tuân thủ quy định của Luật này; áp dụng các biện pháp phòng, chống truy cập, sử dụng, tiết lộ, chỉnh sửa trái phép dữ liệu cá nhân của khách hàng; có giải pháp khôi phục dữ liệu cá nhân của khách hàng trong trường hợp bị mất; bảo mật trong quá trình thu thập, cung cấp, xử lý dữ liệu cá nhân của khách hàng phục vụ đánh giá thông tin tín dụng.",
+  "Điều 7. Đồng tiền sử dụng trong giao dịch\n4. Việc quy đổi từ ngoại tệ ra đồng Việt Nam (hoặc từ đồng Việt Nam ra ngoại tệ), tỷ giá giữa đồng Việt Nam và ngoại tệ theo tỷ giá do các bên thỏa thuận phù hợp với quy định của pháp luật.",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử phải xác minh lại thông tin nhận biết khách hàng và kịp thời áp dụng biện pháp theo quy định pháp luật về phòng, chống rửa tiền trong các trường hợp dưới đây:\na) Khách hàng có các dấu hiệu đáng ngờ theo quy định của Luật Phòng, chống rửa tiền;\nb) Tổ chức cung ứng dịch vụ ví điện tử có cơ sở nghi ngờ tính hợp pháp, hợp lệ của các giấy tờ trong hồ sơ mở ví điện tử của khách hàng đã thu thập trước đây;\nc) Thông tin của chủ ví điện tử cá nhân hoặc người đại diện hợp pháp của tổ chức mở ví điện tử có trong Danh sách đen theo quy định pháp luật về phòng, chống rửa tiền, danh sách nghi ngờ gian lận, lừa đảo của Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước hoặc danh sách khách hàng liên quan nghi ngờ gian lận, lừa đảo, vi phạm pháp luật đã được Bộ Công an và cơ quan chức năng khác cung cấp (nếu có);\nd) Thông tin về ví điện tử, chủ ví điện tử sai lệch, không phù hợp thông tin, dữ liệu của cơ quan có thẩm quyền.",
+  "Điều 36. Trách nhiệm của tổ chức cung ứng dịch vụ hỗ trợ thu hộ, chi hộ, tổ chức cung ứng dịch vụ cổng thanh toán điện tử\n1. Đối với khách hàng:\na) Hướng dẫn khách hàng cách thức sử dụng dịch vụ;\nb) Công bố các loại phí và mức phí cho khách hàng trước khi khách hàng sử dụng dịch vụ;\nc) Phối hợp với các bên liên quan:\n(i) Giải quyết hoặc trả lời các khiếu nại, yêu cầu tra soát của khách hàng;\n(ii) Bồi thường thiệt hại thực tế cho khách hàng do lỗi kỹ thuật của hệ thống, lỗi để lộ thông tin khách hàng và các lỗi khác của tổ chức cung ứng dịch vụ;\n(iii) Thực hiện kiểm tra, đối soát dữ liệu các giao dịch thông qua hệ thống của tổ chức cung ứng dịch vụ;\n(iv) Cung cấp thông tin định kỳ, đột xuất về các giao dịch thông qua hệ thống của tổ chức cung ứng dịch vụ khi có yêu cầu của khách hàng."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1342,
+  "completion_tokens": 537,
+  "total_tokens": 1879
+ },
+ "latency_ms": 8307
+}

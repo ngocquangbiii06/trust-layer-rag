@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Cách đọc một file JSON trong Python như thế nào?",
+ "passages": [
+  "Điều 2. Giải thích từ ngữ\nTrong Luật này, các từ ngữ dưới đây được hiểu như sau:\n11. Khử nhận dạng dữ liệu cá nhân là quá trình thay đổi hoặc xóa thông tin để tạo ra dữ liệu mới không thể xác định hoặc không thể giúp xác định được một con người cụ thể.",
+  "Điều 2. Giải thích từ ngữ\nTrong Luật này, các từ ngữ dưới đây được hiểu như sau:\n1. Dữ liệu cá nhân là dữ liệu số hoặc thông tin dưới dạng khác xác định hoặc giúp xác định một con người cụ thể, bao gồm: dữ liệu cá nhân cơ bản và dữ liệu cá nhân nhạy cảm. Dữ liệu cá nhân sau khi khử nhận dạng không còn là dữ liệu cá nhân.",
+  "Điều 11. Hạn mức bù trừ điện tử\nTổ chức chủ trì bù trừ điện tử xây dựng và ban hành quy chế nội bộ về tổ chức và vận hành Hệ thống bù trừ điện tử, bao gồm nội dung về quy trình thiết lập, điều chỉnh và quản lý hạn mức bù trừ điện tử cho thành viên quyết toán tham gia Hệ thống bù trừ điện tử, trong đó:\n4. Quản lý hạn mức bù trừ điện tử hiện thời:\na) Cách thức xác định hạn mức bù trừ điện tử hiện thời thực hiện như cách thức xác định hạn mức nợ ròng hiện thời của các thành viên tham gia dịch vụ thanh toán giá trị thấp của Hệ thống thanh toán điện tử liên ngân hàng;",
+  "Điều 52. Hiệu lực thi hành\n6. Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về dịch vụ trung gian thanh toán đã được sửa đổi, bổ sung một số điều tại Điều 2 của Thông tư số 20/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Thông tư số 36/2012/TT- NHNN ngày 28 tháng 12 năm 2012 quy định về trang bị, quản lý, vận hành và đảm bảo an toàn hoạt động của máy giao dịch tự động và Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 hướng dẫn về dịch vụ trung gian thanh toán; Điều 3 của Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán; Thông tư số 23/2019/TT-NHNN ngày 22 tháng 11 năm 2019 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về dịch vụ trung gian thanh toán hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành; trừ các quy định sau đây:\na) Điều 9a và khoản 4 Điều 11 đã được sửa đổi, bổ sung theo Thông tư số 23/2019/TT-NHNN có hiệu lực thi hành đến hết ngày 14 tháng 8 năm 2024;\nb) Khoản 1, khoản 2, khoản 3, khoản 4, điểm a, điểm b khoản 7 Điều 9 đã được sửa đổi, bổ sung theo Thông tư số 23/2019/TT-NHNN có hiệu lực thi hành đến hết ngày 30 tháng 9 năm 2024.",
+  "Điều 11. Hạn mức bù trừ điện tử\nTổ chức chủ trì bù trừ điện tử xây dựng và ban hành quy chế nội bộ về tổ chức và vận hành Hệ thống bù trừ điện tử, bao gồm nội dung về quy trình thiết lập, điều chỉnh và quản lý hạn mức bù trừ điện tử cho thành viên quyết toán tham gia Hệ thống bù trừ điện tử, trong đó:\n3. Điều chỉnh hạn mức bù trừ điện tử tạm thời trong ngày:\na) Trong ngày làm việc, thành viên quyết toán được yêu cầu điều chỉnh tăng hạn mức bù trừ điện tử tạm thời trong ngày để đáp ứng nhu cầu thanh toán;\nb) Trong trường hợp cần thiết, để đảm bảo khả năng thanh toán của thành viên quyết toán, tổ chức chủ trì bù trừ điện tử xem xét điều chỉnh giảm hạn mức bù trừ điện tử tạm thời trong ngày của thành viên quyết toán:\n(i) Cách thức xác định hạn mức bù trừ điện tử tạm thời trong ngày thực hiện như cách thức xác định hạn mức nợ ròng tạm thời trong ngày của các thành viên tham gia dịch vụ thanh toán giá trị thấp của Hệ thống thanh toán điện tử liên ngân hàng;\n(ii) Kết thúc ngày giao dịch, hạn mức bù trừ điện tử tạm thời trong ngày được điều chỉnh về hạn mức bù trừ điện tử."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1622,
+  "completion_tokens": 162,
+  "total_tokens": 1784
+ },
+ "latency_ms": 9340
+}

@@ -14,7 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
-ingest = ["pypdf>=6,<7"]  # only for turning downloaded legal PDFs into text, not needed at runtime
+ingest = ["pypdf>=6,<7", "pdfminer.six>=20260107"]  # only for turning downloaded legal PDFs into text, not needed at runtime
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

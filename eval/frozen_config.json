@@ -1,0 +1,34 @@
+{
+  "frozen_on": "2026-10-09",
+  "corpus": "legal",
+  "chunking": {
+    "variant": "clause",
+    "max_chars": 1000
+  },
+  "retrieval": {
+    "mode": "bm25",
+    "embedding": null,
+    "rerank": null,
+    "candidates": null,
+    "bm25": {
+      "k1": 1.5,
+      "b": 0.75,
+      "bigrams": true,
+      "accent_folding": true,
+      "index_text": "heading + context + text"
+    }
+  },
+  "top_k": 5,
+  "prompt_version": null,
+  "verifier": null,
+  "selection_rule": "highest khoan@5 on eval/legal_dev.jsonl; configurations within 2 questions of each other, or with exact McNemar p > 0.1, are tied and the faster and smaller one wins",
+  "evidence": {
+    "report": "eval/results/legal_selection.md",
+    "run": "legal_dev__bm25-lexical__full.json",
+    "dev_sha256_when_frozen": "195a25bac777d5a8918871b484c014576253e37f622bf267c2dac10cce7aa2dd",
+    "dev_sha256_after_gate_a_fixes": "36fca902dad95f715e460a5e2dd617ec7afdaa553a0373b67be70e4b101f9873",
+    "chunks": 434
+  },
+  "commitment": "this is the configuration reported on the held-out set and it is not changed after the held-out set is read",
+  "reported_only": null
+}

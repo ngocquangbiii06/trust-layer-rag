@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Danh sách các ngân hàng được phép làm ngân hàng hợp tác với ví điện tử gồm những ngân hàng nào?",
+ "passages": [
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n2. Đối với ngân hàng, chi nhánh ngân hàng nước ngoài:\na) Đối với ngân hàng hợp tác:\n(i) Đáp ứng đầy đủ, kịp thời các nghĩa vụ phát sinh đối với các giao dịch theo thỏa thuận giữa tổ chức cung ứng dịch vụ ví điện tử với ngân hàng hợp tác và phù hợp với các quy định pháp luật;\n(ii) Có hợp đồng hoặc thỏa thuận với ngân hàng hợp tác tuân thủ quy định tại Điều 8 Thông tư này;\n(iii) Phối hợp với ngân hàng hợp tác và các đối tác thực hiện kiểm tra, đối soát dữ liệu giao dịch hàng ngày phát sinh trên tài khoản của tổ chức cung ứng dịch vụ ví điện tử mở tại ngân hàng hợp tác theo thỏa thuận giữa các bên;\nb) Đối với ngân hàng liên kết:\nTổ chức cung ứng dịch vụ ví điện tử có trách nhiệm phối hợp với ngân hàng liên kết và/hoặc tổ chức cung ứng dịch vụ chuyển mạch và bù trừ điện tử để kiểm tra, đối chiếu thông tin khách hàng mở ví điện tử theo thỏa thuận giữa các bên, đảm bảo khách hàng mở ví điện tử là chủ tài khoản đồng Việt Nam hoặc thẻ ghi nợ liên kết với ví điện tử.",
+  "Điều 24. Việc liên kết ví điện tử với tài khoản đồng Việt Nam, thẻ ghi nợ của chính khách hàng tại ngân hàng liên kết\n6. Khách hàng được liên kết ví điện tử với một hoặc nhiều tài khoản đồng Việt Nam và/hoặc thẻ ghi nợ của chính khách hàng mở tại các ngân hàng liên kết.",
+  "Điều 27. Sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử\n1. Tổ chức cung ứng dịch vụ ví điện tử phải đảm bảo duy trì tổng số dư trên tất cả các tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử mở tại các ngân hàng hợp tác không thấp hơn tổng số dư tất cả các ví điện tử đã phát hành cho khách hàng tại cùng một thời điểm.",
+  "Điều 8. Hợp đồng hoặc thỏa thuận giữa tổ chức cung ứng dịch vụ trung gian thanh toán và ngân hàng hợp tác\nTổ chức cung ứng dịch vụ trung gian thanh toán phải có hợp đồng hoặc thỏa thuận với ngân hàng hợp tác về việc cung ứng dịch vụ trung gian thanh toán, bao gồm tối thiểu các nội dung sau:\n7. Đối với việc hợp tác cung ứng dịch vụ ví điện tử, nội dung hợp đồng hoặc thỏa thuận phải có thêm nội dung sau:\na) Quy định về việc mở và sử dụng tài khoản đảm bảo thanh toán cho dịch vụ ví điện tử, tối thiểu bao gồm các nội dung sau:\n(i) Thông tin về tài khoản đảm bảo thanh toán;\n(ii) Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử và ngân hàng hợp tác liên quan đến tài khoản đảm bảo thanh toán tuân thủ quy định tại Điều 27 Thông tư này;\nb) Quy trình, thủ tục thực hiện, quyền và nghĩa vụ của các bên trong trường hợp tổ chức cung ứng dịch vụ ví điện tử xác minh thông tin nhận biết khách hàng, nhận biết khách hàng thông qua ngân hàng hợp tác, tuân thủ quy định của pháp luật về phòng, chống rửa tiền và quy định tại Thông tư này;\nc) (được bãi bỏ)",
+  "Điều 28. Đảm bảo an toàn, bảo mật trong mở và sử dụng ví điện tử\n4. Tổ chức cung ứng dịch vụ ví điện tử phải xác minh lại thông tin nhận biết khách hàng và kịp thời áp dụng biện pháp theo quy định pháp luật về phòng, chống rửa tiền trong các trường hợp dưới đây:\na) Khách hàng có các dấu hiệu đáng ngờ theo quy định của Luật Phòng, chống rửa tiền;\nb) Tổ chức cung ứng dịch vụ ví điện tử có cơ sở nghi ngờ tính hợp pháp, hợp lệ của các giấy tờ trong hồ sơ mở ví điện tử của khách hàng đã thu thập trước đây;\nc) Thông tin của chủ ví điện tử cá nhân hoặc người đại diện hợp pháp của tổ chức mở ví điện tử có trong Danh sách đen theo quy định pháp luật về phòng, chống rửa tiền, danh sách nghi ngờ gian lận, lừa đảo của Hệ thống thông tin hỗ trợ quản lý, giám sát và phòng ngừa rủi ro gian lận trong hoạt động thanh toán của Ngân hàng Nhà nước hoặc danh sách khách hàng liên quan nghi ngờ gian lận, lừa đảo, vi phạm pháp luật đã được Bộ Công an và cơ quan chức năng khác cung cấp (nếu có);\nd) Thông tin về ví điện tử, chủ ví điện tử sai lệch, không phù hợp thông tin, dữ liệu của cơ quan có thẩm quyền."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1525,
+  "completion_tokens": 111,
+  "total_tokens": 1636
+ },
+ "latency_ms": 3003
+}

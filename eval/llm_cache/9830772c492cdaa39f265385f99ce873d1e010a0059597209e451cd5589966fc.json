@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Doanh nghiệp đăng ký tài khoản ví thì người đại diện có phải đích thân đến gặp nhân viên của bên cung cấp không?",
+ "passages": [
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\nb) Đối với ví điện tử của khách hàng tổ chức:\n(i) Trường hợp chủ ví điện tử là tổ chức được thành lập và hoạt động tại Việt Nam (trừ trường hợp quy định tại c khoản này), tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp người đại diện hợp pháp của chủ ví điện tử, thực hiện kiểm tra xác minh thông tin người đại diện hợp pháp của chủ ví điện tử theo quy định tại điểm a(i), a(ii), a(iii) khoản này;\n(ii) Trường hợp chủ ví điện tử là pháp nhân nước ngoài (trừ trường hợp quy định tại điểm c khoản này), tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin người đại diện hợp pháp của chủ ví điện tử qua bên thứ ba hoặc thuê tổ chức khác nhưng phải đảm bảo bên thứ ba hoặc tổ chức khác gặp mặt trực tiếp người đại diện hợp pháp của chủ ví điện tử và thực hiện kiểm tra, đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của người đại diện hợp pháp với thông tin sinh trắc học hiển thị trên giấy tờ tùy thân của người đó;",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\n(ii) Trường hợp chủ ví điện tử hoặc người đại diện là cá nhân sử dụng thẻ căn cước công dân (không có bộ phận lưu trữ thông tin) hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước hoặc hộ chiếu, tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp chủ ví điện tử hoặc người đại diện của chủ ví điện tử và thực hiện kiểm tra, đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử hoặc người đại diện của chủ ví điện tử với thông tin sinh trắc học hiển thị trên giấy tờ tùy thân của người đó;\n(iii) Trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác;\n(iv) Trường hợp người đại diện là tổ chức thực hiện theo quy định tại điểm b khoản này;",
+  "Điều 24. Bảo vệ dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi\n2. Đối với trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự hoặc người có khó khăn trong nhận thức, làm chủ hành vi thì người đại diện theo pháp luật thay mặt thực hiện các quyền của chủ thể dữ liệu cá nhân, trừ các trường hợp quy định tại khoản 1 Điều 19 của Luật này. Việc xử lý dữ liệu cá nhân của trẻ em nhằm công bố, tiết lộ thông tin về đời sống riêng tư, bí mật cá nhân của trẻ em từ đủ 07 tuổi trở lên thì phải có sự đồng ý của trẻ em và người đại diện theo pháp luật.",
+  "Điều 18. Hồ sơ mở ví điện tử\n4. Trường hợp khách hàng cá nhân mở ví điện tử thông qua người đại diện theo pháp luật, người giám hộ (sau đây gọi là người đại diện) thì ngoài các tài liệu, thông tin, dữ liệu nêu tại khoản 1 Điều này, hồ sơ mở ví điện tử phải có thêm:\na) Trường hợp người đại diện là cá nhân: các tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của người đại diện theo quy định tại khoản 2 Điều này và giấy tờ chứng minh tư cách đại diện hợp pháp của người đại diện đối với cá nhân mở ví điện tử;\nb) Trường hợp người đại diện là pháp nhân: tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của pháp nhân theo quy định tại khoản 3 Điều này và giấy tờ chứng minh tư cách người đại diện hợp pháp của pháp nhân đó đối với khách hàng cá nhân mở ví điện tử.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\na) Đối với ví điện tử của khách hàng cá nhân:\n(i) Trường hợp chủ ví điện tử hoặc người đại diện là cá nhân sử dụng thẻ căn cước hoặc căn cước điện tử hoặc thẻ căn cước công dân (có bộ phận lưu trữ thông tin) hoặc danh tính điện tử, tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp chủ ví điện tử hoặc người đại diện của chủ ví điện tử và thực hiện kiểm tra đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử hoặc người đại diện của chủ ví điện tử theo quy định tại điểm b khoản 1 Điều 22 Thông tư này;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Người đại diện hợp pháp của doanh nghiệp phải gặp mặt trực tiếp với nhân viên của bên cung cấp dịch vụ ví điện tử.",
+    "source": 1,
+    "quote": "tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp người đại diện hợp pháp của chủ ví điện tử"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1813,
+  "completion_tokens": 532,
+  "total_tokens": 2345
+ },
+ "latency_ms": 17950
+}

@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Người nước ngoài đang ở nước ngoài muốn mở ví thì công ty ví xác minh danh tính họ bằng cách nào?",
+ "passages": [
+  "Điều 20. Thông tin về khách hàng mở ví điện tử\n1. Đối với ví điện tử của khách hàng cá nhân phải bao gồm các thông tin sau:\nb) Trường hợp khách hàng cá nhân là người nước ngoài: họ và tên; ngày, tháng, năm sinh; quốc tịch; nghề nghiệp, chức vụ; số điện thoại; số hộ chiếu còn thời hạn hoặc thông tin định danh do cơ quan có thẩm quyền nước ngoài cấp, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; số định danh của người nước ngoài (nếu có); số thị thực nhập cảnh hoặc số giấy tờ thay thị thực nhập cảnh (đối với người nước ngoài cư trú tại Việt Nam), trừ trường hợp được miễn thị thực theo quy định pháp luật; địa chỉ nơi đăng ký cư trú ở nước ngoài và nơi đăng ký cư trú tại Việt Nam (trường hợp người nước ngoài cư trú tại Việt Nam); thuộc đối tượng người cư trú hay người không cư trú;\nc) Trường hợp khách hàng cá nhân là người có từ hai quốc tịch trở lên, bao gồm các thông tin tương ứng tại điểm a, điểm b khoản này; số hộ chiếu, ngày cấp, nơi cấp, ngày hết hạn hiệu lực của hộ chiếu; quốc tịch, địa chỉ cư trú ở quốc gia mang quốc tịch còn lại;",
+  "Điều 18. Hồ sơ mở ví điện tử\n2. Tài liệu, thông tin, dữ liệu về giấy tờ tùy thân của khách hàng:\na) Trường hợp khách hàng cá nhân là công dân Việt Nam: Thẻ căn cước công dân, thẻ căn cước hoặc căn cước điện tử hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước;\nb) Trường hợp khách hàng cá nhân là người gốc Việt Nam chưa xác định được quốc tịch: giấy chứng nhận căn cước;\nc) Trường hợp khách hàng cá nhân là người nước ngoài:\n(i) Hộ chiếu hoặc giấy tờ khác chứng minh được nhân thân do cơ quan có thẩm quyền nước ngoài cấp, đối với người nước ngoài cư trú tại Việt Nam phải có thêm thị thực nhập cảnh hoặc giấy tờ có giá trị thay thị thực hoặc giấy tờ chứng minh được miễn thị thực nhập cảnh; hoặc\n(ii) Danh tính điện tử (thông qua việc truy cập vào tài khoản định danh điện tử mức độ 02).",
+  "Điều 18. Hồ sơ mở ví điện tử\n4. Trường hợp khách hàng cá nhân mở ví điện tử thông qua người đại diện theo pháp luật, người giám hộ (sau đây gọi là người đại diện) thì ngoài các tài liệu, thông tin, dữ liệu nêu tại khoản 1 Điều này, hồ sơ mở ví điện tử phải có thêm:\na) Trường hợp người đại diện là cá nhân: các tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của người đại diện theo quy định tại khoản 2 Điều này và giấy tờ chứng minh tư cách đại diện hợp pháp của người đại diện đối với cá nhân mở ví điện tử;\nb) Trường hợp người đại diện là pháp nhân: tài liệu, thông tin, dữ liệu phục vụ việc nhận biết, xác minh thông tin nhận biết của pháp nhân theo quy định tại khoản 3 Điều này và giấy tờ chứng minh tư cách người đại diện hợp pháp của pháp nhân đó đối với khách hàng cá nhân mở ví điện tử.",
+  "Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới\n1. Các trường hợp chuyển dữ liệu cá nhân xuyên biên giới bao gồm:\na) Chuyển dữ liệu cá nhân đang lưu trữ tại Việt Nam đến hệ thống lưu trữ dữ liệu đặt ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam;\nb) Cơ quan, tổ chức, cá nhân tại Việt Nam chuyển dữ liệu cá nhân cho tổ chức, cá nhân ở nước ngoài;\nc) Cơ quan, tổ chức, cá nhân tại Việt Nam hoặc ở nước ngoài sử dụng nền tảng ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam để xử lý dữ liệu cá nhân được thu thập tại Việt Nam.",
+  "Điều 21. Trình tự, thủ tục mở ví điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử thực hiện kiểm tra tính hợp pháp, hợp lệ; đối chiếu đảm bảo sự khớp đúng, chính xác của các tài liệu, thông tin, dữ liệu mà khách hàng cung cấp; tiến hành xác minh thông tin nhận biết khách hàng theo quy định pháp luật về phòng, chống rửa tiền và các quy định sau:\n(ii) Trường hợp chủ ví điện tử hoặc người đại diện là cá nhân sử dụng thẻ căn cước công dân (không có bộ phận lưu trữ thông tin) hoặc giấy khai sinh đối với người dưới 14 tuổi chưa có thẻ căn cước hoặc hộ chiếu, tổ chức cung ứng dịch vụ ví điện tử phải gặp mặt trực tiếp chủ ví điện tử hoặc người đại diện của chủ ví điện tử và thực hiện kiểm tra, đối chiếu giấy tờ tùy thân, đối chiếu khớp đúng thông tin sinh trắc học của chủ ví điện tử hoặc người đại diện của chủ ví điện tử với thông tin sinh trắc học hiển thị trên giấy tờ tùy thân của người đó;\n(iii) Trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác;\n(iv) Trường hợp người đại diện là tổ chức thực hiện theo quy định tại điểm b khoản này;"
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác",
+    "source": 5,
+    "quote": "trường hợp chủ ví điện tử là cá nhân người nước ngoài không có mặt tại Việt Nam, tổ chức cung ứng dịch vụ ví điện tử được thực hiện xác minh thông tin nhận biết khách hàng thông qua bên thứ ba hoặc thông qua việc thuê tổ chức khác"
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1711,
+  "completion_tokens": 678,
+  "total_tokens": 2389
+ },
+ "latency_ms": 11819
+}

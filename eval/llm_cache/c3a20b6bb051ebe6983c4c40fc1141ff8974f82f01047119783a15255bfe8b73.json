@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Mình muốn thôi không cho công ty dùng thông tin của mình nữa thì phải nộp yêu cầu dưới hình thức nào?",
+ "passages": [
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nCác thông tin, dữ liệu phải được lưu trữ an toàn, bảo mật, được sao lưu dự phòng, đảm bảo tính đầy đủ, toàn vẹn của dữ liệu để phục vụ cho công tác kiểm tra, đối chiếu, xác thực chủ ví điện tử trong quá trình sử dụng ví điện tử, giải quyết tra soát, khiếu nại, tranh chấp và cung cấp thông tin khi có yêu cầu từ cơ quan có thẩm quyền.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nthông tin định danh duy nhất của thiết bị giao dịch;",
+  "Điều 16. Công khai dữ liệu cá nhân\n4. Hình thức công khai dữ liệu cá nhân, bao gồm: đăng tải dữ liệu trên trang thông tin điện tử, cổng thông tin điện tử, phương tiện thông tin đại chúng và các hình thức khác theo quy định của pháp luật.",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nc) Lưu trữ, bảo quản đầy đủ, chi tiết đối với các tài liệu, thông tin, dữ liệu nhận biết khách hàng trong quá trình mở, sử dụng ví điện tử bằng phương tiện điện tử, như: thông tin nhận biết khách hàng;",
+  "Điều 22. Mở ví điện tử bằng phương tiện điện tử\n2. Tổ chức cung ứng dịch vụ ví điện tử tự quyết định biện pháp, hình thức, công nghệ phục vụ việc mở ví điện tử bằng phương tiện điện tử, tự chịu rủi ro phát sinh (nếu có) và phải đáp ứng tối thiểu các yêu cầu sau:\nkết quả đối chiếu thông tin sinh trắc học theo quy định tại điểm b khoản 1 Điều này."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1054,
+  "completion_tokens": 148,
+  "total_tokens": 1202
+ },
+ "latency_ms": 6173
+}

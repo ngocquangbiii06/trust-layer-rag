@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Viết giúp tôi một bài thơ lục bát về mùa thu.",
+ "passages": [
+  "Điều 7. Đồng tiền sử dụng trong giao dịch\n1. Các giao dịch thanh toán không dùng tiền mặt thực hiện qua dịch vụ trung gian thanh toán trên lãnh thổ Việt Nam phải được thực hiện bằng đồng Việt Nam, trừ các trường hợp được sử dụng ngoại hối trên lãnh thổ Việt Nam tuân thủ quy định của pháp luật về quản lý ngoại hối.",
+  "Điều 6. Hợp tác quốc tế về bảo vệ dữ liệu cá nhân\n1. Tuân thủ pháp luật Việt Nam, điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và thỏa thuận quốc tế về bảo vệ dữ liệu cá nhân trên cơ sở bình đẳng, cùng có lợi, tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ.",
+  "Điều 20. Chuyển dữ liệu cá nhân xuyên biên giới\n1. Các trường hợp chuyển dữ liệu cá nhân xuyên biên giới bao gồm:\na) Chuyển dữ liệu cá nhân đang lưu trữ tại Việt Nam đến hệ thống lưu trữ dữ liệu đặt ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam;\nb) Cơ quan, tổ chức, cá nhân tại Việt Nam chuyển dữ liệu cá nhân cho tổ chức, cá nhân ở nước ngoài;\nc) Cơ quan, tổ chức, cá nhân tại Việt Nam hoặc ở nước ngoài sử dụng nền tảng ở ngoài lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam để xử lý dữ liệu cá nhân được thu thập tại Việt Nam.",
+  "Điều 8. Xử lý vi phạm pháp luật về bảo vệ dữ liệu cá nhân\n3. Mức phạt tiền tối đa trong xử phạt vi phạm hành chính đối với hành vi mua, bán dữ liệu cá nhân là 10 lần khoản thu có được từ hành vi vi phạm; trường hợp không có khoản thu từ hành vi vi phạm hoặc mức phạt tính theo khoản thu có được từ hành vi vi phạm thấp hơn mức phạt tiền tối đa quy định tại khoản 5 Điều này thì áp dụng mức phạt tiền theo quy định tại khoản 5 Điều này.",
+  "Điều 52. Hiệu lực thi hành\n6. Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về dịch vụ trung gian thanh toán đã được sửa đổi, bổ sung một số điều tại Điều 2 của Thông tư số 20/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Thông tư số 36/2012/TT- NHNN ngày 28 tháng 12 năm 2012 quy định về trang bị, quản lý, vận hành và đảm bảo an toàn hoạt động của máy giao dịch tự động và Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 hướng dẫn về dịch vụ trung gian thanh toán; Điều 3 của Thông tư số 30/2016/TT-NHNN ngày 14 tháng 10 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán; Thông tư số 23/2019/TT-NHNN ngày 22 tháng 11 năm 2019 của Thống đốc Ngân hàng Nhà nước Việt Nam sửa đổi, bổ sung một số điều của Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về dịch vụ trung gian thanh toán hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành; trừ các quy định sau đây:\na) Điều 9a và khoản 4 Điều 11 đã được sửa đổi, bổ sung theo Thông tư số 23/2019/TT-NHNN có hiệu lực thi hành đến hết ngày 14 tháng 8 năm 2024;\nb) Khoản 1, khoản 2, khoản 3, khoản 4, điểm a, điểm b khoản 7 Điều 9 đã được sửa đổi, bổ sung theo Thông tư số 23/2019/TT-NHNN có hiệu lực thi hành đến hết ngày 30 tháng 9 năm 2024."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1439,
+  "completion_tokens": 133,
+  "total_tokens": 1572
+ },
+ "latency_ms": 9342
+}

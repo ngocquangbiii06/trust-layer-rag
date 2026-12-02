@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Công thức nấu phở bò gồm những nguyên liệu gì?",
+ "passages": [
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n1. Trước khi cung ứng dịch vụ cho khách hàng, tổ chức cung ứng dịch vụ trung gian thanh toán phải ban hành các quy trình nội bộ liên quan đến dịch vụ trung gian thanh toán, tối thiểu bao gồm các quy trình sau:\nd) Các nguyên tắc chung và quy định nội bộ về phòng, chống rửa tiền, tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt bao gồm:\n(i) Các nguyên tắc chung về phòng, chống rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt;\n(ii) Quy định nội bộ về phòng, chống rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt phù hợp với quy định của pháp luật về phòng, chống rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt;",
+  "Điều 41. Trách nhiệm phối hợp trong quy trình cấp Giấy phép\n3. Kể từ ngày nhận được văn bản đề nghị của Vụ Thanh toán:\na) Trong thời hạn 20 ngày làm việc, Cục Công nghệ thông tin có ý kiến bằng văn bản gửi Vụ Thanh toán đánh giá, thẩm định hồ sơ, điều kiện về mặt kỹ thuật của tổ chức đề nghị cấp Giấy phép: hồ sơ quy định tại điểm c, điểm d, điểm đ (hồ sơ về nhân sự của cán bộ kỹ thuật thực hiện Đề án cung ứng dịch vụ trung gian thanh toán), điểm h (đối với dịch vụ chuyển mạch tài chính, dịch vụ bù trừ điện tử), điểm i (đối với dịch vụ chuyển mạch tài chính quốc tế) khoản 2 Điều 24 Nghị định số 52/2024/NĐ-CP;\nb) Trong thời hạn 10 ngày làm việc, Cục Phòng, chống rửa tiền có ý kiến bằng văn bản gửi Vụ Thanh toán đánh giá, thẩm định việc tuân thủ quy định của pháp luật về phòng, chống rửa tiền đối với hồ sơ của tổ chức đề nghị cấp Giấy phép quy định tại điểm c khoản 2 Điều 24 Nghị định số 52/2024/NĐ-CP, bao gồm các nguyên tắc chung và quy định nội bộ về phòng, chống rửa tiền, tài trợ khủng bố và tài trợ phổ biến vũ khí hủy diệt hàng loạt;",
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n6. Tổ chức cung ứng dịch vụ ví điện tử hướng dẫn khách hàng sử dụng ví điện tử đảm bảo nguyên tắc:\n(iii) Dữ liệu sinh trắc học đã được thu thập và kiểm tra (đảm bảo sự khớp đúng giữa dữ liệu sinh trắc học của người đó với dữ liệu sinh trắc học trong bộ phận lưu trữ thông tin được mã hóa của thẻ căn cước công dân hoặc thẻ căn cước đã được xác thực chính xác là do cơ quan Công an cấp hoặc với dữ liệu sinh trắc học của người đó thông qua xác thực tài khoản định danh điện tử do Hệ thống định danh và xác thực điện tử tạo lập); hoặc\n(iv) Dữ liệu sinh trắc học của người đó được lưu trong Cơ sở dữ liệu quốc gia về dân cư trong trường hợp sử dụng thẻ căn cước công dân không có bộ phận lưu trữ thông tin được mã hóa;",
+  "Điều 3. Nguyên tắc bảo vệ dữ liệu cá nhân\n4. Thực hiện đồng bộ có hiệu quả các biện pháp, giải pháp về thể chế, kỹ thuật, con người phù hợp để bảo vệ dữ liệu cá nhân.",
+  "Điều 25. Sử dụng dịch vụ ví điện tử\n3. Khách hàng không được sử dụng ví điện tử để thực hiện các giao dịch cho các mục đích rửa tiền, tài trợ khủng bố, tài trợ phổ biến vũ khí hủy diệt hàng loạt, lừa đảo, gian lận và các hành vi vi phạm pháp luật khác."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1370,
+  "completion_tokens": 125,
+  "total_tokens": 1495
+ },
+ "latency_ms": 13316
+}

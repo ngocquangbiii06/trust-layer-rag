@@ -1,0 +1,22 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Lệ phí cấp Giấy phép dịch vụ trung gian thanh toán là bao nhiêu tiền?",
+ "passages": [
+  "Điều 4. Lệ phí cấp Giấy phép\n1. Tổ chức được cấp Giấy phép nộp lệ phí cấp Giấy phép theo quy định của pháp luật về phí và lệ phí.",
+  "Điều 4. Lệ phí cấp Giấy phép\n2. Tổ chức được cấp Giấy phép phải nộp lệ phí cấp Giấy phép tại Ngân hàng Nhà nước (Sở Giao dịch) trong thời hạn 15 ngày làm việc kể từ ngày được cấp Giấy phép.",
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n4. Trước khi cung ứng dịch vụ cho khách hàng, tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép phải công bố công khai, cập nhật khi có thay đổi trên trang thông tin điện tử chính thức của tổ chức đó các nội dung sau: các dịch vụ trung gian thanh toán đã được Ngân hàng Nhà nước cấp Giấy phép; hình thức cung ứng dịch vụ trung gian thanh toán của tổ chức; tên thương mại hoặc thương hiệu của các dịch vụ trung gian thanh toán của tổ chức.\nTrường hợp ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải thực hiện thủ tục sửa đổi, bổ sung Giấy phép theo quy định tại khoản 1 Điều 26 Nghị định số 52/2024/NĐ-CP; công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 03 tháng trước thời điểm ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán.",
+  "Điều 5. Sử dụng Giấy phép\n1. Tổ chức cung ứng dịch vụ trung gian thanh toán được cấp Giấy phép phải sử dụng đúng tên của dịch vụ trung gian thanh toán và hoạt động theo đúng nội dung quy định trong Giấy phép.",
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n5. Tổ chức cung ứng dịch vụ trung gian thanh toán phải đảm bảo việc hạch toán, theo dõi các khoản thu/chi liên quan đến hoạt động cung ứng dịch vụ trung gian thanh toán tách bạch với các hoạt động kinh doanh khác (nếu có) của tổ chức cung ứng dịch vụ trung gian thanh toán; đảm bảo việc hạch toán, theo dõi riêng, tách bạch từng dịch vụ trung gian thanh toán được Ngân hàng Nhà nước cấp Giấy phép."
+ ],
+ "reply": {
+  "answerable": false,
+  "claims": []
+ },
+ "usage": {
+  "prompt_tokens": 1017,
+  "completion_tokens": 205,
+  "total_tokens": 1222
+ },
+ "latency_ms": 960
+}

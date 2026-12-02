@@ -15,8 +15,8 @@ class StubSearcher:
 
 def client_with_stub(monkeypatch):
     stub_service = AnswerService(StubSearcher(), ExtractiveLLM())
-    monkeypatch.setattr(main, "service", lambda: stub_service)
-    monkeypatch.setattr(main, "retriever", lambda: StubSearcher())
+    monkeypatch.setattr(main, "service", lambda corpus="all": stub_service)
+    monkeypatch.setattr(main, "retriever", lambda corpus="all": StubSearcher())
     return TestClient(main.app)
 
 
@@ -45,3 +45,40 @@ def test_search_rejects_unknown_mode(monkeypatch):
 def test_home_page_is_served():
     response = TestClient(main.app).get("/")
     assert response.status_code == 200 and "Trợ lý chính sách" in response.text
+
+
+# --- WP4.2: the corpus choice ------------------------------------------------------------------------
+def test_ask_accepts_a_corpus_and_rejects_an_unknown_one(monkeypatch):
+    client = client_with_stub(monkeypatch)
+    ok = client.post("/ask", json={"question": "Nhập sai mã PIN mấy lần thì bị khóa?", "corpus": "vimay"})
+    assert ok.status_code == 200
+    bad = client.post("/ask", json={"question": "Nhập sai mã PIN mấy lần thì bị khóa?", "corpus": "xyz"})
+    assert bad.status_code == 422
+
+
+def test_the_legal_corpus_answers_with_an_address_a_source_date_and_no_model_download(monkeypatch, tmp_path):
+    from app.audit import AuditLog
+    from app.llm import ExtractiveLLM
+
+    main.retriever.cache_clear()
+    main.service.cache_clear()
+    monkeypatch.setattr(main, "default_llm", lambda prompt="vimay": ExtractiveLLM())  # never the network
+    monkeypatch.setattr(main, "AuditLog", lambda: AuditLog(tmp_path / "audit.jsonl"))
+    try:
+        response = TestClient(main.app).post("/ask", json={
+            "question": "Chậm nhất bao nhiêu giờ kể từ khi phát hiện vi phạm thì phải thông báo cho cơ quan chuyên trách?",
+            "corpus": "legal"})
+    finally:
+        main.retriever.cache_clear()
+        main.service.cache_clear()
+    body = response.json()
+    assert response.status_code == 200 and not body["abstained"]
+    citation = body["citations"][0]
+    assert citation["ref"].startswith("Điều 23 khoản 1") and citation["captured"] == "2026-10-04"
+    assert "72 giờ" in body["answer"]
+    assert set(body["timings_ms"]) == {"mask_ms", "search_ms", "rerank_ms", "model_ms", "verify_ms"}
+
+
+def test_the_home_page_has_the_corpus_choice_and_the_disclaimer():
+    text = TestClient(main.app).get("/").text
+    assert 'id="corpus"' in text and "không phải tư vấn pháp lý" in text and "Trợ lý chính sách" in text

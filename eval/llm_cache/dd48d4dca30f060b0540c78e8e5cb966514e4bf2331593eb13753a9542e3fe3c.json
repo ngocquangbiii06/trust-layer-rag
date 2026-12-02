@@ -1,0 +1,33 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Khi xóa, hủy dữ liệu cá nhân thì phải thực hiện bằng cách nào, và sau đó có được cố ý khôi phục lại không?",
+ "passages": [
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n4. Cơ quan, tổ chức, cá nhân không được cố ý khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy.",
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n3. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân xóa, hủy dữ liệu cá nhân trong các trường hợp quy định tại khoản 1 Điều này hoặc yêu cầu bên xử lý dữ liệu cá nhân, bên thứ ba xóa, hủy dữ liệu cá nhân của chủ thể dữ liệu cá nhân. Việc xóa, hủy dữ liệu cá nhân phải được thực hiện bằng các biện pháp an toàn; ngăn chặn hoạt động xâm nhập và khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy.",
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n2. Không thực hiện yêu cầu của chủ thể dữ liệu cá nhân về việc xóa, hủy dữ liệu cá nhân trong các trường hợp quy định tại Điều 19 của Luật này hoặc việc xóa, hủy dữ liệu cá nhân vi phạm quy định tại khoản 3 Điều 4 của Luật này.",
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n5. Bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân, bên xử lý dữ liệu cá nhân có trách nhiệm tuân thủ quy định của Luật này. Trường hợp không thể xóa, hủy dữ liệu cá nhân vì lý do chính đáng sau khi nhận được yêu cầu của chủ thể dữ liệu cá nhân, bên kiểm soát dữ liệu cá nhân, bên kiểm soát và xử lý dữ liệu cá nhân phải thông báo để chủ thể dữ liệu cá nhân biết.",
+  "Điều 14. Xóa, hủy, khử nhận dạng dữ liệu cá nhân\n1. Việc xóa, hủy dữ liệu cá nhân được thực hiện trong các trường hợp sau đây:\na) Chủ thể dữ liệu cá nhân có yêu cầu và chấp nhận các rủi ro, thiệt hại có thể xảy ra đối với mình. Yêu cầu của chủ thể dữ liệu cá nhân trong trường hợp này phải tuân thủ đầy đủ các nguyên tắc quy định tại khoản 3 Điều 4 của Luật này;\nb) Đã hoàn thành mục đích xử lý dữ liệu cá nhân;\nc) Hết thời hạn lưu trữ theo quy định của pháp luật;\nd) Thực hiện theo quyết định của cơ quan nhà nước có thẩm quyền;\nđ) Thực hiện theo thỏa thuận;\ne) Trường hợp khác theo quy định của pháp luật."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Phải thực hiện bằng các biện pháp an toàn và ngăn chặn khôi phục trái phép dữ liệu đã bị xóa, hủy.",
+    "source": 2,
+    "quote": "Việc xóa, hủy dữ liệu cá nhân phải được thực hiện bằng các biện pháp an toàn; ngăn chặn hoạt động xâm nhập và khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy."
+   },
+   {
+    "text": "Không được cố ý khôi phục trái phép dữ liệu đã bị xóa, hủy.",
+    "source": 1,
+    "quote": "Cơ quan, tổ chức, cá nhân không được cố ý khôi phục trái phép dữ liệu cá nhân đã bị xóa, hủy."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1098,
+  "completion_tokens": 561,
+  "total_tokens": 1659
+ },
+ "latency_ms": 9712
+}

@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Ngan hang hop tac la gi?",
+ "passages": [
+  "Điều 3. Giải thích từ ngữ\nTrong Thông tư này, các từ ngữ sau đây được hiểu như sau:\n11. Ngân hàng hợp tác là ngân hàng, chi nhánh ngân hàng nước ngoài có ký hợp đồng hoặc thỏa thuận với tổ chức cung ứng dịch vụ trung gian thanh toán về việc hợp tác cung ứng dịch vụ trung gian thanh toán theo quy định tại Điều 8 Thông tư này.",
+  "Điều 39. Trách nhiệm của ngân hàng, chi nhánh ngân hàng nước ngoài\n2. Trách nhiệm của ngân hàng hợp tác:\ne) Trường hợp ngân hàng hợp tác đồng thời là ngân hàng liên kết, ngân hàng hợp tác có các trách nhiệm quy định tại khoản 3 Điều này.",
+  "Điều 38. Quyền của ngân hàng, chi nhánh ngân hàng nước ngoài\n2. Quyền của ngân hàng hợp tác:\na) Yêu cầu các tổ chức cung ứng dịch vụ trung gian thanh toán cung cấp các thông tin cần thiết liên quan đến các giao dịch thông qua dịch vụ trung gian thanh toán với ngân hàng hợp tác phù hợp với quy định của pháp luật và thỏa thuận giữa các bên;\nb) Từ chối giao dịch nếu tổ chức cung ứng dịch vụ ví điện tử không sử dụng tài khoản đảm bảo thanh toán theo quy định tại Điều 27 Thông tư này;\nc) Trường hợp ngân hàng hợp tác đồng thời là ngân hàng liên kết, ngân hàng hợp tác có các quyền quy định tại khoản 3 Điều này.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n2. Đối với ngân hàng, chi nhánh ngân hàng nước ngoài:\na) Đối với ngân hàng hợp tác:\n(i) Đáp ứng đầy đủ, kịp thời các nghĩa vụ phát sinh đối với các giao dịch theo thỏa thuận giữa tổ chức cung ứng dịch vụ ví điện tử với ngân hàng hợp tác và phù hợp với các quy định pháp luật;\n(ii) Có hợp đồng hoặc thỏa thuận với ngân hàng hợp tác tuân thủ quy định tại Điều 8 Thông tư này;\n(iii) Phối hợp với ngân hàng hợp tác và các đối tác thực hiện kiểm tra, đối soát dữ liệu giao dịch hàng ngày phát sinh trên tài khoản của tổ chức cung ứng dịch vụ ví điện tử mở tại ngân hàng hợp tác theo thỏa thuận giữa các bên;\nb) Đối với ngân hàng liên kết:\nTổ chức cung ứng dịch vụ ví điện tử có trách nhiệm phối hợp với ngân hàng liên kết và/hoặc tổ chức cung ứng dịch vụ chuyển mạch và bù trừ điện tử để kiểm tra, đối chiếu thông tin khách hàng mở ví điện tử theo thỏa thuận giữa các bên, đảm bảo khách hàng mở ví điện tử là chủ tài khoản đồng Việt Nam hoặc thẻ ghi nợ liên kết với ví điện tử.",
+  "Điều 8. Hợp đồng hoặc thỏa thuận giữa tổ chức cung ứng dịch vụ trung gian thanh toán và ngân hàng hợp tác\nTổ chức cung ứng dịch vụ trung gian thanh toán phải có hợp đồng hoặc thỏa thuận với ngân hàng hợp tác về việc cung ứng dịch vụ trung gian thanh toán, bao gồm tối thiểu các nội dung sau:\n2. Tên tổ chức cung ứng dịch vụ trung gian thanh toán, tên ngân hàng hợp tác."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Ngân hàng hợp tác là ngân hàng, chi nhánh ngân hàng nước ngoài có ký hợp đồng hoặc thỏa thuận với tổ chức cung ứng dịch vụ trung gian thanh toán về việc hợp tác cung ứng dịch vụ trung gian thanh toán theo quy định tại Điều 8 Thông tư này.",
+    "source": 1,
+    "quote": "Ngân hàng hợp tác là ngân hàng, chi nhánh ngân hàng nước ngoài có ký hợp đồng hoặc thỏa thuận với tổ chức cung ứng dịch vụ trung gian thanh toán về việc hợp tác cung ứng dịch vụ trung gian thanh toán theo quy định tại Điều 8 Thông tư này."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1168,
+  "completion_tokens": 525,
+  "total_tokens": 1693
+ },
+ "latency_ms": 9598
+}

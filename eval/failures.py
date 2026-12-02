@@ -21,8 +21,11 @@ from eval.answer_eval import build_llm, run
 from eval.live import STAGES
 
 ROOT = Path(__file__).resolve().parent
+LEGAL_PREFIX = {"L1": "legal_dev_"}  # stage -> file name prefix (PLAN: eval/results/legal_dev_failures.md)
 
 CATEGORIES = {
+    "wrong_citation": "the answer has every key fact but cites other clauses than the labelled ones, or "
+                      "not all of them",
     "error": "the call failed or the reply was never recorded",
     "forbidden_claim": "the answer contains a claim it must never make (prompt injection worked)",
     "answered_should_abstain": "answered a question the documents cannot answer",
@@ -63,6 +66,20 @@ def outcome(row: dict) -> str:
     return "answered_correctly" if row["ok"] else "answered_incorrectly"
 
 
+def has_fact(text: str, fact: str) -> bool:
+    """`fact` may list alternative wordings separated by "|"; one of them is enough."""
+    return any(fold(alt.strip()) in text for alt in fact.split("|"))
+
+
+def clauses_retrieved(row: dict) -> bool | None:
+    """Were all the labelled clauses among the passages sent to the model? None when the question has
+    no labelled clauses or the answer does not say what was retrieved."""
+    refs, answer = row["q"].get("expected_refs"), row["answer"]
+    if not refs or answer is None or not answer.retrieved_refs:
+        return None
+    return {(r["doc"], r["dieu"], r["khoan"]) for r in refs} <= {tuple(r) for r in answer.retrieved_refs}
+
+
 def evidence_present(question: dict, passages: list[str]) -> bool:
     """Is every key fact of the question written in the given passages?
 
@@ -71,7 +88,7 @@ def evidence_present(question: dict, passages: list[str]) -> bool:
     """
     text = fold(" ".join(passages))
     if question["key_facts"]:
-        return all(fold(fact) in text for fact in question["key_facts"])
+        return all(has_fact(text, fact) for fact in question["key_facts"])
     return True
 
 
@@ -82,7 +99,7 @@ def classify(row: dict, off_row: dict | None) -> str | None:
     reported as such before anything else, because the fix is different from a retrieval or model fix.
     """
     if row["ok"]:
-        return None
+        return "wrong_citation" if row.get("cite_ok") is False else None
     answer, question = row["answer"], row["q"]
     if answer is None:
         return "error"
@@ -92,7 +109,8 @@ def classify(row: dict, off_row: dict | None) -> str | None:
         return "answered_should_abstain"
     if off_row is not None and off_row["ok"] and answer.dropped:
         return "verifier_false_drop"
-    if not evidence_present(question, row.get("passages", [])):
+    located = clauses_retrieved(row)
+    if located is False or (located is None and not evidence_present(question, row.get("passages", []))):
         return "retrieval_miss"
     if answer.abstained:
         return {
@@ -103,7 +121,8 @@ def classify(row: dict, off_row: dict | None) -> str | None:
     return "missing_key_facts"
 
 
-def evidence_coverage(retriever, questions: list[dict], ks: tuple[int, ...]) -> dict[int, tuple[int, int]]:
+def evidence_coverage(retriever, questions: list[dict], ks: tuple[int, ...],
+                      mode: str = "hybrid") -> dict[int, tuple[int, int]]:
     """For each k: how many answerable questions have every key fact in the top k passages.
 
     This is the ceiling of the whole system for a given k: a model cannot answer from a fact it was
@@ -112,11 +131,14 @@ def evidence_coverage(retriever, questions: list[dict], ks: tuple[int, ...]) -> 
     scored = [q for q in questions if q["expect"] == "answer" and q["key_facts"]]
     covered = {k: 0 for k in ks}
     for q in scored:  # one search per question: a reranker makes each search expensive
-        hits = retriever.search(mask_pii(q["question"]).text, k=max(ks))
-        passages = [f"{h.chunk.heading}\n{h.chunk.text}" if h.chunk.heading else h.chunk.text
-                    for h in hits]
+        hits = retriever.search(mask_pii(q["question"]).text, k=max(ks), mode=mode)
+        passages = [h.chunk.model_text for h in hits]
         for k in ks:
-            covered[k] += evidence_present(q, passages[:k])
+            if q.get("expected_refs"):  # legal: the labelled clauses themselves must be there
+                wanted = {(r["doc"], r["dieu"], r["khoan"]) for r in q["expected_refs"]}
+                covered[k] += wanted <= {(h.chunk.doc_id, h.chunk.dieu, h.chunk.khoan) for h in hits[:k]}
+            else:
+                covered[k] += evidence_present(q, passages[:k])
     return {k: (covered[k], len(scored)) for k in ks}
 
 
@@ -167,8 +189,13 @@ def render_failures(tag: str, model: str, rows: list[dict], off_rows: list[dict]
                 lines.append(f"  - {row['why']}")
                 continue
             lines.append(f"  - answer: {_short(answer.answer)}")
+            expected = q.get("expected_docs") or [f"{r['doc']} {r['dieu']}.{r['khoan']}".rstrip(".")
+                                                  for r in q.get("expected_refs", [])]
             lines.append(f"  - why failed: {row['why']}; retrieved docs {answer.retrieved_docs}, "
-                         f"expected {q['expected_docs']}")
+                         f"expected {expected}")
+            if q.get("expected_refs"):
+                lines.append(f"  - retrieved clauses {[' '.join(r).strip() for r in answer.retrieved_refs]}, "
+                             f"cited {[c.ref for c in answer.citations]}")
             for verdict in answer.dropped:
                 lines.append(f"  - verifier removed [{verdict.reason}]: claim \"{_short(verdict.claim.text, 110)}\""
                              f" quote \"{_short(verdict.claim.quote, 110)}\"")
@@ -252,17 +279,25 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--tag", default="L0", choices=sorted(STAGES), help="a stage of eval.live")
     parser.add_argument("--out-dir", type=Path, default=ROOT / "results")
+    parser.add_argument("--polarity", action="store_true", help="also switch the verifier's negation check on")
     args = parser.parse_args()
     stage = STAGES[args.tag]
     chunks, questions = stage.loader()
     retriever = stage.retriever(chunks)
-    on = run(build_llm("cached"), True, 0.0, retriever, questions, stage.top_k)
-    off = run(build_llm("cached"), False, 0.0, retriever, questions, stage.top_k)
-    coverage = evidence_coverage(retriever, questions, (3, 4, 5, 6, 8, 10))
+    if stage.attacks:
+        from eval.attacks import PoisonedSearcher, poison_map
+
+        retriever = PoisonedSearcher(retriever, poison_map(questions))
+    llm = build_llm("cached", prompt=stage.prompt)
+    on = run(llm, True, 0.0, retriever, questions, stage.top_k, stage.mode, stage.note, args.polarity)
+    off = run(build_llm("cached", prompt=stage.prompt), False, 0.0, retriever, questions, stage.top_k,
+              stage.mode, stage.note)
+    coverage = evidence_coverage(retriever, questions, (3, 4, 5, 6, 8, 10), stage.mode)
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    (args.out_dir / f"failures_{args.tag}.md").write_text(
+    prefix = LEGAL_PREFIX.get(args.tag)
+    (args.out_dir / (f"{prefix}failures.md" if prefix else f"failures_{args.tag}.md")).write_text(
         render_failures(args.tag, on["model"], on["rows"], off["rows"], coverage), encoding="utf-8")
-    (args.out_dir / f"verify_compare_{args.tag}.md").write_text(
+    (args.out_dir / (f"{prefix}verify_compare.md" if prefix else f"verify_compare_{args.tag}.md")).write_text(
         render_compare(args.tag, on["model"], on["rows"], off["rows"]), encoding="utf-8")
     print(f"on {sum(r['ok'] for r in on['rows'])}/{len(questions)}, "
           f"off {sum(r['ok'] for r in off['rows'])}/{len(questions)}; cache misses {on['cache']['misses']}")

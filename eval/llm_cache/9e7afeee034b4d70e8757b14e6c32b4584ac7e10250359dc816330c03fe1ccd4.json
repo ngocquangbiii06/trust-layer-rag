@@ -1,0 +1,28 @@
+{
+ "model": "openai-compat:openai/gpt-oss-20b",
+ "prompt_version": "legal-v1",
+ "question": "Công ty ví đổi tên thương hiệu của ví thì phải báo trước cho cơ quan quản lý bao lâu?",
+ "passages": [
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n9. Trường hợp thay đổi tên thương mại hoặc thương hiệu ví điện tử sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải gửi thông báo bằng văn bản cho Ngân hàng Nhà nước (qua Vụ Thanh toán) và công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 01 tháng trước thời điểm thay đổi tên thương mại hoặc thương hiệu ví điện tử.",
+  "Điều 9. Đảm bảo an toàn trong cung ứng dịch vụ trung gian thanh toán\n4. Trước khi cung ứng dịch vụ cho khách hàng, tổ chức đã được Ngân hàng Nhà nước cấp Giấy phép phải công bố công khai, cập nhật khi có thay đổi trên trang thông tin điện tử chính thức của tổ chức đó các nội dung sau: các dịch vụ trung gian thanh toán đã được Ngân hàng Nhà nước cấp Giấy phép; hình thức cung ứng dịch vụ trung gian thanh toán của tổ chức; tên thương mại hoặc thương hiệu của các dịch vụ trung gian thanh toán của tổ chức.\nTrường hợp ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán sau khi được Ngân hàng Nhà nước cấp Giấy phép, tổ chức cung ứng dịch vụ trung gian thanh toán phải thực hiện thủ tục sửa đổi, bổ sung Giấy phép theo quy định tại khoản 1 Điều 26 Nghị định số 52/2024/NĐ-CP; công bố công khai trên trang thông tin điện tử chính thức của tổ chức chậm nhất là 03 tháng trước thời điểm ngừng cung cấp một hoặc một số dịch vụ trung gian thanh toán.",
+  "Điều 37. Trách nhiệm của tổ chức cung ứng dịch vụ ví điện tử\n8. Tổ chức cung ứng dịch vụ ví điện tử chỉ sử dụng một tên thương mại hoặc thương hiệu ví điện tử khi đã được Ngân hàng Nhà nước cấp Giấy phép.",
+  "Điều 16. Công khai dữ liệu cá nhân\n3. Dữ liệu cá nhân công khai phải bảo đảm phản ánh đúng dữ liệu cá nhân từ nguồn dữ liệu gốc và tạo thuận lợi cho cơ quan, tổ chức, cá nhân trong việc tiếp cận, khai thác, sử dụng.",
+  "Điều 24. Bảo vệ dữ liệu cá nhân của trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự, người có khó khăn trong nhận thức, làm chủ hành vi\n2. Đối với trẻ em, người bị mất hoặc hạn chế năng lực hành vi dân sự hoặc người có khó khăn trong nhận thức, làm chủ hành vi thì người đại diện theo pháp luật thay mặt thực hiện các quyền của chủ thể dữ liệu cá nhân, trừ các trường hợp quy định tại khoản 1 Điều 19 của Luật này. Việc xử lý dữ liệu cá nhân của trẻ em nhằm công bố, tiết lộ thông tin về đời sống riêng tư, bí mật cá nhân của trẻ em từ đủ 07 tuổi trở lên thì phải có sự đồng ý của trẻ em và người đại diện theo pháp luật."
+ ],
+ "reply": {
+  "answerable": true,
+  "claims": [
+   {
+    "text": "Công ty ví phải báo trước 01 tháng trước thời điểm thay đổi tên thương mại hoặc thương hiệu ví điện tử.",
+    "source": 1,
+    "quote": "chậm nhất là 01 tháng trước thời điểm thay đổi tên thương mại hoặc thương hiệu ví điện tử."
+   }
+  ]
+ },
+ "usage": {
+  "prompt_tokens": 1140,
+  "completion_tokens": 365,
+  "total_tokens": 1505
+ },
+ "latency_ms": 2431
+}

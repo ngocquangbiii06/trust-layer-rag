@@ -8,6 +8,7 @@ Only questions with expect == "answer" are scored here. Metrics:
 
 import argparse
 import json
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -91,11 +92,66 @@ def render(model: str, chunk_count: int, results: dict[str, dict]) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--corpus", choices=["vimay", "legal"], default="vimay")
+    parser.add_argument("--split", default="dev", help="legal only: which question file (dev)")
+    parser.add_argument("--rerank", default=None, help="cross-encoder model; applies to hybrid only")
+    parser.add_argument("--pool", type=int, default=20, help="candidates passed to the reranker")
+    parser.add_argument("--pools", default="", help="comma list: hybrid once per pool size (rerank pool with --rerank, else candidates per list)")
+    parser.add_argument("--modes", default="bm25,dense,hybrid")
+    parser.add_argument("--tag", default="", help="legal only: added to the run names")
+    parser.add_argument("--chunking", default="clause",
+                        help="legal only: clause | clause_nocontext | article (WP2.2 ablation)")
+    parser.add_argument("--legal-max-chars", type=int, default=1000)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--out", default=None)
     args = parser.parse_args()
-    chunks = load_chunks()
-    retriever = Retriever(chunks, args.model)
+    chunks = load_chunks(args.corpus, legal_max_chars=args.legal_max_chars, legal_variant=args.chunking)
+    started = time.perf_counter()
+    retriever = Retriever(chunks, args.model, args.rerank, args.pool)
+    index_seconds = round(time.perf_counter() - started, 1)  # model load + embedding every chunk
+    if args.corpus == "legal":
+        from eval import legal_retrieval
+        from eval.legal_questions import load_legal_questions
+
+        questions = load_legal_questions(args.split)
+        modes = tuple(args.modes.split(","))
+        level = "article" if args.chunking == "article" else "clause"
+        pools = [int(x) for x in args.pools.split(",") if x]
+        if pools:
+            results, pool_of = {}, {}
+            for pool in pools:
+                if args.rerank:
+                    retriever.rerank_pool = pool
+                else:  # no reranker: the pool is the candidates taken from each list before fusion
+                    retriever.hybrid_pool = pool
+                label = f"hybrid pool={pool}"
+                # the pool is the number of candidates kept; ranks past it do not exist, so @10 is capped by it
+                results[label] = legal_retrieval.evaluate(retriever, questions, ("hybrid",), level,
+                                                          k=min(10, pool))["hybrid"]
+                pool_of[label] = pool
+        else:
+            results = legal_retrieval.evaluate(retriever, questions, modes, level)
+            pool_of = {mode: args.pool for mode in results}
+        report = legal_retrieval.render(args.model, len(chunks), questions, results, args.split)
+        slug = args.model.split("/")[-1]
+        stem = slug + (f"+{args.rerank.split('/')[-1]}" if args.rerank else "") + (
+            f"__{args.tag}" if args.tag else "") + (
+            f"__{args.chunking}" if args.chunking != "clause" else "")
+        for mode, rows in results.items():
+            config = {"corpus": "legal", "split": args.split, "model": args.model,
+                      "mode": mode.split()[0],
+                      "rerank": args.rerank if mode.startswith("hybrid") else None, "pool": pool_of[mode],
+                      "chunks": len(chunks), "index_seconds": index_seconds, "tag": args.tag, "chunking": args.chunking,
+                      "legal_max_chars": args.legal_max_chars, "level": level}
+            suffix = f"pool{pool_of[mode]}__hybrid" if pools else mode
+            record = legal_retrieval.run_record(f"legal_{args.split}__{stem}__{suffix}", config, questions, rows)
+            legal_retrieval.write_run(record)
+        stem += "__pools" if pools else ""
+        out = Path(args.out) if args.out else ROOT / "results" / f"legal_{args.split}_retrieval_{stem}.md"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(report, encoding="utf-8")
+        print(report)
+        return
     report = render(args.model, len(chunks), evaluate(retriever, load_questions()))
     slug = args.model.split("/")[-1]
     out = Path(args.out) if args.out else ROOT / "results" / f"retrieval_{slug}.md"
