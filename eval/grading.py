@@ -59,9 +59,14 @@ def reference_rows(rows: list[dict]) -> list[dict]:
 
 
 def write_reference(rows: list[dict], path: Path = REFERENCE) -> None:
+    """Create a new review input; never erase grading work from an existing file."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8",
-                    newline="\n")
+    text = "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n"
+    try:
+        with path.open("x", encoding="utf-8", newline="\n") as output:
+            output.write(text)
+    except FileExistsError:
+        raise SystemExit("Reference output exists; preserve its grades and choose a new --out.") from None
 
 
 def main() -> None:
@@ -79,7 +84,11 @@ def main() -> None:
     chunks, questions = stage.loader()
     result = run(build_llm("cached", prompt=stage.prompt), True, 0.0, stage.retriever(chunks), questions,
                  stage.top_k, stage.mode, stage.note)
+    if result["cache"]["misses"] or any(row["answer"] is None for row in result["rows"]):
+        raise SystemExit("Reference requires a complete replay; finish every recorded reply first.")
     entries = reference_rows(result["rows"])
+    if len(entries) < args.n:
+        raise SystemExit(f"Reference requires {args.n} answers; only {len(entries)} are available.")
     write_reference(stratified_sample(entries, args.n, args.seed), args.out)
     print(f"wrote {min(args.n, len(entries))} of {len(entries)} answered questions to {args.out}")
 

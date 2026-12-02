@@ -82,3 +82,31 @@ def test_the_legal_corpus_answers_with_an_address_a_source_date_and_no_model_dow
 def test_the_home_page_has_the_corpus_choice_and_the_disclaimer():
     text = TestClient(main.app).get("/").text
     assert 'id="corpus"' in text and "không phải tư vấn pháp lý" in text and "Trợ lý chính sách" in text
+
+
+def test_compose_gates_ambient_keys_and_smoke_aborts_on_live_health(monkeypatch):
+    from pathlib import Path
+
+    import scripts.docker_smoke as docker_smoke
+
+    compose_text = (Path(__file__).resolve().parent.parent / "compose.yaml").read_text(encoding="utf-8")
+    assert 'GROQ_API_KEY: "${COMPOSE_GROQ_API_KEY:-}"' in compose_text
+    assert 'LLM_API_KEY: "${COMPOSE_LLM_API_KEY:-}"' in compose_text
+    assert "${GROQ_API_KEY" not in compose_text and "${LLM_API_KEY" not in compose_text
+
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
+    monkeypatch.setenv("LLM_API_KEY", "ambient-" + "provider-token")
+    res = TestClient(main.app).get("/health")
+    assert res.status_code == 200 and res.json() == {"status": "ok"}
+    assert res.headers["x-llm-mode"] == "live"
+
+    asked = []
+    monkeypatch.setattr(
+        docker_smoke,
+        "fetch_response",
+        lambda url, payload=None, timeout=5: (
+            asked.append(url) or ('{"status": "ok"}', {"x-llm-mode": "live"})
+        ),
+    )
+    assert docker_smoke.main(["--base-url", "http://127.0.0.1:8010"]) == 1
+    assert asked == ["http://127.0.0.1:8010/health"]

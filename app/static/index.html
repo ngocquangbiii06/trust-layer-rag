@@ -3,84 +3,1772 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trợ lý chính sách Ví Mây</title>
+<title>Trợ lý chính sách: Kiểm chứng văn bản pháp luật &amp; FinTech</title>
 <style>
-  :root { --bg:#f7f7f4; --card:#fff; --ink:#18212b; --muted:#5b6672; --line:#d9dee3; --accent:#0b6e63; --warn:#9a5b00; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#12171c; --card:#1b222a; --ink:#e8edf2; --muted:#9aa6b2; --line:#2e3944; --accent:#46c2b3; --warn:#e0a458; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "Segoe UI", system-ui, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
-  h1 { font-size: 1.4rem; margin: 0 0 4px; }
-  .sub { color: var(--muted); margin: 0 0 16px; font-size: .92rem; }
-  form { display:flex; gap:8px; }
-  input { flex:1; padding:10px 12px; font:inherit; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
-  button { padding:10px 16px; font:inherit; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
-  button:disabled { opacity:.6; cursor:wait; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-top:16px; }
-  .abstain { border-left:4px solid var(--warn); }
-  .ok { border-left:4px solid var(--accent); }
-  .meta { color:var(--muted); font-size:.82rem; margin-top:8px; }
-  .cite { border-top:1px solid var(--line); margin-top:10px; padding-top:8px; font-size:.9rem; }
-  .cite b { color:var(--accent); }
-  .tag { display:inline-block; font-size:.78rem; padding:1px 8px; border-radius:99px; border:1px solid var(--line); margin-right:6px; color:var(--muted); }
-  .samples button { background:transparent; color:var(--accent); border:1px solid var(--line); margin:4px 6px 0 0; padding:4px 10px; font-size:.85rem; }
-  .note { color:var(--muted); font-size:.8rem; margin-top:24px; }
-  select { padding:10px 8px; font:inherit; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink); }
-  .disclaimer { color:var(--warn); font-size:.85rem; margin:8px 0 0; }
+  :root {
+    color-scheme: light dark;
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --surface-sub: #f0f3f7;
+    --ink: #101b28;
+    --ink-soft: #2e3d4f;
+    --muted: #4e5e70;
+    --line: #d6dde6;
+    --line-strong: #b8c4d2;
+    --accent: #0f4c5c;
+    --accent-hover: #0a3a47;
+    --accent-ink: #ffffff;
+    --accent-tint: #eaf3f5;
+
+    --ok: #0b563b;
+    --ok-border: #9bd3bc;
+    --ok-bg: #edf7f2;
+
+    --amend: #7c4106;
+    --amend-border: #e5c48c;
+    --amend-bg: #fdf6ea;
+
+    --abstain: #8f2d0e;
+    --abstain-border: #e7b5a1;
+    --abstain-bg: #fef2ec;
+
+    --pii: #204070;
+    --pii-border: #b3c9e8;
+    --pii-bg: #eef3fa;
+
+    --bar-mask: #2b5a9e;
+    --bar-search: #0f6b78;
+    --bar-rerank: #52734d;
+    --bar-model: #9c6615;
+    --bar-verify: #0b563b;
+
+    --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    --font-serif: Cambria, "Liberation Serif", Georgia, "Times New Roman", serif;
+    --font-mono: "Cascadia Mono", Consolas, "SFMono-Regular", ui-monospace, monospace;
+    --radius: 5px;
+    --radius-sm: 3px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e141b;
+      --surface: #151d27;
+      --surface-sub: #1b2532;
+      --ink: #e9eff6;
+      --ink-soft: #ced8e4;
+      --muted: #98a8ba;
+      --line: #273444;
+      --line-strong: #3a4c62;
+      --accent: #58c4ba;
+      --accent-hover: #72d2c9;
+      --accent-ink: #09171a;
+      --accent-tint: rgba(88, 196, 186, 0.12);
+
+      --ok: #6ce0ae;
+      --ok-border: rgba(108, 224, 174, 0.34);
+      --ok-bg: rgba(108, 224, 174, 0.09);
+
+      --amend: #f0be6b;
+      --amend-border: rgba(240, 190, 107, 0.36);
+      --amend-bg: rgba(240, 190, 107, 0.10);
+
+      --abstain: #f59b78;
+      --abstain-border: rgba(245, 155, 120, 0.36);
+      --abstain-bg: rgba(245, 155, 120, 0.10);
+
+      --pii: #8ec0fa;
+      --pii-border: rgba(142, 192, 250, 0.36);
+      --pii-bg: rgba(142, 192, 250, 0.10);
+
+      --bar-mask: #75aef5;
+      --bar-search: #58c4ba;
+      --bar-rerank: #86c77a;
+      --bar-model: #e5b25d;
+      --bar-verify: #6ce0ae;
+    }
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    border-top: 3px solid var(--accent);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .shell {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 20px 56px;
+  }
+
+  /* Masthead */
+  .masthead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .masthead-copy {
+    max-width: 58ch;
+  }
+
+  .masthead-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(1.55rem, 2.8vw, 1.95rem);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .masthead-lead {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 0.94rem;
+    line-height: 1.5;
+  }
+
+  .corpus-index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .doc-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--ink-soft);
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* Query Console */
+  .console {
+    margin-top: 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px;
+  }
+
+  .query-bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .query-select,
+  .query-input {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    min-height: 42px;
+  }
+
+  .query-select {
+    padding-right: 28px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .query-input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .query-input::placeholder {
+    color: var(--muted);
+  }
+
+  .query-select:focus-visible,
+  .query-input:focus-visible,
+  .btn-submit:focus-visible,
+  .scenario-btn:focus-visible,
+  .vimay-btn:focus-visible,
+  .cite-link:focus-visible,
+  .inline-cite:focus-visible,
+  .cite-item:focus-visible,
+  .dropped-summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .btn-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 18px;
+    min-height: 42px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-family: var(--font-sans);
+    font-size: 0.94rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .btn-submit:hover:not(:disabled) {
+    background: var(--accent-hover);
+  }
+
+  .btn-submit:disabled {
+    opacity: 0.65;
+    cursor: wait;
+  }
+
+  .disclaimer {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 11px;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--amend-bg);
+    border: 1px solid var(--amend-border);
+    color: var(--amend);
+    font-size: 0.84rem;
+    line-height: 1.45;
+  }
+
+  .disclaimer[hidden] {
+    display: none;
+  }
+
+  .disclaimer svg {
+    flex: 0 0 auto;
+    margin-top: 2px;
+  }
+
+  /* Showcase Scenarios */
+  .showcase {
+    margin-top: 18px;
+  }
+
+  .showcase-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px 14px;
+    margin-bottom: 8px;
+  }
+
+  .showcase-title {
+    margin: 0;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .showcase-hint {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .showcase-note {
+    margin: 8px 0 0;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: var(--muted);
+  }
+
+  .scenario-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .scenario-btn {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    width: 100%;
+    padding: 12px 14px 12px 16px;
+    border: 0;
+    background: var(--surface);
+    color: var(--ink);
+    text-align: left;
+    font-family: var(--font-sans);
+    cursor: pointer;
+  }
+
+  .scenario-btn::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--sc-color, var(--accent));
+    opacity: 0.55;
+  }
+
+  .scenario-btn:hover {
+    background: var(--surface-sub);
+  }
+
+  .scenario-btn:hover::before,
+  .scenario-btn.is-active::before {
+    opacity: 1;
+  }
+
+  .scenario-btn.is-active {
+    background: var(--accent-tint);
+  }
+
+  .scenario-btn[data-kind="ok"] { --sc-color: var(--ok); }
+  .scenario-btn[data-kind="amend"] { --sc-color: var(--amend); }
+  .scenario-btn[data-kind="pii"] { --sc-color: var(--pii); }
+  .scenario-btn[data-kind="abstain"] { --sc-color: var(--abstain); }
+
+  .scenario-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .sc-code {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-sub);
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .sc-role {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--sc-color, var(--accent));
+  }
+
+  .sc-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+
+  .sc-query {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Secondary Fictional Policy Strip */
+  .vimay-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 9px 12px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .vimay-strip[hidden] {
+    display: none;
+  }
+
+  .vimay-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-right: 2px;
+  }
+
+  .vimay-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .vimay-btn {
+    padding: 4px 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    color: var(--ink-soft);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    cursor: pointer;
+  }
+
+  .vimay-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-tint);
+  }
+
+  .vimay-btn.is-active {
+    border-color: var(--accent);
+    background: var(--accent-tint);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Output Dossier */
+  .output {
+    margin-top: 22px;
+  }
+
+  .idle-panel {
+    padding: 16px 18px;
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+
+  .idle-panel p {
+    margin: 0;
+  }
+
+  .pipeline-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+
+  .step-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .step-idx {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-sub);
+    border: 1px solid var(--line);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .loading-panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+
+  .loading-text {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .loading-sub {
+    margin-top: 4px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .loading-track {
+    margin-top: 12px;
+    height: 3px;
+    background: var(--surface-sub);
+    overflow: hidden;
+    border-radius: 2px;
+  }
+
+  .loading-bar {
+    width: 38%;
+    height: 100%;
+    background: var(--accent);
+    animation: slide-bar 1.15s ease-in-out infinite;
+  }
+
+  @keyframes slide-bar {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(300%); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .loading-bar {
+      animation: none;
+      width: 60%;
+    }
+  }
+
+  /* Result Dossier */
+  .dossier {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .dossier.is-ok {
+    border-top: 3px solid var(--ok);
+  }
+
+  .dossier.is-abstain {
+    border-top: 3px solid var(--abstain);
+  }
+
+  .dossier.is-error {
+    border-top: 3px solid var(--abstain);
+  }
+
+  .dossier-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 14px;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface-sub);
+  }
+
+  .status-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 9px;
+    border-radius: var(--radius-sm);
+    font-size: 0.82rem;
+    font-weight: 600;
+    border: 1px solid transparent;
+  }
+
+  .status-badge.ok {
+    background: var(--ok-bg);
+    border-color: var(--ok-border);
+    color: var(--ok);
+  }
+
+  .status-badge.abstain {
+    background: var(--abstain-bg);
+    border-color: var(--abstain-border);
+    color: var(--abstain);
+  }
+
+  .meta-badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .mono-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 7px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .offline-notice {
+    flex: 1 0 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 7px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--amend-bg);
+    border: 1px solid var(--amend-border);
+    color: var(--amend);
+    font-size: 0.81rem;
+    line-height: 1.45;
+  }
+
+  .offline-notice svg {
+    flex: 0 0 auto;
+    margin-top: 2px;
+  }
+
+  /* PII Shield Band */
+  .pii-band {
+    padding: 12px 16px;
+    background: var(--pii-bg);
+    border-bottom: 1px solid var(--pii-border);
+  }
+
+  .pii-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    color: var(--pii);
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .pii-type-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 7px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--pii-border);
+    background: var(--surface);
+    color: var(--pii);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .pii-masked-row {
+    margin-top: 7px;
+    font-size: 0.87rem;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  .pii-masked-label {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-right: 6px;
+  }
+
+  .pii-token {
+    display: inline-block;
+    padding: 0 5px;
+    border-radius: var(--radius-sm);
+    background: var(--pii);
+    color: #ffffff;
+    font-family: var(--font-mono);
+    font-size: 0.82em;
+    font-weight: 600;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .pii-token {
+      color: #0b1624;
+    }
+  }
+
+  /* Answer Body */
+  .answer-section {
+    padding: 18px 16px;
+  }
+
+  .answer-text {
+    margin: 0;
+    max-width: 72ch;
+    font-size: 1.02rem;
+    line-height: 1.68;
+    color: var(--ink);
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+  }
+
+  .inline-cite {
+    display: inline-block;
+    padding: 0 4px;
+    margin: 0 1px;
+    border-radius: var(--radius-sm);
+    background: var(--accent-tint);
+    border: 1px solid var(--line);
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.78em;
+    font-weight: 600;
+    text-decoration: none;
+    vertical-align: baseline;
+  }
+
+  .inline-cite:hover {
+    border-color: var(--accent);
+  }
+
+  .abstain-detail {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--abstain-bg);
+    border: 1px solid var(--abstain-border);
+    color: var(--abstain);
+    font-size: 0.85rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .reason-code {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--abstain-border);
+    color: var(--abstain);
+  }
+
+  /* Dropped Claims Audit */
+  .dropped-panel {
+    margin: 0 16px 16px;
+    border: 1px solid var(--abstain-border);
+    border-radius: var(--radius-sm);
+    background: var(--abstain-bg);
+  }
+
+  .dropped-summary {
+    cursor: pointer;
+    padding: 9px 12px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--abstain);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .dropped-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .dropped-summary::after {
+    content: "+";
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .dropped-panel[open] .dropped-summary::after {
+    content: "-";
+  }
+
+  .dropped-list {
+    margin: 0;
+    padding: 0 12px 12px;
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+
+  .dropped-item {
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    font-size: 0.84rem;
+  }
+
+  .dropped-claim {
+    color: var(--ink);
+    line-height: 1.45;
+  }
+
+  .dropped-why {
+    margin-top: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.79rem;
+    color: var(--muted);
+  }
+
+  /* Citations Ledger */
+  .citations-section {
+    border-top: 1px solid var(--line);
+    padding: 16px;
+  }
+
+  .section-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .section-heading {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .cite-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 12px;
+  }
+
+  .cite-item {
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--bg);
+    padding: 12px 14px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+  }
+
+  .cite-item.is-flash {
+    border-color: var(--accent);
+    background: var(--accent-tint);
+  }
+
+  .cite-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px 12px;
+  }
+
+  .cite-title-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    min-width: 0;
+  }
+
+  .cite-num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cite-addr {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    color: var(--accent);
+  }
+
+  .cite-doc {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.35;
+  }
+
+  .cite-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .cite-captured {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cite-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    padding: 2px 7px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  .cite-link:hover {
+    border-color: var(--accent);
+    background: var(--accent-tint);
+  }
+
+  .cite-quote {
+    margin: 10px 0 0;
+    padding: 8px 12px;
+    border-left: 3px solid var(--line-strong);
+    background: var(--surface);
+    font-family: var(--font-serif);
+    font-size: 0.96rem;
+    line-height: 1.66;
+    color: var(--ink-soft);
+    max-width: 74ch;
+    overflow-wrap: break-word;
+  }
+
+  /* Amendment History Callout */
+  .amend-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    background: var(--amend-bg);
+    border: 1px solid var(--amend-border);
+    border-left: 3px solid var(--amend);
+  }
+
+  .amend-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--amend);
+  }
+
+  .amend-count {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--amend-border);
+    color: var(--amend);
+  }
+
+  .amend-list {
+    margin: 7px 0 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 6px;
+  }
+
+  .amend-item {
+    font-size: 0.84rem;
+    line-height: 1.5;
+    color: var(--ink);
+    padding-left: 10px;
+    border-left: 2px solid var(--amend-border);
+  }
+
+  .law-code {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 1px 5px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--amend-border);
+    color: var(--amend);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .amend-date {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Pipeline Telemetry Strip */
+  .telemetry {
+    border-top: 1px solid var(--line);
+    padding: 12px 16px;
+    background: var(--surface-sub);
+  }
+
+  .timing-bar {
+    display: flex;
+    height: 4px;
+    width: 100%;
+    border-radius: 2px;
+    overflow: hidden;
+    background: var(--line);
+    margin-bottom: 10px;
+    gap: 1px;
+  }
+
+  .timing-seg {
+    height: 100%;
+    min-width: 2px;
+  }
+
+  .timing-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .timing-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 5px 8px;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+
+  .timing-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.74rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .timing-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    flex: 0 0 auto;
+  }
+
+  .timing-val {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Footer */
+  .site-footer {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 700px) {
+    .shell {
+      padding: 20px 14px 40px;
+    }
+
+    .query-bar {
+      grid-template-columns: 1fr;
+    }
+
+    .scenario-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .timing-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 420px) {
+    .timing-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
 </style>
 </head>
 <body>
-<main>
-  <h1>Trợ lý chính sách Ví Mây</h1>
-  <p class="sub">Trả lời từ tài liệu, có trích dẫn tới đúng Điều/Khoản. Không đủ căn cứ thì từ chối. Tài liệu chính sách Ví Mây và công ty đều là giả lập.</p>
-  <p class="disclaimer" id="disclaimer" hidden>Công cụ tra cứu chữ trong văn bản, không phải tư vấn pháp lý. Văn bản là bản chụp tại ngày ghi ở từng trích dẫn.</p>
-  <form id="form">
-    <select id="corpus" aria-label="Nguồn tài liệu">
-      <option value="all">Tất cả tài liệu</option>
-      <option value="legal">Văn bản pháp luật</option>
-      <option value="vimay">Chính sách Ví Mây (giả lập)</option>
-    </select>
-    <input id="q" placeholder="Ví dụ: Nhập sai mã PIN mấy lần thì bị khóa?" autocomplete="off" required minlength="3">
-    <button id="go">Hỏi</button>
-  </form>
-  <div class="samples" id="samples"></div>
-  <div id="out"></div>
-  <p class="note">Số điện thoại, CCCD, email và số tài khoản trong câu hỏi được che trước khi xử lý và không được ghi vào nhật ký.</p>
-</main>
+<div class="shell">
+  <header class="masthead">
+    <div class="masthead-copy">
+      <h1 class="masthead-title">Trợ lý chính sách</h1>
+      <p class="masthead-lead">Tra cứu văn bản pháp luật và chính sách với kiểm chứng nguyên văn theo Điều/Khoản, che dữ liệu cá nhân trước khi tìm kiếm và từ chối khi thiếu căn cứ.</p>
+    </div>
+    <div class="corpus-index" aria-label="Phạm vi văn bản nạp sẵn">
+      <span class="doc-chip">91/2025/QH15</span>
+      <span class="doc-chip">76/VBHN-NHNN</span>
+      <span class="doc-chip">Ví Mây (giả lập)</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="console" aria-label="Khung tra cứu văn bản">
+      <form id="form" class="query-bar">
+        <label class="sr-only" for="corpus">Nguồn tài liệu</label>
+        <select id="corpus" class="query-select" aria-label="Nguồn tài liệu">
+          <option value="all">Tất cả tài liệu</option>
+          <option value="legal" selected>Văn bản pháp luật</option>
+          <option value="vimay">Chính sách Ví Mây (giả lập)</option>
+        </select>
+        <label class="sr-only" for="q">Câu hỏi tra cứu</label>
+        <input id="q" class="query-input" type="text" placeholder="Nhập câu hỏi tra cứu điều khoản hoặc chính sách..." autocomplete="off" required minlength="3" maxlength="1000">
+        <button id="go" type="submit" class="btn-submit">Tra cứu</button>
+      </form>
+      <div class="disclaimer" id="disclaimer" role="note">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <circle cx="8" cy="8" r="6.75" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M8 4.8v3.9M8 11.2v.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span>Công cụ tra cứu chữ trong văn bản, không phải tư vấn pháp lý. Nội dung đối chiếu theo bản chụp văn bản tại ngày ghi ở từng trích dẫn.</span>
+      </div>
+    </section>
+
+    <section class="showcase" aria-label="Kịch bản kiểm chứng mẫu">
+      <div class="showcase-head">
+        <h2 class="showcase-title">Kịch bản kiểm chứng pháp luật</h2>
+        <p class="showcase-hint">Chọn một tình huống để tự động chuyển sang Văn bản pháp luật và chạy ngay</p>
+      </div>
+      <div class="scenario-grid" id="legal-samples"></div>
+      <p class="showcase-note">Lưu ý kiểm chứng: ở chế độ ngoại tuyến trích xuất, nhận định sao chép nguyên văn từ nguồn (0 nhận định bị loại); phần loại bỏ nhận định xuất hiện khi kiểm chứng câu trả lời do LLM trực tiếp hoặc bộ đệm sinh ra.</p>
+
+      <div class="vimay-strip" id="vimay-strip" hidden>
+        <span class="vimay-label">Chính sách Ví Mây (giả lập):</span>
+        <div class="vimay-buttons" id="vimay-samples"></div>
+      </div>
+    </section>
+
+    <section id="out" class="output" aria-live="polite" aria-busy="false">
+      <div class="idle-panel">
+        <p>Chọn một kịch bản kiểm chứng ở trên hoặc nhập câu hỏi để xem kết quả đối chiếu trích dẫn và nhật ký kiểm chứng.</p>
+        <div class="pipeline-steps" aria-label="Quy trình kiểm chứng">
+          <span class="step-pill"><span class="step-idx">1</span>Che PII trước truy xuất</span>
+          <span class="step-pill"><span class="step-idx">2</span>Truy xuất Điều/Khoản</span>
+          <span class="step-pill"><span class="step-idx">3</span>Đối chiếu nguyên văn &amp; con số</span>
+          <span class="step-pill"><span class="step-idx">4</span>Trích dẫn hoặc từ chối</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Số điện thoại, CCCD, email và số tài khoản trong câu hỏi được che trước khi xử lý và không ghi nguyên bản vào nhật ký. Tài liệu chính sách Ví Mây và tên công ty đều là giả lập.
+  </footer>
+</div>
+
 <script>
-const out = document.getElementById("out"), q = document.getElementById("q"), go = document.getElementById("go");
-const legalSamples = ["Chậm nhất bao nhiêu giờ kể từ khi phát hiện vi phạm thì phải thông báo?", "Quy định về hạn mức giao dịch qua ví điện tử cá nhân trong một tháng do văn bản nào sửa?", "Dữ liệu cá nhân nhạy cảm là gì?"];
-const samples = ["Nhập sai mã PIN mấy lần thì bị khóa?", "Rút tiền về ngân hàng mất phí bao nhiêu?", "Số hotline của Ví Mây là gì?", "Thời tiết Hà Nội hôm nay thế nào?"];
-const box = document.getElementById("samples"), corpus = document.getElementById("corpus"), disclaimer = document.getElementById("disclaimer");
-function drawSamples() {
-  const list = corpus.value === "vimay" ? samples : corpus.value === "legal" ? legalSamples : [legalSamples[0], samples[0]];
-  disclaimer.hidden = corpus.value === "vimay";
-  box.innerHTML = "";
-  list.forEach(s => { const b = document.createElement("button"); b.type = "button"; b.textContent = s; b.onclick = () => { q.value = s; ask(); }; box.appendChild(b); });
-}
-corpus.addEventListener("change", drawSamples);
-drawSamples();
-const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-async function ask() {
-  go.disabled = true; out.innerHTML = '<div class="card">Đang tìm trong tài liệu…</div>';
-  try {
-    const r = await fetch("/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q.value, corpus: corpus.value }) });
-    const d = await r.json();
-    if (!r.ok) { out.innerHTML = `<div class="card abstain">Lỗi: ${esc(d.detail || r.status)}</div>`; return; }
-    const cites = d.citations.map(c => {
-      const amended = c.amendments.length ? `<br><span class="tag">${c.amendments.map(esc).join("; ")}</span>` : "";
-      const label = c.ref && c.ref !== c.heading ? c.ref : `${c.doc_title} · ${c.heading}`;
-      const where = c.source_url ? ` · <a href="${esc(c.source_url)}" rel="noopener noreferrer">nguồn</a>` : "";
-      const captured = c.captured ? ` · văn bản chụp ngày ${esc(c.captured)}` : "";
-      return `<div class="cite"><b>[${c.id}]</b> ${esc(label)}${where}${captured}<br><em>“${esc(c.quote)}”</em>${amended}</div>`;
+(() => {
+  const form = document.getElementById("form");
+  const corpus = document.getElementById("corpus");
+  const q = document.getElementById("q");
+  const go = document.getElementById("go");
+  const disclaimer = document.getElementById("disclaimer");
+  const legalBox = document.getElementById("legal-samples");
+  const vimayStrip = document.getElementById("vimay-strip");
+  const vimayBox = document.getElementById("vimay-samples");
+  const out = document.getElementById("out");
+
+  const LEGAL_SCENARIOS = [
+    {
+      id: "legal-72h",
+      kind: "ok",
+      code: "91/2025/QH15",
+      role: "Trích dẫn điều khoản",
+      title: "Thông báo vi phạm dữ liệu trong 72 giờ",
+      question: "Chậm nhất bao nhiêu giờ kể từ khi phát hiện hành vi vi phạm pháp luật bảo vệ dữ liệu cá nhân thì phải thông báo?"
+    },
+    {
+      id: "legal-amend",
+      kind: "amend",
+      code: "76/VBHN-NHNN",
+      role: "Lịch sử sửa đổi @@",
+      title: "Hạn mức giao dịch ví điện tử cá nhân",
+      question: "Tổng hạn mức giao dịch qua các ví điện tử cá nhân của 01 khách hàng tại 01 tổ chức cung ứng dịch vụ ví điện tử là bao nhiêu?"
+    },
+    {
+      id: "legal-pii",
+      kind: "pii",
+      code: "91/2025/QH15",
+      role: "Che [CCCD] & [SDT]",
+      title: "Dữ liệu cá nhân nhạy cảm kèm PII (số giả lập)",
+      question: "Tôi có CCCD 079123456789 và SĐT 0912345678, dữ liệu cá nhân nhạy cảm gắn liền với quyền riêng tư gồm những dữ liệu nào?"
+    },
+    {
+      id: "legal-abstain",
+      kind: "abstain",
+      code: "Kiểm chứng",
+      role: "Từ chối thiếu căn cứ",
+      title: "Câu hỏi ngoài phạm vi văn bản",
+      question: "Thời tiết TP.HCM hôm nay bao nhiêu độ và nên đầu tư mã cổ phiếu nào?"
+    }
+  ];
+
+  const VIMAY_SAMPLES = [
+    "Nhập sai mã PIN mấy lần thì bị khóa?",
+    "Rút tiền về ngân hàng mất phí bao nhiêu?",
+    "Số hotline của Ví Mây là gì?"
+  ];
+
+  const ABSTAIN_REASONS = {
+    model_found_no_answer: "Tài liệu truy xuất không chứa thông tin trả lời câu hỏi này.",
+    no_claim_survived_verification: "Các nhận định tạo ra không vượt qua bước đối chiếu nguyên văn trích dẫn.",
+    no_passages: "Không tìm thấy đoạn văn bản phù hợp trong nguồn tài liệu đã chọn."
+  };
+
+  const DROP_REASONS = {
+    bad_source: "Chỉ mục đoạn trích dẫn không hợp lệ",
+    quote_not_in_source: "Trích dẫn không khớp nguyên văn đoạn nguồn",
+    number_not_in_quote: "Con số trong nhận định không xuất hiện trong trích dẫn",
+    claim_not_supported_by_quote: "Nhận định thiếu căn cứ từ khóa từ trích dẫn",
+    polarity_mismatch: "Mâu thuẫn phủ định hoặc khẳng định so với trích dẫn"
+  };
+
+  const CORPUS_LABELS = {
+    legal: "Pháp luật",
+    vimay: "Ví Mây",
+    mixed: "Hỗn hợp",
+    all: "Tất cả tài liệu"
+  };
+
+  const TIMING_STAGES = [
+    { key: "mask_ms", label: "Che PII", color: "var(--bar-mask)" },
+    { key: "search_ms", label: "Tìm kiếm", color: "var(--bar-search)" },
+    { key: "rerank_ms", label: "Xếp hạng lại", color: "var(--bar-rerank)" },
+    { key: "model_ms", label: "Mô hình", color: "var(--bar-model)" },
+    { key: "verify_ms", label: "Kiểm chứng", color: "var(--bar-verify)" }
+  ];
+
+  let activeSampleId = "";
+  let activeController = null;
+  let reqSeq = 0;
+
+  const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[c]));
+
+  function safeHttpUrl(raw) {
+    if (typeof raw !== "string") return "";
+    const trimmed = raw.trim();
+    return /^https?:\/\//i.test(trimmed) ? trimmed : "";
+  }
+
+  function highlightPiiTokens(maskedText) {
+    return esc(maskedText).replace(/\[(SDT|CCCD|EMAIL|SO_TAI_KHOAN)\]/g, '<mark class="pii-token">[$1]</mark>');
+  }
+
+  function formatAnswerWithCites(answerText, citations) {
+    const validIds = new Set((citations || []).map((c, idx) => Number.isFinite(Number(c.id)) ? Number(c.id) : idx + 1));
+    return esc(answerText).replace(/\[(\d+)\]/g, (match, num) => {
+      const id = Number(num);
+      if (!validIds.has(id)) return match;
+      return `<a class="inline-cite" href="#cite-${id}" data-cite="${id}">[${id}]</a>`;
+    });
+  }
+
+  function formatAmendmentText(raw) {
+    return esc(raw)
+      .replace(/\b(\d+\/(?:\d{4}\/[A-ZĐ0-9-]+|[A-ZĐ]{2,}[A-ZĐ0-9-]*))\b/g, '<code class="law-code">$1</code>')
+      .replace(/\b(\d{2}\/\d{2}\/\d{4})\b/g, '<span class="amend-date">$1</span>');
+  }
+
+  function formatErrorDetail(detail, status) {
+    if (typeof detail === "string" && detail.trim()) return detail;
+    if (Array.isArray(detail) && detail.length) {
+      return detail.map(item => {
+        if (typeof item === "string") return item;
+        const loc = Array.isArray(item.loc) ? item.loc.join(".") : "";
+        return loc ? `${loc}: ${item.msg || "không hợp lệ"}` : (item.msg || "Yêu cầu không hợp lệ");
+      }).join("; ");
+    }
+    return `Máy chủ trả về mã lỗi HTTP ${status}.`;
+  }
+
+  function setActiveSample(id) {
+    activeSampleId = id;
+    document.querySelectorAll("[data-sample-id]").forEach(btn => {
+      const matched = btn.getAttribute("data-sample-id") === id;
+      btn.classList.toggle("is-active", matched);
+      if (matched) {
+        btn.setAttribute("aria-current", "true");
+      } else {
+        btn.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  function syncCorpusUI() {
+    disclaimer.hidden = corpus.value === "vimay";
+    vimayStrip.hidden = corpus.value === "legal";
+  }
+
+  function renderSamples() {
+    legalBox.innerHTML = "";
+    LEGAL_SCENARIOS.forEach(item => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "scenario-btn";
+      btn.setAttribute("data-kind", item.kind);
+      btn.setAttribute("data-sample-id", item.id);
+      btn.innerHTML = `
+        <span class="scenario-top">
+          <span class="sc-code">${esc(item.code)}</span>
+          <span class="sc-role">${esc(item.role)}</span>
+        </span>
+        <span class="sc-label">${esc(item.title)}</span>
+        <span class="sc-query">“${esc(item.question)}”</span>
+      `;
+      btn.addEventListener("click", () => {
+        corpus.value = "legal";
+        syncCorpusUI();
+        q.value = item.question;
+        setActiveSample(item.id);
+        ask();
+      });
+      legalBox.appendChild(btn);
+    });
+
+    vimayBox.innerHTML = "";
+    VIMAY_SAMPLES.forEach((text, idx) => {
+      const id = `vimay-${idx}`;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "vimay-btn";
+      btn.setAttribute("data-sample-id", id);
+      btn.textContent = text;
+      btn.addEventListener("click", () => {
+        corpus.value = "vimay";
+        syncCorpusUI();
+        q.value = text;
+        setActiveSample(id);
+        ask();
+      });
+      vimayBox.appendChild(btn);
+    });
+  }
+
+  function renderPiiBand(d) {
+    const types = Array.isArray(d.pii_types) ? d.pii_types : [];
+    if (!types.length) return "";
+    const tags = types.map(t => `<span class="pii-type-tag">${esc(t)}</span>`).join("");
+    return `
+      <div class="pii-band" role="status">
+        <div class="pii-head">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 1.5L2.5 3.8v4c0 3.3 2.3 5.8 5.5 6.7 3.2-.9 5.5-3.4 5.5-6.7v-4L8 1.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M5.6 8.1l1.6 1.6 3.2-3.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Đã che dữ liệu cá nhân trước khi tìm kiếm và gọi mô hình</span>
+          ${tags}
+        </div>
+        <div class="pii-masked-row">
+          <span class="pii-masked-label">Câu hỏi sau khi che:</span>
+          <span>${highlightPiiTokens(d.question_masked || "")}</span>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderDroppedPanel(dropped) {
+    if (!Array.isArray(dropped) || !dropped.length) return "";
+    const items = dropped.map(v => {
+      const code = String(v.reason || "unverified");
+      const explain = DROP_REASONS[code] || "Không đạt điều kiện kiểm chứng trích dẫn";
+      return `
+        <li class="dropped-item">
+          <div class="dropped-claim">${esc(v.text || "")}</div>
+          <div class="dropped-why">
+            <span>${esc(explain)}</span>
+            <span class="reason-code">${esc(code)}</span>
+          </div>
+        </li>
+      `;
     }).join("");
-    const pii = d.pii_types.length ? `<span class="tag">đã che: ${d.pii_types.map(esc).join(", ")}</span>` : "";
-    const dropped = d.dropped.length ? `<span class="tag">${d.dropped.length} nhận định bị loại</span>` : "";
-    out.innerHTML = `<div class="card ${d.abstained ? "abstain" : "ok"}"><div>${esc(d.answer)}</div>${cites}<div class="meta">${pii}${dropped}<span class="tag">${esc(d.model)}</span><span class="tag">${d.latency_ms} ms</span></div></div>`;
-  } catch (e) { out.innerHTML = `<div class="card abstain">Không kết nối được dịch vụ.</div>`; }
-  finally { go.disabled = false; }
-}
-document.getElementById("form").addEventListener("submit", e => { e.preventDefault(); ask(); });
+    return `
+      <details class="dropped-panel">
+        <summary class="dropped-summary">Bộ kiểm chứng đã loại ${dropped.length} nhận định chưa đủ căn cứ</summary>
+        <ul class="dropped-list">${items}</ul>
+      </details>
+    `;
+  }
+
+  function renderCitationTitle(c) {
+    const ref = String(c.ref || "").trim();
+    const heading = String(c.heading || "").trim();
+    const docTitle = String(c.doc_title || "").trim();
+
+    if (ref && c.dieu && ref.includes(", ")) {
+      const splitIdx = ref.lastIndexOf(", ");
+      const addr = ref.slice(0, splitIdx);
+      const docPart = ref.slice(splitIdx + 2);
+      return `<span class="cite-addr">${esc(addr)}</span><span class="cite-doc">${esc(docPart)}</span>`;
+    }
+    if (ref && ref !== heading) {
+      return `<span class="cite-doc">${esc(ref)}</span>`;
+    }
+    if (docTitle && heading && docTitle !== heading) {
+      return `<span class="cite-addr">${esc(docTitle)}</span><span class="cite-doc">${esc(heading)}</span>`;
+    }
+    return `<span class="cite-doc">${esc(ref || docTitle || heading || c.doc_id || "Tài liệu")}</span>`;
+  }
+
+  function renderCitations(citations) {
+    if (!Array.isArray(citations) || !citations.length) return "";
+    const rows = citations.map((c, idx) => {
+      const citeId = Number.isFinite(Number(c.id)) ? Number(c.id) : idx + 1;
+      const safeUrl = safeHttpUrl(c.source_url);
+      const linkHtml = safeUrl
+        ? `<a class="cite-link" href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer">Nguồn văn bản<svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 2.5h5v5M9.5 2.5L4 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>`
+        : "";
+      const capturedHtml = c.captured
+        ? `<span class="cite-captured">Bản lưu ngày ${esc(c.captured)}</span>`
+        : "";
+      const amendments = Array.isArray(c.amendments) ? c.amendments : [];
+      const amendHtml = amendments.length
+        ? `
+          <div class="amend-box">
+            <div class="amend-head">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 3.5h10M3 7.5h7M3 11.5h5M11.2 10.2l2.1 2.1M12.8 8.6a1.1 1.1 0 0 1 1.6 1.6l-3.4 3.4-2.1.5.5-2.1 3.4-3.4Z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Lịch sử sửa đổi</span>
+              <span class="amend-count">${amendments.length} chú thích</span>
+            </div>
+            <ul class="amend-list">
+              ${amendments.map(a => `<li class="amend-item">${formatAmendmentText(a)}</li>`).join("")}
+            </ul>
+          </div>
+        `
+        : "";
+      return `
+        <li class="cite-item" id="cite-${citeId}" tabindex="-1">
+          <div class="cite-head">
+            <div class="cite-title-wrap">
+              <span class="cite-num">[${esc(citeId)}]</span>
+              ${renderCitationTitle(c)}
+            </div>
+            <div class="cite-meta">
+              ${capturedHtml}
+              ${linkHtml}
+            </div>
+          </div>
+          <blockquote class="cite-quote">“${esc(c.quote || "")}”</blockquote>
+          ${amendHtml}
+        </li>
+      `;
+    }).join("");
+
+    return `
+      <div class="citations-section">
+        <div class="section-bar">
+          <h3 class="section-heading">Căn cứ trích dẫn</h3>
+          <span class="mono-badge">${citations.length} trích dẫn được kiểm chứng</span>
+        </div>
+        <ol class="cite-list">${rows}</ol>
+      </div>
+    `;
+  }
+
+  function renderTelemetry(d) {
+    const timings = (d.timings_ms && typeof d.timings_ms === "object") ? d.timings_ms : null;
+    const totalMs = Number.isFinite(Number(d.latency_ms)) ? Number(d.latency_ms) : 0;
+    if (!timings) {
+      return `
+        <div class="telemetry">
+          <div class="meta-badges">
+            <span class="mono-badge">${esc(d.model || "n/a")}</span>
+            <span class="mono-badge">${totalMs} ms</span>
+          </div>
+        </div>
+      `;
+    }
+    const isExtractive = d.model === "extractive-baseline";
+    const stageValues = TIMING_STAGES.map(st => ({
+      ...st,
+      label: isExtractive && st.key === "model_ms" ? "Trích xuất" : st.label,
+      ms: Math.max(0, Number(timings[st.key] || 0))
+    }));
+    const sumStages = stageValues.reduce((acc, s) => acc + s.ms, 0);
+    const denom = Math.max(sumStages, totalMs, 1);
+
+    const barSegs = stageValues
+      .filter(s => s.ms > 0)
+      .map(s => `<span class="timing-seg" style="width:${Math.max(2, (s.ms / denom) * 100).toFixed(1)}%;background:${s.color}" title="${esc(s.label)}: ${s.ms} ms"></span>`)
+      .join("");
+
+    const cells = stageValues.map(s => `
+      <div class="timing-cell">
+        <span class="timing-label"><span class="timing-dot" style="background:${s.color}"></span>${esc(s.label)}</span>
+        <span class="timing-val">${s.ms} ms</span>
+      </div>
+    `).join("");
+
+    return `
+      <div class="telemetry" aria-label="Thời gian xử lý từng bước">
+        ${barSegs ? `<div class="timing-bar" aria-hidden="true">${barSegs}</div>` : ""}
+        <div class="timing-grid">
+          ${cells}
+          <div class="timing-cell">
+            <span class="timing-label">Tổng thời gian</span>
+            <span class="timing-val">${totalMs} ms</span>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderResult(d) {
+    const abstained = Boolean(d.abstained);
+    const citations = Array.isArray(d.citations) ? d.citations : [];
+    const dropped = Array.isArray(d.dropped) ? d.dropped : [];
+    const corpusTag = d.corpus && CORPUS_LABELS[d.corpus] ? CORPUS_LABELS[d.corpus] : "";
+    const statusIcon = abstained
+      ? `<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 5.5l5 5M10.5 5.5l-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>`
+      : `<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M5.2 8.2l2 2 3.8-4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+    const statusLabel = abstained ? "Từ chối trả lời" : "Đã kiểm chứng căn cứ";
+    const reasonText = d.reason ? (ABSTAIN_REASONS[d.reason] || "Không đủ căn cứ xác thực trong tài liệu.") : "";
+    const abstainDetailHtml = abstained && d.reason
+      ? `
+        <div class="abstain-detail">
+          <span>${esc(reasonText)}</span>
+          <span class="reason-code">${esc(d.reason)}</span>
+        </div>
+      `
+      : "";
+
+    const answerHtml = abstained
+      ? esc(d.answer || "")
+      : formatAnswerWithCites(d.answer || "", citations);
+
+    const isExtractive = d.model === "extractive-baseline";
+    const offlineNoticeHtml = isExtractive
+      ? `
+        <div class="offline-notice" role="note">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="6.75" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M8 4.8v3.9M8 11.2v.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Chế độ ngoại tuyến (không có khóa API): câu trả lời trích nguyên văn câu khớp nhất từ văn bản — không phản ánh chất lượng mô hình ngôn ngữ; xem README để bật mô hình thật.</span>
+        </div>
+      `
+      : "";
+
+    out.innerHTML = `
+      <article class="dossier ${abstained ? "is-abstain" : "is-ok"}">
+        <div class="dossier-head">
+          <div class="status-group">
+            <span class="status-badge ${abstained ? "abstain" : "ok"}">${statusIcon}<span>${statusLabel}</span></span>
+            ${!abstained && citations.length ? `<span class="mono-badge">${citations.length} trích dẫn</span>` : ""}
+            ${dropped.length ? `<span class="mono-badge">${dropped.length} nhận định bị loại</span>` : ""}
+          </div>
+          <div class="meta-badges">
+            ${corpusTag ? `<span class="mono-badge">${esc(corpusTag)}</span>` : ""}
+            <span class="mono-badge">${esc(d.model || "n/a")}</span>
+            <span class="mono-badge">${Number(d.latency_ms || 0)} ms</span>
+          </div>
+          ${offlineNoticeHtml}
+        </div>
+        ${renderPiiBand(d)}
+        <div class="answer-section">
+          <p class="answer-text">${answerHtml}</p>
+          ${abstainDetailHtml}
+        </div>
+        ${renderDroppedPanel(dropped)}
+        ${renderCitations(citations)}
+        ${renderTelemetry(d)}
+      </article>
+    `;
+
+    out.querySelectorAll(".inline-cite").forEach(link => {
+      link.addEventListener("click", evt => {
+        const id = link.getAttribute("data-cite");
+        const target = document.getElementById(`cite-${id}`);
+        if (!target) return;
+        evt.preventDefault();
+        const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        target.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+        target.focus({ preventScroll: true });
+        target.classList.remove("is-flash");
+        void target.offsetWidth;
+        target.classList.add("is-flash");
+        window.setTimeout(() => target.classList.remove("is-flash"), 1400);
+      });
+    });
+  }
+
+  function renderError(title, message) {
+    out.innerHTML = `
+      <article class="dossier is-error" role="alert">
+        <div class="dossier-head">
+          <div class="status-group">
+            <span class="status-badge abstain">${esc(title)}</span>
+          </div>
+        </div>
+        <div class="answer-section">
+          <p class="answer-text">${esc(message)}</p>
+        </div>
+      </article>
+    `;
+  }
+
+  async function ask() {
+    const question = q.value.trim();
+    if (question.length < 3) {
+      q.focus();
+      renderError("Câu hỏi quá ngắn", "Nhập ít nhất 3 ký tự để tra cứu trong tài liệu.");
+      return;
+    }
+
+    if (activeController) {
+      activeController.abort();
+    }
+    const controller = new AbortController();
+    activeController = controller;
+    const seq = ++reqSeq;
+
+    const selectedCorpus = corpus.value;
+    const corpusName = CORPUS_LABELS[selectedCorpus] || selectedCorpus;
+
+    go.disabled = true;
+    out.setAttribute("aria-busy", "true");
+    out.innerHTML = `
+      <div class="loading-panel">
+        <div class="loading-text">Đang kiểm chứng trong nguồn ${esc(corpusName)}...</div>
+        <div class="loading-sub">Che dữ liệu cá nhân, truy xuất điều khoản và đối chiếu nguyên văn trích dẫn.</div>
+        <div class="loading-track" aria-hidden="true"><div class="loading-bar"></div></div>
+      </div>
+    `;
+
+    try {
+      const response = await fetch("/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question, corpus: selectedCorpus }),
+        signal: controller.signal
+      });
+
+      let data = null;
+      const contentType = response.headers.get("content-type") || "";
+      if (contentType.includes("application/json")) {
+        data = await response.json();
+      } else {
+        const rawText = await response.text();
+        try {
+          data = JSON.parse(rawText);
+        } catch {
+          data = { detail: rawText.slice(0, 240) };
+        }
+      }
+
+      if (seq !== reqSeq) return;
+
+      if (!response.ok) {
+        renderError(`Lỗi truy vấn (HTTP ${response.status})`, formatErrorDetail(data && data.detail, response.status));
+        return;
+      }
+
+      renderResult(data || {});
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+      if (seq !== reqSeq) return;
+      renderError("Không kết nối được dịch vụ", "Kiểm tra máy chủ API đang chạy rồi thử lại.");
+    } finally {
+      if (seq === reqSeq) {
+        go.disabled = false;
+        out.setAttribute("aria-busy", "false");
+        activeController = null;
+      }
+    }
+  }
+
+  corpus.addEventListener("change", () => {
+    syncCorpusUI();
+  });
+
+  q.addEventListener("input", () => {
+    if (activeSampleId) setActiveSample("");
+  });
+
+  form.addEventListener("submit", evt => {
+    evt.preventDefault();
+    ask();
+  });
+
+  renderSamples();
+  syncCorpusUI();
+})();
 </script>
 </body>
 </html>

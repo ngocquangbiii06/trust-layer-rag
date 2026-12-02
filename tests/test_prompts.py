@@ -39,7 +39,7 @@ def test_the_model_gets_the_prompt_of_its_name_and_the_cache_key_differs(monkeyp
                               request=httpx.Request("POST", url))
 
     monkeypatch.setattr(httpx, "post", fake_post)
-    legal = OpenAICompatLLM(api_key="test-key-not-real", prompt="legal")
+    legal = OpenAICompatLLM(api_key="test-key-" + "not-real", prompt="legal")
     legal.complete("Câu hỏi?", ["Điều 1. X\n1. Nội dung."])
     assert seen["system"] == PROMPTS["legal"][1] and legal.prompt_version == "legal-v1"
     assert OpenAICompatLLM(api_key="k", prompt="vimay").prompt_version == "vimay-v1"

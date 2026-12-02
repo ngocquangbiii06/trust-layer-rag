@@ -15,6 +15,11 @@ COPY eval/frozen_config.json ./eval/frozen_config.json
 RUN python -c "from fastembed import TextEmbedding; \
 TextEmbedding('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2', cache_dir='/app/models_cache')"
 
+# Ingestion CLI (`python -m pipeline`) and helper scripts, the container smoke test among them.
+# Copied after the model step so that editing them does not download the model again.
+COPY pipeline ./pipeline
+COPY scripts ./scripts
+
 RUN useradd --create-home appuser && mkdir -p /app/storage && chown -R appuser /app
 USER appuser
 

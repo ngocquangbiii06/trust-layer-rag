@@ -9,3 +9,6 @@ __pycache__/
 storage/
 models_cache/
 *.local.json
+tmp/
+output/
+eval/llm_cache_L3/

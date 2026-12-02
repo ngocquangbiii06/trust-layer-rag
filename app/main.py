@@ -5,7 +5,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Literal
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Response
 from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
@@ -13,7 +13,7 @@ from app.answer import AnswerService
 from app.audit import AuditLog
 from app.corpus import chunk_ref, load_chunks
 from app.frozen import load_frozen
-from app.llm import default_llm
+from app.llm import OpenAICompatLLM, default_llm
 from app.pii import mask_pii
 from app.retrieval import Retriever
 
@@ -49,7 +49,8 @@ def service(corpus: str = "all") -> AnswerService:
 
 
 @app.get("/health")
-def health() -> dict[str, str]:
+def health(response: Response) -> dict[str, str]:
+    response.headers["X-LLM-Mode"] = "live" if OpenAICompatLLM.available() else "offline"
     return {"status": "ok"}
 
 

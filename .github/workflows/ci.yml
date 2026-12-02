@@ -13,7 +13,10 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt pytest ruff
       - run: ruff check .
-      - run: python -m pytest -q
+      - name: Safe pre-L3 portable tests (excluding Windows-only exporter & held-out split)
+        run: |
+          python -m pytest -q --ignore tests/test_legal_labels.py --ignore tests/test_public_export.py
+          python -m pytest tests/test_legal_labels.py -q -k dev
       - name: Offline end-to-end evaluation (no API key)
         run: python -m eval.answer_eval --llm extractive --out eval/results/ci_answers_extractive.md
       - name: Retrieval evaluation
@@ -29,24 +32,25 @@ jobs:
           name: eval-reports
           path: eval/results/ci_*.md
 
+  exporter-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install pytest
+      - run: python -m pytest tests/test_public_export.py -q
+
   docker:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t trust-layer-rag .
-      - name: Run the container and call it
+      - name: Start Compose service on loopback 8010 and run smoke checks
         run: |
-          docker run -d --name rag -p 8000:8000 trust-layer-rag
-          for i in $(seq 1 40); do
-            curl -fs http://127.0.0.1:8000/health && break || sleep 3
-          done
-          curl -fs -X POST http://127.0.0.1:8000/ask \
-            -H "Content-Type: application/json" \
-            -d '{"question": "Nhập sai mã PIN mấy lần thì bị khóa?"}' | tee answer.json
-          python3 -c "import json; d=json.load(open('answer.json')); assert 'abstained' in d and 'citations' in d"
-          curl -fs -X POST http://127.0.0.1:8000/ask \
-            -H "Content-Type: application/json" \
-            -d '{"question": "Chậm nhất bao nhiêu giờ kể từ khi phát hiện vi phạm thì phải thông báo cho cơ quan chuyên trách?", "corpus": "legal"}' | tee legal.json
-          python3 -c "import json; d=json.load(open('legal.json')); assert d['citations'] and d['citations'][0]['ref'].startswith('Điều')"
+          docker compose up --build -d
+          python3 scripts/docker_smoke.py --base-url http://127.0.0.1:8010 --timeout 90
       - if: always()
-        run: docker logs rag || true
+        run: |
+          docker compose logs rag || true
+          docker compose down

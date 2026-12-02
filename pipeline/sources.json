@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "parser_version": "legal-ingest-v1",
+  "sources": [
+    {
+      "doc_id": "L91",
+      "so_hieu": "91/2025/QH15",
+      "loai": "luat",
+      "slug": "bao-ve-du-lieu-ca-nhan",
+      "raw_pdf": "data/legal/raw/L91_91-2025-QH15.pdf",
+      "clean_md": "data/legal/L91_bao-ve-du-lieu-ca-nhan.md",
+      "expected_raw_sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+      "top_cut": 780.0,
+      "tail_marker": "Luật này được Quốc hội",
+      "expect_chapters": 5,
+      "expect_articles": 39,
+      "expect_amendment_notes": 0,
+      "allow_diem_gaps": []
+    },
+    {
+      "doc_id": "V76",
+      "so_hieu": "76/VBHN-NHNN",
+      "loai": "van_ban_hop_nhat",
+      "slug": "trung-gian-thanh-toan",
+      "raw_pdf": "data/legal/raw/V76_76-vbhn-nhnn.pdf",
+      "clean_md": "data/legal/V76_trung-gian-thanh-toan.md",
+      "expected_raw_sha256": "0cf5991e9871e876313b719dfa75eb7d1bbfe496ea956849722a7ee79b51b4b6",
+      "top_cut": 800.0,
+      "tail_marker": "Phụ lục số",
+      "expect_chapters": 5,
+      "expect_articles": 54,
+      "expect_amendment_notes": 49,
+      "allow_diem_gaps": [
+        {
+          "dieu": "37",
+          "khoan": "1",
+          "from": "g",
+          "to": "i"
+        }
+      ]
+    }
+  ]
+}

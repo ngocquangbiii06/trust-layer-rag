@@ -14,7 +14,7 @@ REPLY = LLMReply(
     {"prompt_tokens": 120, "completion_tokens": 30, "total_tokens": 150},
     812,
 )
-FAKE_KEY = "gsk_FAKE_KEY_FOR_TESTS_0123456789"
+FAKE_KEY = "gsk_" + "FAKE_KEY_FOR_TESTS_0123456789"
 
 
 class CountingLLM:

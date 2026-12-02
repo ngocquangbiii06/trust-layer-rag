@@ -4,3 +4,4 @@
 *.doc binary
 *.docx binary
 *.onnx binary
+.githooks/* text eol=lf
