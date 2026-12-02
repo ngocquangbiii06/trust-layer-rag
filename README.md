@@ -1,4 +1,37 @@
+<div align="center">
+
 # Trust-layer RAG
+
+**A question-answering service that checks the language model instead of trusting it.**
+
+**Python 3.12 · FastAPI · Qdrant · fastembed (sentence-transformers models) · Groq API · Docker · GitHub Actions**
+
+[Quick start](#quick-start-docker) · [How it works](#how-it-works) · [Results](#results) · [Legal corpus](#legal-corpus-real-vietnamese-law) · [Limitations](#limitations)
+
+</div>
+
+## What it does
+
+You ask a question in Vietnamese about a set of policy documents. The system finds the relevant passages,
+asks a language model to answer using only those passages, and shows the answer with citations.
+Every claim in the answer must quote its source, and a checker drops any claim the quote does not support.
+
+> **Work in progress, and the data is fictional.** The corpus is 12 synthetic policy documents of an
+> invented e-wallet ("Ví Mây"). Nothing here is the policy of a real company and nothing here claims
+> legal or regulatory compliance. See [Limitations](#limitations) before reading any number.
+
+## Quick start (Docker)
+
+```bash
+docker build -t trust-layer-rag .
+docker run -p 8000:8000 trust-layer-rag
+```
+
+Then open http://127.0.0.1:8000 (web page) or call `GET /health` and `POST /ask`. Without an API key the
+offline baseline answers; see [Run](#run) to use a real model or to run without Docker. The first build
+downloads the embedding model.
+
+## How it works
 
 Vietnamese question answering over policy documents, built around one idea: **do not trust the
 language model, check it.** Every answer is a list of short claims, each claim must quote the
@@ -6,12 +39,6 @@ passage it came from, and a verifier throws away any claim that the quoted passa
 If nothing survives, the system says it has no basis to answer instead of guessing. Personal data in
 a question is masked before it reaches search, the model or the audit log. An evaluation harness
 measures all of this.
-
-> **Work in progress, and the data is fictional.** The corpus is 12 synthetic policy documents of an
-> invented e-wallet ("Ví Mây"). Nothing here is the policy of a real company and nothing here claims
-> legal or regulatory compliance. See [Limitations](#limitations) before reading any number.
-
-## How a question flows
 
 ```
 question
@@ -137,6 +164,38 @@ each with a `_noverify` twin, plus `failures_*.md` and `verify_compare_*.md`.
 The default configuration of the service and of the container stays A, because C needs 2 GB of
 extra models and seconds per query. C is selected by passing the two model names to `Retriever`.
 
+## Legal corpus (real Vietnamese law)
+
+A second corpus of real texts, searched with the same pipeline: the Personal Data Protection Law
+91/2025/QH15 and the consolidated State Bank circular on payment intermediary services (76/VBHN-NHNN).
+Sources and checksums are in [`data/legal/SOURCES.md`](data/legal/SOURCES.md). Text is chunked by
+Article, Clause and Point ([`app/legal_chunking.py`](app/legal_chunking.py)). The search configuration
+was frozen to BM25, 5 chunks, split by Clause, no embeddings
+([`eval/frozen_config.json`](eval/frozen_config.json)).
+
+Evaluation files: [`eval/legal_dev.jsonl`](eval/legal_dev.jsonl) (100 development questions),
+[`eval/legal_test.jsonl`](eval/legal_test.jsonl) (a held-out set that was never opened during
+development) and [`eval/attacks.jsonl`](eval/attacks.jsonl) (36 attack cases).
+
+**These are development-set numbers, not held-out results.** First live run, `openai/gpt-oss-20b` through
+Groq, prompt `legal-v1`:
+
+| 100 development questions | verifier on | verifier off |
+|---|---|---|
+| Passed | 78/100 | 79/100 |
+
+Sources: [`answers_live_L1_v1.md`](eval/results/answers_live_L1_v1.md) and
+[`answers_live_L1_v1_noverify.md`](eval/results/answers_live_L1_v1_noverify.md).
+
+- **Error analysis:** 11 questions were refused although the evidence was in the passages; 9 of them were
+  in the "amendment" group. The cause was that amendment footnotes were not in the text sent to the
+  model. The fix passes them in the chunk text (`Chunk.model_text`). The re-run after this fix has not been
+  done yet because of the free-tier daily token limit, so no improved score is claimed
+  ([`legal_dev_failures_v1.md`](eval/results/legal_dev_failures_v1.md)).
+- **Negation check stays off:** on replayed answers it removed 5 correct claims, against a limit of 2
+  ([`legal_dev_polarity_v1.md`](eval/results/legal_dev_polarity_v1.md)).
+- **Checks:** 238 automated tests, `ruff` clean. CI runs the offline evaluations and a Docker build.
+
 ## Limitations
 
 - **The data is fictional.** 12 invented documents. Results say nothing about real policies.
@@ -154,9 +213,9 @@ extra models and seconds per query. C is selected by passing the two model names
 - **One model, one run.** A single 20B open-weight model at temperature 0; no repeat runs.
 - **The reranker model (`jinaai/jina-reranker-v2-base-multilingual`) is licensed CC BY-NC 4.0**,
   non-commercial use only.
-- **A legal-document corpus is in progress** (the 2025 Personal Data Protection Law and the
-  consolidated State Bank circular on payment intermediary services, chunked by Article and Clause).
-  None of the numbers above use it.
+- **The legal corpus has only a development-set result so far.** The held-out file was never opened
+  during development, and the re-run after the amendment-footnote fix has not been done. None of the numbers in
+  [Results](#results) use the legal corpus. See [Legal corpus](#legal-corpus-real-vietnamese-law).
 - **The code was written with heavy AI assistance (Claude).**
 
 ## Run
