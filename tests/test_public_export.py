@@ -72,6 +72,7 @@ def _build_dummy_source(root: Path) -> Path:
 
     # Forbidden top-level directories and internal files
     _write(root / "docs" / "internal.md", "# internal note\n")
+    _write(root / "docs" / "assets" / "app" / "screen.png", "png placeholder\n")
     _write(root / "reviews" / "gate.md", "# review\n")
     _write(root / "tmp" / "scratch.txt", "temp\n")
     _write(root / "output" / "artifact.txt", "output\n")
@@ -143,6 +144,7 @@ def test_export_preserves_required_legal_files_and_excludes_holdout(tmp_path: Pa
         "compose.yaml",
         ".env.example",
         ".github/workflows/ci.yml",
+        "docs/assets/app/screen.png",
     ):
         assert (dest / rel).is_file(), f"missing expected exported file: {rel}"
 
@@ -161,7 +163,7 @@ def test_export_preserves_required_legal_files_and_excludes_holdout(tmp_path: Pa
         "eval/results/live_errors_L1.md",
         "eval/results/ci_report.md",
         "app/__pycache__",
-        "docs",
+        "docs/internal.md",
         "reviews",
         "tmp",
         "output",
