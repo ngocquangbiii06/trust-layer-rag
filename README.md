@@ -1,4 +1,29 @@
+<div align="center">
+
 # Trust-Layer Vietnamese Legal & Policy RAG
+
+**Question answering over Vietnamese banking and privacy law that checks the language model instead of trusting it: every claim must quote its source word for word, or the system declines.**
+
+Ask a question in Vietnamese and get back an answer tied to the exact clause it rests on, such as
+`Điều 26 khoản 1`, or a refusal when the documents give no basis. Personal data in the question is
+masked before anything else sees it.
+
+**Python 3.12 · FastAPI · BM25 · Qdrant · fastembed · OpenAI-compatible LLM (Groq) · Docker Compose · GitHub Actions**
+
+[See it](#see-it-in-action) · [Design](#system-design) · [Results](#results) · [Limitations](#limitations) · [Run it](#run-it)
+
+</div>
+
+> **This is a text look-up tool, not legal advice.** The legal texts are a copy captured on
+> 2026-10-04 and may have changed since. A second corpus, the "Ví Mây" e-wallet policies, is entirely
+> fictional. Nothing here claims regulatory compliance. Read [Limitations](#limitations) before
+> reading any number.
+
+## From fluent answers to checked answers
+
+A language model asked about a law answers fluently whether or not the passage it was given supports
+the answer, and an invented figure or a wrong article number reads exactly like a correct one. For
+legal and policy text, an answer nobody can check is worse than no answer.
 
 Question answering over Vietnamese banking and privacy law, built around one idea: **do not trust the
 language model, check it.** Personal data is masked before anything else sees the question. Every
@@ -7,14 +32,101 @@ deterministic verifier throws away any claim the quote does not support. If noth
 system declines instead of guessing. Every request leaves an audit record, and an evaluation harness
 measures all of it, including where it fails.
 
-> **This is a text look-up tool, not legal advice.** The legal texts are a copy captured on
-> 2026-10-04 and may have changed since. A second corpus, the "Ví Mây" e-wallet policies, is entirely
-> fictional. Nothing here claims regulatory compliance. Read [Limitations](#limitations) before
-> reading any number.
+- **Retrieval:** keyword search (BM25) puts the right clause in the top 5 for **70/78** answerable
+  development questions, against **75/78** for e5-large embeddings with a reranker. By a selection
+  rule written before measuring, that is a narrow tie, so the service uses BM25: 4 ms and no
+  embedding model ([details](#legal-retrieval-is-the-right-clause-in-the-top-5)).
+- **End to end with a live model** (`openai/gpt-oss-20b`): **78/100** development questions passed,
+  and **22/22** questions that should be declined were declined. That figure predates a fix, and no
+  after-fix score is claimed ([details](#legal-end-to-end-live-model-l1-development)).
+- **Engineering:** 310 tests pass locally (legal labels: development split only) and ruff is clean;
+  CI runs lint, the tests and the offline evaluations on Ubuntu, the exporter tests on Windows, and a
+  Docker smoke job.
 
-## Run the demo (one command)
+Status: a local demo, not a production service. Every legal number comes from development questions;
+the held-out legal run has not happened, so no held-out result exists yet.
 
-Requires Docker. The first build installs the dependencies and downloads an embedding model
+## See it in action
+
+<table>
+  <tr>
+    <th>Console with one-click legal questions</th>
+    <th>Answer with its verified quote and citation</th>
+    <th>Declined: the question is outside the texts</th>
+  </tr>
+  <tr>
+    <td><img src="docs/assets/app/01-console-home.png" width="260" alt="Web console home: corpus selector, question box, the not-legal-advice notice and four one-click legal sample questions (breach notice deadline, amended e-wallet limit, personal data masking, out-of-scope question)" /></td>
+    <td><img src="docs/assets/app/02-answer-with-citation.png" width="260" alt="Answer to the e-wallet transaction limit question: one verified claim marked [1], the citation Điều 26 khoản 1 of 76/VBHN-NHNN with the verbatim quote, the amendment note naming 41/2025/TT-NHNN and its effective date, and per-stage timings" /></td>
+    <td><img src="docs/assets/app/03-declined-out-of-scope.png" width="260" alt="Refusal for a weather and stock-picking question: no answer, no citation, reason model_found_no_answer, with per-stage timings" /></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Captured 2026-12-05 from the local <code>docker compose</code> demo with no API key (offline
+extractive baseline), on the bundled public legal texts and the console's built-in sample questions.
+The offline baseline copies the best-matching sentence: it shows the pipeline, not answer quality
+(see <a href="#results">Results</a>). <a href="docs/assets/app/README.md">How these were captured</a>.</sub></p>
+
+## System design
+
+```mermaid
+flowchart TD
+    subgraph ingest["Offline ingestion (pipeline/, scripts/)"]
+        PDF["Raw PDFs<br/>data/legal/raw/"] --> ING["scripts/ingest_legal.py<br/>PDF to Markdown by code, no model"]
+        ING --> MD["data/legal/*.md<br/>Chương / Mục / Điều / Khoản / Điểm + @@ notes"]
+        MD --> VER0["python -m pipeline verify / build-snapshot<br/>hashes, hierarchy, immutable manifest"]
+    end
+
+    Q["Question<br/>web console or POST /ask"] --> PII["Mask personal data<br/>app/pii.py<br/>[SDT] [CCCD] [EMAIL] [SO_TAI_KHOAN]"]
+    PII --> RET["Retrieve passages<br/>app/bm25.py · app/retrieval.py · app/fusion.py<br/>legal: BM25, accent-folded, bigrams<br/>other corpora: BM25 + vectors, RRF"]
+    MD --> CH["Clause-level chunks<br/>app/legal_chunking.py"]
+    CH --> RET
+    CFG[("eval/frozen_config.json<br/>app/frozen.py")] -.-> RET
+    RET --> GEN["Generate claims<br/>app/llm.py<br/>strict JSON: answerable, claims with text, source, quote<br/>or the offline extractive baseline"]
+    GEN --> VER{"Verify every claim<br/>app/verify.py<br/>4 deterministic rules"}
+    VER -- "at least one claim survives" --> ANS["Answer with numbered citations<br/>Điều / Khoản address + amendment notes"]
+    VER -- "none survives" --> DEC["Decline: no basis found"]
+    ANS --> AUD[("Append-only audit log<br/>app/audit.py · masked text only")]
+    DEC --> AUD
+```
+
+Each stage has one job and its own module. Masking runs first, before search, the model and the log.
+The frozen legal search settings are read by both the service and the legal evaluations. The model only proposes claims; a set of rules, not a second
+model, decides which survive, and when none does the answer is a refusal. `app/answer.py` wires the
+stages together.
+
+| Step | Code | What it does |
+|---|---|---|
+| Masking | `app/pii.py` | Regex masking of phone numbers, national ID (CCCD), email and account numbers, including grouped forms such as `0912 345 678`. Runs before search, the model and the log. |
+| Chunking | `app/legal_chunking.py`, `app/chunking.py` | Legal texts by `Điều` / `Khoản` / `Điểm`; policy documents by Markdown heading. |
+| Text normalisation | `app/text.py` | Lower-cases and strips diacritics so "Hạn mức" and "han muc" match; keeps `5.000.000` as one token; adds bigrams. |
+| Search | `app/bm25.py`, `app/retrieval.py`, `app/fusion.py` | BM25 written from scratch; dense search with `paraphrase-multilingual-MiniLM-L12-v2`; rank fusion. |
+| Frozen configuration | `app/frozen.py`, `eval/frozen_config.json` | The legal search settings the service and the legal evaluations both read. |
+| Model interface | `app/llm.py` | Any OpenAI-compatible API with a strict JSON schema, or the offline baseline. Replies can be cached on disk and replayed. |
+| Verifier | `app/verify.py` | See below. |
+| Pipeline and audit | `app/answer.py`, `app/audit.py` | mask → retrieve → generate → verify → answer or decline → log. |
+| Service | `app/main.py` | FastAPI: `POST /ask`, `POST /search`, `GET /health`, and a web page at `/`. |
+
+### The verifier
+
+A claim is kept only if all four rules pass:
+
+1. The passage it cites exists.
+2. Its quote really appears in that passage (compared word by word after case, accent, punctuation
+   and whitespace folding).
+3. Every number in the claim is backed by the quote, the passage heading, the clause labels or the
+   question. This catches invented figures.
+4. At least half of the claim's content words appear in the quote or the heading. This catches a
+   true quote attached to a claim it does not support.
+
+It fails closed: when the model gives no usable claim, or no claim survives, the answer is a refusal.
+It is a set of rules, not a second model, and by default it does **not** detect a claim that reverses
+the meaning of its quote. A negation rule exists and was measured: it removed 5 true claims on the
+legal development set (73/100 against 78/100 without it), so it is switched off
+([report](eval/results/legal_dev_polarity_v1.md)).
+
+## Run it
+
+One command starts the demo. It requires Docker. The first build installs the dependencies and downloads an embedding model
 (about 220 MB).
 
 ```powershell
@@ -47,50 +159,6 @@ Copy `.env.example` to `.env`, set `COMPOSE_GROQ_API_KEY` (or `COMPOSE_LLM_API_K
 OpenAI-compatible API) and start the demo again. `.env` is ignored by git. The masked question and
 the retrieved passages are then sent to that provider. The smoke test detects live mode from
 `/health` (`X-LLM-Mode: live`) and aborts before sending any `/ask` query.
-
-## How a question flows
-
-```
-question
-  └─► regex masking of personal data   [SDT] [CCCD] [EMAIL] [SO_TAI_KHOAN]
-        └─► retrieval      legal texts: BM25 on Vietnamese text, accent-folded, with bigrams
-                           other corpora: BM25 + multilingual vectors (Qdrant), Reciprocal Rank Fusion
-              └─► model returns {answerable, claims[{text, source, quote}]}   strict JSON schema
-                    └─► claim verifier: 4 deterministic rules per claim
-                          ├─ at least one claim survives ─► answer with numbered citations
-                          └─ none survives ───────────────► decline ("no basis found")
-every request ─► append-only audit log (masked text only)
-```
-
-| Step | Code | What it does |
-|---|---|---|
-| Masking | `app/pii.py` | Regex masking of phone numbers, national ID (CCCD), email and account numbers, including grouped forms such as `0912 345 678`. Runs before search, the model and the log. |
-| Chunking | `app/legal_chunking.py`, `app/chunking.py` | Legal texts by `Điều` / `Khoản` / `Điểm`; policy documents by Markdown heading. |
-| Text normalisation | `app/text.py` | Lower-cases and strips diacritics so "Hạn mức" and "han muc" match; keeps `5.000.000` as one token; adds bigrams. |
-| Search | `app/bm25.py`, `app/retrieval.py`, `app/fusion.py` | BM25 written from scratch; dense search with `paraphrase-multilingual-MiniLM-L12-v2`; rank fusion. |
-| Frozen configuration | `app/frozen.py`, `eval/frozen_config.json` | The legal search settings the service and the legal evaluations both read. |
-| Model interface | `app/llm.py` | Any OpenAI-compatible API with a strict JSON schema, or the offline baseline. Replies can be cached on disk and replayed. |
-| Verifier | `app/verify.py` | See below. |
-| Pipeline and audit | `app/answer.py`, `app/audit.py` | mask → retrieve → generate → verify → answer or decline → log. |
-| Service | `app/main.py` | FastAPI: `POST /ask`, `POST /search`, `GET /health`, and a web page at `/`. |
-
-### The verifier
-
-A claim is kept only if all four rules pass:
-
-1. The passage it cites exists.
-2. Its quote really appears in that passage (compared word by word after case, accent, punctuation
-   and whitespace folding).
-3. Every number in the claim is backed by the quote, the passage heading, the clause labels or the
-   question. This catches invented figures.
-4. At least half of the claim's content words appear in the quote or the heading. This catches a
-   true quote attached to a claim it does not support.
-
-It fails closed: when the model gives no usable claim, or no claim survives, the answer is a refusal.
-It is a set of rules, not a second model, and by default it does **not** detect a claim that reverses
-the meaning of its quote. A negation rule exists and was measured: it removed 5 true claims on the
-legal development set (73/100 against 78/100 without it), so it is switched off
-([report](eval/results/legal_dev_polarity_v1.md)).
 
 ## The legal corpus
 
@@ -335,5 +403,6 @@ scripts/      PDF-to-Markdown legal ingestion, container smoke test, public expo
 data/         legal/ (two legal texts, raw PDFs, provenance), docs/ (12 fictional policies)
 eval/         question sets, evaluation commands, results/, recorded replies
 tests/        unit, API, pipeline and export tests
+docs/assets/  README screenshots and how they were captured
 compose.yaml  one-command local demo
 ```

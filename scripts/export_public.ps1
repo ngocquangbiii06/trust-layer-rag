@@ -139,7 +139,7 @@ $commonSkipFiles = @("*.pyc", ".env", ".env.*")
 $evalSkipDirs = @(".git", "__pycache__", ".pytest_cache", ".ruff_cache", "llm_cache_L3", "grading", "judge_cache")
 $evalSkipFiles = @("*.pyc", ".env", ".env.*", "ci_*.md", "legal_test.jsonl", "TEST_RUNS.log", "*_L3*.md", "live_errors_*.md")
 
-$allowDirs = @("app", "tests", "data\docs", "data\legal", "pipeline", "scripts", "eval")
+$allowDirs = @("app", "tests", "data\docs", "data\legal", "pipeline", "scripts", "eval", "docs\assets\app")
 $allowFiles = @(
     "README.md",
     "Dockerfile",
@@ -212,7 +212,6 @@ try {
         "eval\legal_test.jsonl",
         "eval\llm_cache_L3",
         "eval\results\TEST_RUNS.log",
-        "docs",
         "reviews",
         "tmp",
         "output",
@@ -225,6 +224,18 @@ try {
         if (Test-Path -LiteralPath $candidate) {
             throw "Export verification failed: forbidden path present at '$rel'."
         }
+    }
+
+    # docs\ stays internal except the README screenshots in docs\assets\app.
+    $stagedDocs = Join-Path $tempStage "docs"
+    $allowedDocsPrefix = (Join-Path $stagedDocs "assets\app") + [IO.Path]::DirectorySeparatorChar
+    $docsLeaks = @(
+        Get-ChildItem -LiteralPath $stagedDocs -Recurse -File -Force |
+            Where-Object { -not $_.FullName.StartsWith($allowedDocsPrefix, [StringComparison]::OrdinalIgnoreCase) }
+    )
+    if ($docsLeaks.Count -gt 0) {
+        $firstDocsLeak = $docsLeaks[0].FullName.Substring($tempStage.Length).TrimStart('\', '/')
+        throw "Export verification failed: forbidden path present at '$firstDocsLeak'."
     }
 
     $forbiddenAnywhere = @(".git", "legal_test.jsonl", "llm_cache_L3", "TEST_RUNS.log", ".env") + $internalNames
